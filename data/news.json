@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-28T09:15:26.879514+00:00",
-  "generated_at_ist": "2026-11-28T14:45:26.879514+05:30",
+  "generated_at_utc": "2026-11-29T09:11:02.998679+00:00",
+  "generated_at_ist": "2026-11-29T14:41:02.998679+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 9 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 4 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,37 +14,38 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 16,
-    "Business & Economy": 3,
-    "India & General": 15,
-    "Technology & Science": 1
+    "Climate & Environment": 1,
+    "Politics & Governance": 12,
+    "Security & Defence": 2,
+    "Business & Economy": 1,
+    "India & General": 19
   },
   "stories": [
     {
-      "id": "86fd18cc6e37b0cd",
-      "title": "Supreme Court clears way for Hockey India election on December 5, sets aside Orissa HC orders",
-      "url": "https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece",
-      "source": "The Hindu",
+      "id": "1af0e8d7b1ed4218",
+      "title": "Aircraft aborted landing sequence as major earthquake hit Los Angeles",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/aircraft-aborted-landing-sequence-as-major-earthquake-hit-los-angeles-3049579-2026-11-29?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/newsmo/short-videos/aircraft-aborted-landing-sequence-as-major-earthquake-hit-los-angeles-3049579-2026-11-29?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:29+00:00",
-      "published_at_ist": "2026-11-28T14:40:29+05:30",
-      "summary": "The bench said grievances of Hockey Odisha will be redressed by a committee headed by ex-apex court judge Justice A.K. Sikri",
-      "category": "Politics & Governance",
-      "importance_score": 5,
+      "published_at_utc": "2026-11-29T08:30:00+00:00",
+      "published_at_ist": "2026-11-29T14:00:00+05:30",
+      "summary": "Aircraft aborted landing sequence as major earthquake hit Los Angeles",
+      "category": "Climate & Environment",
+      "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "fe3e2bd4b1041396",
-      "title": "Supreme Court refuses to entertain plea to reduce minimum age for contesting elections",
-      "url": "https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece",
+      "id": "71e4401724af044f",
+      "title": "Denied ticket for Punjab polls, AAP Chamkaur Sahib MLA Charanjit Singh joins SAD",
+      "url": "https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -52,41 +53,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece"
+          "url": "https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T08:08:30+00:00",
-      "published_at_ist": "2026-11-28T13:38:30+05:30",
-      "summary": "When the bench observed that it was not an appropriate petition, the counsel said, ‘The respondent can just inform the petitioner what is the outcome of his representation’",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "ae8451a7f6febe36",
-      "title": "Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; access restricted to select witnesses",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece"
-        }
-      ],
-      "published_at_utc": "2026-11-28T09:00:09+00:00",
-      "published_at_ist": "2026-11-28T14:30:09+05:30",
-      "summary": "Supreme Court declared that Executive authorities had wilfully disobeyed the orders of the court over the failure to light the ceremonial Karthigai Deepam at the disputed stone pillar on Thirupparankundram",
+      "published_at_utc": "2026-11-29T06:47:31+00:00",
+      "published_at_ist": "2026-11-29T12:17:31+05:30",
+      "summary": "After the AAP denied him a ticket, Mr. Singh, who had emerged as a giant slayer after defeating former Chief Minister and Congress leader Charanjit Singh Channi in the 2022 Assembly polls, had said that he would contest the elections at any cost",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "ea1160701272959a",
-      "title": "Thirupparankundram row: Palaniswami condemns TVK-led govt. over Supreme Court’s remarks",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece",
+      "id": "9f72b97f9b55b92c",
+      "title": "Congress sets up two election-related panels in Uttar Pradesh",
+      "url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sets-up-two-election-related-panels-in-uttar-pradesh/article71756949.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -94,20 +74,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece"
+          "url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sets-up-two-election-related-panels-in-uttar-pradesh/article71756949.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T07:49:40+00:00",
-      "published_at_ist": "2026-11-28T13:19:40+05:30",
-      "summary": "The law, the Constitution, and the Supreme Court must be treated with dignity, he said",
+      "published_at_utc": "2026-11-29T05:19:45+00:00",
+      "published_at_ist": "2026-11-29T10:49:45+05:30",
+      "summary": "The Congress also set up a Political Affairs Committee with additional ex officio members",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "d2a171db3a621c76",
-      "title": "In Kolkata, the BJP redraws power lines",
-      "url": "https://www.thehindu.com/news/cities/kolkata/in-kolkata-the-bjp-redraws-power-lines/article71749683.ece",
+      "id": "8338072926eed3b9",
+      "title": "Rajasthan panchayat elections: Congress wins 257 up-pradhan seats",
+      "url": "https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -115,20 +95,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/kolkata/in-kolkata-the-bjp-redraws-power-lines/article71749683.ece"
+          "url": "https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T06:43:44+00:00",
-      "published_at_ist": "2026-11-28T12:13:44+05:30",
-      "summary": "The BJP government in West Bengal has taken up a delimitation exercise of civic bodies of the twin cities of Kolkata and Howrah, increasing the number of wards in both municipal corporations. Opposition parties have claimed there has been gerrymandering. Elections will impact over seven million people. Shrabana Chatterjee and Shiv Sahay Singh examine the delimitation exercise and the related legal challenges",
+      "published_at_utc": "2026-11-28T21:41:07+00:00",
+      "published_at_ist": "2026-11-29T03:11:07+05:30",
+      "summary": "The BJP registered a strong presence in Udaipur, Pali and Deeg districts, while the Congress showed an impressive performance in Jaisalmer, Rajsamand and Sawai Madhopur districts",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "dc679f76ef96d871",
-      "title": "Ten pillars of Nepal-India vision statement issued during Prime Minister Balendra Shah’s visit",
-      "url": "https://www.thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece",
+      "id": "1fe307bde3e6069b",
+      "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
+      "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -136,104 +116,41 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece"
+          "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T05:48:38+00:00",
-      "published_at_ist": "2026-11-28T11:18:38+05:30",
-      "summary": "Indian and Nepali delegations came up with the ten-pillar vision document titled ‘Viksit Bharat-Samunnat Nepal: Reimagining the Partnership’",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "3a103f0d9b6ac4d7",
-      "title": "Why the Supreme Court wants red warning labels on unhealthy packaged foods | Explained",
-      "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece"
-        }
-      ],
-      "published_at_utc": "2026-11-28T05:42:18+00:00",
-      "published_at_ist": "2026-11-28T11:12:18+05:30",
-      "summary": "The Supreme Court, earlier this week, directed the FSSAI to introduce a single-phase front-of-pack nutrition labelling (FoPNL) regime and gave the regulator four months to finalise the draft regulations",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "ef7af2a081bb1e5f",
-      "title": "Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece"
-        }
-      ],
-      "published_at_utc": "2026-11-28T05:03:34+00:00",
-      "published_at_ist": "2026-11-28T10:33:34+05:30",
-      "summary": "Bench directs Tamil Nadu Chief Secretary, DGP, Madurai District Collector, temple authorities to be present for next hearing on Dec. 15; court sees ‘pre-meditated conspiracy' between State and temple trustees",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "f9c0664edf0560b1",
-      "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-      "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News India",
-      "sources": [
-        "BBC News India"
-      ],
-      "source_links": [
-        {
-          "source": "BBC News India",
-          "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-27T00:47:43+00:00",
-      "published_at_ist": "2026-11-27T06:17:43+05:30",
-      "summary": "The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "129e11ddef05a53d",
-      "title": "INDIA bloc leaders meet at Kharge’s residence to discuss joint strategy ahead of Parliament’s special sitting",
-      "url": "https://www.thehindu.com/news/national/parliaments-special-sitting-india-bloc-floor-leaders-deliberate-joint-strategy/article71753841.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliaments-special-sitting-india-bloc-floor-leaders-deliberate-joint-strategy/article71753841.ece"
-        }
-      ],
-      "published_at_utc": "2026-11-28T08:28:23+00:00",
-      "published_at_ist": "2026-11-28T13:58:23+05:30",
-      "summary": "Kapil Sibal alleged that the government’s delimitation Bill is aimed at keeping the BJP in power for 30-40 years, as the Centre is set to introduce a fresh constitutional amendment Bill on Monday (November 30, 2026)",
+      "published_at_utc": "2026-11-29T08:37:44+00:00",
+      "published_at_ist": "2026-11-29T14:07:44+05:30",
+      "summary": "The move comes more than a year after Mr. Dhankhar resigned as Vice President on July 21, 2025, citing health reasons and the need to follow medical advice",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "5db99609977f3169",
-      "title": "Boost To Centre As DMK Declares Support For Delimitation Bill",
-      "url": "https://www.ndtv.com/india-news/parliament-special-session-boost-to-centre-as-dmk-declares-support-for-delimitation-bill-12387945#publisher=newsstand",
+      "id": "cd44602cd06ce7fb",
+      "title": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece"
+        }
+      ],
+      "published_at_utc": "2026-11-29T08:34:53+00:00",
+      "published_at_ist": "2026-11-29T14:04:53+05:30",
+      "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "fcb79d7cbfb2a81f",
+      "title": "Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session",
+      "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -241,20 +158,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/parliament-special-session-boost-to-centre-as-dmk-declares-support-for-delimitation-bill-12387945#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T07:57:41+00:00",
-      "published_at_ist": "2026-11-28T13:27:41+05:30",
-      "summary": "DMK's 22 MPs will bolster ruling side's numbers in Parliament",
+      "published_at_utc": "2026-11-29T08:17:57+00:00",
+      "published_at_ist": "2026-11-29T13:47:57+05:30",
+      "summary": "Delimitation Bill LIVE Updates: Lok Sabha to reconvene on Monday for a special sitting of Parliament.",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "c1e2e9d44417f30b",
-      "title": "President Murmu says maritime domain increasingly important in interconnected world",
-      "url": "https://www.thehindu.com/news/national/kerala/president-murmu-says-maritime-domain-increasingly-important-in-interconnected-world/article71753670.ece",
+      "id": "d3f829cbc249f957",
+      "title": "Bangladesh Cadet Named Best Foreign Trainee At Indian Naval Academy",
+      "url": "https://www.ndtv.com/india-news/bangladesh-cadet-named-best-foreign-trainee-at-indian-naval-academy-12391878#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/bangladesh-cadet-named-best-foreign-trainee-at-indian-naval-academy-12391878#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-11-29T07:52:47+00:00",
+      "published_at_ist": "2026-11-29T13:22:47+05:30",
+      "summary": "The President conferred medals and trophies to trainees who distinguished themselves during training",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "49274dd88387757d",
+      "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
+      "url": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -262,20 +200,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/president-murmu-says-maritime-domain-increasingly-important-in-interconnected-world/article71753670.ece"
+          "url": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T07:55:39+00:00",
-      "published_at_ist": "2026-11-28T13:25:39+05:30",
-      "summary": "Addressing the passing-out parade of the Indian Naval Academy at Ezhimala, Droupadi Murmu said the security of maritime routes is closely linked to the economic well-being of nations",
+      "published_at_utc": "2026-11-29T07:43:51+00:00",
+      "published_at_ist": "2026-11-29T13:13:51+05:30",
+      "summary": "While acknowledging that the revised proposals addressed some concerns raised during parliamentary debates and public discussions on the earlier Bills introduced in April 2026, the letter said several serious issues remained unresolved",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "fc90573183216514",
-      "title": "DMK MPs’ meeting demands fair delimitation based on 1971 census",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mps-meeting-demands-fair-delimitation-based-on-1971-census/article71753766.ece",
+      "id": "748bcc0fbb320f42",
+      "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+      "url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -283,20 +221,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mps-meeting-demands-fair-delimitation-based-on-1971-census/article71753766.ece"
+          "url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T07:51:40+00:00",
-      "published_at_ist": "2026-11-28T13:21:40+05:30",
-      "summary": "A resolution adopted at the meeting said the MPs would act with determination during the special session of Parliament to protect Tamil Nadu’s right to representation",
+      "published_at_utc": "2026-11-29T06:57:09+00:00",
+      "published_at_ist": "2026-11-29T12:27:09+05:30",
+      "summary": "The Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, will significantly enlarge the electoral college that elects the President while preserving States’ relative weight; but with no corresponding expansion of the Rajya Sabha, its influence in the presidential vote could decline sharply",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "17969a141e57be70",
-      "title": "Centre’s delimitation fix steadies Yogi Adityanath’s nerves ahead of polls",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/centres-delimitation-fix-steadies-yogi-adityanaths-nerves-ahead-of-polls/article71753568.ece",
+      "id": "7d45891f36bb5ad1",
+      "title": "Delimitation in India’s strategic periphery: a national security blind spot",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -304,41 +242,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/uttar-pradesh/centres-delimitation-fix-steadies-yogi-adityanaths-nerves-ahead-of-polls/article71753568.ece"
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T07:51:21+00:00",
-      "published_at_ist": "2026-11-28T13:21:21+05:30",
-      "summary": "By raising the constitutional ceiling on State assemblies from 500 to 650 seats, the Union Cabinet’s revised delimitation bill allows U.P. assembly to expand to 605 members without dividing the State",
+      "published_at_utc": "2026-11-29T06:55:23+00:00",
+      "published_at_ist": "2026-11-29T12:25:23+05:30",
+      "summary": "The old Jammu-Poonch constituency was never the preserve of a single political formation",
+      "category": "Security & Defence",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "68f46c7276a2499a",
+      "title": "Tamil Nadu government flags Centre’s lack of response on Chennai’s second airport, writes to Cabinet Secretary",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece"
+        }
+      ],
+      "published_at_utc": "2026-11-29T06:03:05+00:00",
+      "published_at_ist": "2026-11-29T11:33:05+05:30",
+      "summary": "The Centre has not yet responded, even after four months, to another letter by the State government regarding the need to privatise the Chennai airport",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "757930920231e3b7",
-      "title": "RBI eases daily CRR requirement to 90% from 99%. What does it mean?",
-      "url": "https://www.indiatoday.in/business/story/rbi-eases-daily-crr-requirement-to-90-from-99-what-does-it-mean-3048503-2026-11-27?utm_source=rss",
-      "source": "India Today",
+      "id": "79b0fb673a84270d",
+      "title": "Surging prices, stagnant wages hit household budget",
+      "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+      "source": "The Hindu",
       "sources": [
-        "India Today"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/rbi-eases-daily-crr-requirement-to-90-from-99-what-does-it-mean-3048503-2026-11-27?utm_source=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece"
         }
       ],
-      "published_at_utc": "2026-11-27T14:00:33+00:00",
-      "published_at_ist": "2026-11-27T19:30:33+05:30",
-      "summary": "RBI eases daily CRR requirement to from What does it mean",
+      "published_at_utc": "2026-11-29T05:18:58+00:00",
+      "published_at_ist": "2026-11-29T10:48:58+05:30",
+      "summary": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unrest: an exclusive series from The Hindu analysing the price-rise scenario",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "d2fdacf907ac77a5",
-      "title": "One community favoured: Ex-CJI flags bias in judicial appointments to President",
-      "url": "https://www.indiatoday.in/india/law-news/story/former-chief-justice-of-india-br-gavai-letter-president-droupadi-murmu-diversity-judicial-appointments-3048293-2026-11-27?utm_source=rss",
+      "id": "ff111689dc1bf8fa",
+      "title": "स्कॉर्पियो के चारों टायर खोल ले गए चोर, ईंट-पत्थरों पर खड़ी कर दी गाड़ी... मालिक ने CCTV चेक किया तो खुला राज",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/thieves-stole-all-tires-scorpio-n-parked-outside-house-suv-bricks-stones-cctv-lcla-strc-2709642-2026-11-29?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -346,14 +305,106 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/former-chief-justice-of-india-br-gavai-letter-president-droupadi-murmu-diversity-judicial-appointments-3048293-2026-11-27?utm_source=rss"
+          "url": "https://www.aajtak.in/uttar-pradesh/story/thieves-stole-all-tires-scorpio-n-parked-outside-house-suv-bricks-stones-cctv-lcla-strc-2709642-2026-11-29?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-27T11:50:29+00:00",
-      "published_at_ist": "2026-11-27T17:20:29+05:30",
-      "summary": "One community favoured ExCJI flags bias in judicial appointments to President",
-      "category": "Politics & Governance",
-      "importance_score": 2,
+      "published_at_utc": "2026-11-29T09:06:02+00:00",
+      "published_at_ist": "2026-11-29T14:36:02+05:30",
+      "summary": "CCTV",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "8cc694e4f1139aa8",
+      "title": "फवाद खान-माहिरा की सीरीज पर भारत में लगा ब्रेक, विरोध के बीच नेटफ्लिक्स का बड़ा फैसला",
+      "url": "https://www.aajtak.in/entertainment/news/story/netflix-will-not-release-pakistani-series-jo-bachay-hain-sang-samet-lo-in-india-tmovf-dskc-2709633-2026-11-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/entertainment/news/story/netflix-will-not-release-pakistani-series-jo-bachay-hain-sang-samet-lo-in-india-tmovf-dskc-2709633-2026-11-29?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/defence-news/story/pakistan-troops-deploy-to-saudi-arabia-amid-houthi-attacks-dskc-2709615-2026-11-29?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/sports/cricket/story/dhruv-jurel-father-nem-chand-jurel-kargil-war-letter-story-army-salute-celebration-new-zealand-tour-tspoa-dskc-2709612-2026-11-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-11-29T09:06:02+00:00",
+      "published_at_ist": "2026-11-29T14:36:02+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "6f94d0b50a0bda0a",
+      "title": "GDS की नौकरी में क्या होती है TRCA? जिससे तय होती है सैलरी! कैसे होती है बढ़ोतरी?",
+      "url": "https://www.aajtak.in/education/career/story/gds-trca-allowance-bpm-abpm-salary-details-ngix-dskc-2709621-2026-11-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/education/career/story/gds-trca-allowance-bpm-abpm-salary-details-ngix-dskc-2709621-2026-11-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-11-29T09:06:02+00:00",
+      "published_at_ist": "2026-11-29T14:36:02+05:30",
+      "summary": "GDS TRCA",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "66f89b4e2ab6f6b8",
+      "title": "गले में 75 तोला सोना, साथ में थाईलैंड के 3 विदेशी डॉग... अलवर में छाए गोल्डमैन",
+      "url": "https://www.aajtak.in/rajasthan/story/alwar-dog-show-delhi-goldman-devendra-75-tola-gold-thailand-dogs-lover-devendra-lcly-strc-2709620-2026-11-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/rajasthan/story/alwar-dog-show-delhi-goldman-devendra-75-tola-gold-thailand-dogs-lover-devendra-lcly-strc-2709620-2026-11-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-11-29T09:06:02+00:00",
+      "published_at_ist": "2026-11-29T14:36:02+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "6c1a7a8cdcef4bec",
+      "title": "Samsung Galaxy S25 gets Rs 20,645 discount: No conditions",
+      "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-20645-discount-no-conditions-287886-28-11-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-20645-discount-no-conditions-287886-28-11-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
+      "summary": "Samsung Galaxy S gets Rs discount No conditions",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
@@ -370,8 +421,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-with-big-price-drop-287868-27-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
       "summary": "Samsung Galaxy S Ultra available with big price drop",
       "category": "India & General",
       "importance_score": 1,
@@ -391,8 +442,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-gets-massive-discount-during-croma-black-friday-sale-287867-27-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
       "summary": "iPhone Pro Max gets massive discount during Croma Black Friday sale",
       "category": "India & General",
       "importance_score": 1,
@@ -412,8 +463,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-rs-69000-discount-on-black-friday-details-here-287859-27-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
       "summary": "Samsung Galaxy S Ultra gets Rs discount on Black Friday details here",
       "category": "India & General",
       "importance_score": 1,
@@ -433,8 +484,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drop-alert-check-deiphone-17-price-drops-by-up-to-rs-13000-details-hereal-here-copy-287850-27-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
       "summary": "iPhone price drops by up to Rs details here",
       "category": "India & General",
       "importance_score": 1,
@@ -454,17 +505,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-cut-by-rs-12910-full-details-inside-287833-26-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
+      "published_at_utc": "2026-11-29T09:05:02+00:00",
+      "published_at_ist": "2026-11-29T14:35:02+05:30",
       "summary": "iPhone price cut by Rs Full details inside",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "eeb2d41df11d8abe",
-      "title": "iPhone 17 Pro available under Rs 55,000, check deal here",
-      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-available-under-rs-55000-check-deal-here-287823-26-11-2026?utm_source=rss",
+      "id": "a0dbb461eed8ca4d",
+      "title": "Tourist in Thailand goes house to house, folds strangers' laundry. CCTV captures it",
+      "url": "https://www.indiatoday.in/trending-news/story/tourist-in-thailand-goes-house-to-house-folds-strangers-laundry-cctv-captures-it-3049569-2026-11-29?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -472,108 +523,28 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-available-under-rs-55000-check-deal-here-287823-26-11-2026?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-28T09:10:05+00:00",
-      "published_at_ist": "2026-11-28T14:40:05+05:30",
-      "summary": "iPhone Pro available under Rs check deal here",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "a4eb56b0894af6cf",
-      "title": "Anthropic denies Claude sabotages AI research, explains what is actually happening",
-      "url": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28?utm_source=rss"
+          "url": "https://www.indiatoday.in/trending-news/story/tourist-in-thailand-goes-house-to-house-folds-strangers-laundry-cctv-captures-it-3049569-2026-11-29?utm_source=rss"
         },
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-28T09:06:10+00:00",
-      "published_at_ist": "2026-11-28T14:36:10+05:30",
-      "summary": "Anthropic denies Claude sabotages AI research explains what is actually happening",
-      "category": "Technology & Science",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8910c405e2a357ba",
-      "title": "सुरेश रैना के बर्थडे पर ग्लैमरस लुक में छाईं प्रियंका चौधरी, कैरेमल साड़ी के साथ पहना लाखों मोतियों से सजा ब्लाउज! पति के लिए लिखा रोमांटिक मैसेज, PHOTO",
-      "url": "https://www.aajtak.in/lifestyle/fashion/photo/suresh-raina-birthday-wife-priyanka-look-stylish-in-saree-romantic-wish-suresh-raina-ke-janamdin-pe-chayin-priyanka-tvisp-2708629-2026-11-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
+          "url": "https://www.indiatoday.in/trending-news/story/tourist-in-thailand-goes-house-to-house-folds-strangers-laundry-cctv-captures-it-3049569-2026-11-29?utm_source=rss"
+        },
         {
           "source": "India Today",
-          "url": "https://www.aajtak.in/lifestyle/fashion/photo/suresh-raina-birthday-wife-priyanka-look-stylish-in-saree-romantic-wish-suresh-raina-ke-janamdin-pe-chayin-priyanka-tvisp-2708629-2026-11-28?utm_source=rss"
+          "url": "https://www.indiatoday.in/trending-news/story/tourist-in-thailand-goes-house-to-house-folds-strangers-laundry-cctv-captures-it-3049569-2026-11-29?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-11-28T09:06:02+00:00",
-      "published_at_ist": "2026-11-28T14:36:02+05:30",
-      "summary": "PHOTO",
+      "published_at_utc": "2026-11-29T09:00:54+00:00",
+      "published_at_ist": "2026-11-29T14:30:54+05:30",
+      "summary": "Tourist in Thailand goes house to house folds strangers laundry CCTV captures it",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "230dca803a2c3cec",
-      "title": "'नारी शक्ति से किया वादा हर हाल में निभाएंगे', परिसीमन और महिला आरक्षण बिल पर बोले PM मोदी",
-      "url": "https://www.aajtak.in/india/news/story/pm-narendra-modi-statement-on-womens-reservation-delimitation-bill-lok-sabha-seats-ntc-apdy-dskc-2708627-2026-11-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/india/news/story/pm-narendra-modi-statement-on-womens-reservation-delimitation-bill-lok-sabha-seats-ntc-apdy-dskc-2708627-2026-11-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-28T09:06:02+00:00",
-      "published_at_ist": "2026-11-28T14:36:02+05:30",
-      "summary": "PM",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "4542723c60af763f",
-      "title": "इस सस्ती 7-सीटर कार का जलवा! 70% ने खरीदा CNG मॉडल",
-      "url": "https://www.aajtak.in/visualstories/auto/maruti-ertiga-cng-sales-share-october-2026-auaw-287875-28-11-2026?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/visualstories/auto/maruti-ertiga-cng-sales-share-october-2026-auaw-287875-28-11-2026?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-28T09:06:02+00:00",
-      "published_at_ist": "2026-11-28T14:36:02+05:30",
-      "summary": "CNG",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8719733e83e0a500",
-      "title": "Yogi Adityanath To Open NDTV Creators Manch Event In Varanasi Shortly",
-      "url": "https://www.ndtv.com/india-news/ndtv-creators-manch-2026-yogi-adityanath-to-open-three-day-event-in-varanasi-12378895#publisher=newsstand",
+      "id": "bff87beaff76ac9c",
+      "title": "Over 33,000 Runners Take Part In Adani Ahmedabad Marathon, Run4OurSoldiers",
+      "url": "https://www.ndtv.com/ahmedabad-news/over-33-000-runners-take-part-in-adani-ahmedabad-marathon-run4oursoldiers-12391800#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -581,41 +552,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/ndtv-creators-manch-2026-yogi-adityanath-to-open-three-day-event-in-varanasi-12378895#publisher=newsstand"
+          "url": "https://www.ndtv.com/ahmedabad-news/over-33-000-runners-take-part-in-adani-ahmedabad-marathon-run4oursoldiers-12391800#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T08:12:25+00:00",
-      "published_at_ist": "2026-11-28T13:42:25+05:30",
-      "summary": "The three-day event is being held at Namo Ghat",
+      "published_at_utc": "2026-11-29T08:51:25+00:00",
+      "published_at_ist": "2026-11-29T14:21:25+05:30",
+      "summary": "People take part in #Run4OurSoldiers marathon in Ahmedabad on Sunday",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "69100c93ecd81c96",
-      "title": "Alliance Done, BJP And Akali Dal Begin Seat-Sharing Talks, But Challenges Remain",
-      "url": "https://www.ndtv.com/india-news/punjab-assembly-elections-alliance-done-bjp-and-akali-dal-begin-seat-sharing-talks-but-challenges-remain-12388183#publisher=newsstand",
-      "source": "NDTV",
+      "id": "5245b10b2b77b9dc",
+      "title": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/punjab-assembly-elections-alliance-done-bjp-and-akali-dal-begin-seat-sharing-talks-but-challenges-remain-12388183#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece"
         }
       ],
-      "published_at_utc": "2026-11-28T08:00:31+00:00",
-      "published_at_ist": "2026-11-28T13:30:31+05:30",
-      "summary": "BJP's Punjab leader Gurdarshan Singh Saini met Haryana Chief Minister Nayab Saini on Friday",
+      "published_at_utc": "2026-11-29T08:37:38+00:00",
+      "published_at_ist": "2026-11-29T14:07:38+05:30",
+      "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
       "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "ce6da76a3a1b7be7",
-      "title": "Minor Driving Scorpio Injures 40-Year-Old Pedestrian In Delhi",
-      "url": "https://www.ndtv.com/delhi-news/minor-driving-scorpio-injures-40-year-old-pedestrian-in-delhis-paharganj-12388260#publisher=newsstand",
+      "id": "55383f87cfffe52b",
+      "title": "Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis",
+      "url": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -623,20 +594,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/delhi-news/minor-driving-scorpio-injures-40-year-old-pedestrian-in-delhis-paharganj-12388260#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T07:49:40+00:00",
-      "published_at_ist": "2026-11-28T13:19:40+05:30",
-      "summary": "Police also learnt that two other minors sustained minor injuries in the accident.",
+      "published_at_utc": "2026-11-29T08:36:53+00:00",
+      "published_at_ist": "2026-11-29T14:06:53+05:30",
+      "summary": "Houthis have intensified attacks on the Saudi in recent days",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "4f431c6874825f25",
-      "title": "The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?",
-      "url": "https://www.ndtv.com/business-news/destination-wedding-in-india-vs-abroad-how-much-can-couples-save-12380411#publisher=newsstand",
+      "id": "fea9dc0f031ba07b",
+      "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece"
+        }
+      ],
+      "published_at_utc": "2026-11-29T08:36:28+00:00",
+      "published_at_ist": "2026-11-29T14:06:28+05:30",
+      "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "98c504c5f6b0b0c8",
+      "title": "'Will Place My Head At Sharad Pawar's Feet And Apologise If...': Congress MLA On 'Backstabber' Remark",
+      "url": "https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -644,20 +636,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/destination-wedding-in-india-vs-abroad-how-much-can-couples-save-12380411#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T07:34:04+00:00",
-      "published_at_ist": "2026-11-28T13:04:04+05:30",
-      "summary": "The biggest mistake families can make is comparing wedding packages without calculating the total cost.",
+      "published_at_utc": "2026-11-29T08:22:26+00:00",
+      "published_at_ist": "2026-11-29T13:52:26+05:30",
+      "summary": "Vijay Wadettiwar said he would quit politics if Sharad Pawar asks him to do so",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "fce554d0fef10249",
-      "title": "60-Year-Old Woman Thrashed, Raped Inside Toilet At Railway Station In Mumbai",
-      "url": "https://www.ndtv.com/mumbai-news/60-year-old-woman-thrashed-raped-inside-toilet-at-ghatkopar-railway-station-in-mumbai-12388159#publisher=newsstand",
+      "id": "bd2f4dac5fd1beaa",
+      "title": "Pakistani Man Crosses Line Of Control, Enters J&K's Poonch, Gets Arrested",
+      "url": "https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -665,20 +657,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/mumbai-news/60-year-old-woman-thrashed-raped-inside-toilet-at-ghatkopar-railway-station-in-mumbai-12388159#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T07:19:22+00:00",
-      "published_at_ist": "2026-11-28T12:49:22+05:30",
-      "summary": "A man secretly followed the elderly woman into the public washroom and forced himself on her.",
+      "published_at_utc": "2026-11-29T08:21:45+00:00",
+      "published_at_ist": "2026-11-29T13:51:45+05:30",
+      "summary": "Arrested Pakistani national has been identified as Mohammad Jameel, a resident of Kakuta.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "2cb0a7126524c5d1",
-      "title": "Why Imported Whisky Costs Double In India: The Hidden Price Trail",
-      "url": "https://www.ndtv.com/business-news/why-imported-whisky-costs-double-in-india-the-hidden-alcohol-price-trail-12388110#publisher=newsstand",
+      "id": "1521620f574f594f",
+      "title": "Ex-Pak Soldier Declares Armed Uprising In PoK As Terror Group Jaish Leads Talks",
+      "url": "https://www.ndtv.com/world-news/ex-pakistan-soldier-declares-armed-uprising-in-pok-as-terror-group-jaish-leads-talks-12391951#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -686,20 +678,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/why-imported-whisky-costs-double-in-india-the-hidden-alcohol-price-trail-12388110#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/ex-pakistan-soldier-declares-armed-uprising-in-pok-as-terror-group-jaish-leads-talks-12391951#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T07:04:00+00:00",
-      "published_at_ist": "2026-11-28T12:34:00+05:30",
-      "summary": "India's liquor market has a complicated tax structure.",
-      "category": "Business & Economy",
+      "published_at_utc": "2026-11-29T08:20:12+00:00",
+      "published_at_ist": "2026-11-29T13:50:12+05:30",
+      "summary": "Over the last two years a civilian non-violent movement has been going on in PoK",
+      "category": "Security & Defence",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f40cd42a44b601be",
-      "title": "Haryana Gangster's Lover Led His Rivals To Him. He Escapes Firing By Minutes",
-      "url": "https://www.ndtv.com/india-news/mystery-woman-in-rohtak-firing-was-gangster-sunny-ritolias-lover-cops-12387801#publisher=newsstand",
+      "id": "682ae33e32b82a0b",
+      "title": "Maharashtra Man Stabbed To Death With Knife, Fingers Chopped Off Over \"Activism\"",
+      "url": "https://www.ndtv.com/india-news/akola-man-murder-news-maharashtra-man-stabbed-to-death-with-knife-in-akola-fingers-chopped-off-over-activism-12391743#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -707,20 +699,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/mystery-woman-in-rohtak-firing-was-gangster-sunny-ritolias-lover-cops-12387801#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/akola-man-murder-news-maharashtra-man-stabbed-to-death-with-knife-in-akola-fingers-chopped-off-over-activism-12391743#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T06:57:39+00:00",
-      "published_at_ist": "2026-11-28T12:27:39+05:30",
-      "summary": "The attack resulted in the killing of four young men.",
+      "published_at_utc": "2026-11-29T07:17:06+00:00",
+      "published_at_ist": "2026-11-29T12:47:06+05:30",
+      "summary": "Police have formed three teams to trace the attackers, who remain on the run.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "1517a4b8698819d9",
-      "title": "Stock Market: This Defence Stock Turns Multibagger In 2026, Jumps 200%: Do You Own?",
-      "url": "https://www.ndtv.com/business-news/stock-market-news-this-defence-stock-turns-multibagger-in-2026-jumps-200-do-you-own-12388089#publisher=newsstand",
+      "id": "497e50b08f2b9dd2",
+      "title": "Bihar Woman, 30, Found Dead In Paddy Field, Family Alleges Murder By Lover",
+      "url": "https://www.ndtv.com/india-news/bihar-woman-30-found-dead-in-paddy-field-family-alleges-murder-by-lover-12391755#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -728,20 +720,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/stock-market-news-this-defence-stock-turns-multibagger-in-2026-jumps-200-do-you-own-12388089#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/bihar-woman-30-found-dead-in-paddy-field-family-alleges-murder-by-lover-12391755#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T06:56:05+00:00",
-      "published_at_ist": "2026-11-28T12:26:05+05:30",
-      "summary": "Sensex, Nifty News: The stock has also delivered returns of around 165% over the past year.",
-      "category": "Business & Economy",
+      "published_at_utc": "2026-11-29T07:11:14+00:00",
+      "published_at_ist": "2026-11-29T12:41:14+05:30",
+      "summary": "The woman has been identified as Neelu Kumari, wife of Uday Kumar and a resident of Munger.",
+      "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "cb2c1123d45c5b28",
-      "title": "Coliform Bacteria Found In Bisleri Water Sample. Firm Says Product Is Safe",
-      "url": "https://www.ndtv.com/india-news/bisleri-water-fails-lab-tests-coliform-bacteria-found-in-one-sample-report-12386738#publisher=newsstand",
+      "id": "eeb86daeff7ce250",
+      "title": "Rahul Gandhi Asks \"Brother\" MK Stalin To Rethink Delimitation, Gets A Reply",
+      "url": "https://www.ndtv.com/india-news/rahul-gandhi-asks-brother-mk-stalin-to-rethink-delimitation-gets-a-reply-12391628#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -749,12 +741,33 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/bisleri-water-fails-lab-tests-coliform-bacteria-found-in-one-sample-report-12386738#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/rahul-gandhi-asks-brother-mk-stalin-to-rethink-delimitation-gets-a-reply-12391628#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-11-28T06:51:59+00:00",
-      "published_at_ist": "2026-11-28T12:21:59+05:30",
-      "summary": "The regulator prohibited the sale of only one batch on August 12, 2026.",
+      "published_at_utc": "2026-11-29T07:06:13+00:00",
+      "published_at_ist": "2026-11-29T12:36:13+05:30",
+      "summary": "MK Stalin and Rahul Gandhi",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f13657c8e618ff5b",
+      "title": "Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions",
+      "url": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-11-29T07:05:23+00:00",
+      "published_at_ist": "2026-11-29T12:35:23+05:30",
+      "summary": "MK Stalin, Mallikarjun Kharge and Sharad Pawar",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false

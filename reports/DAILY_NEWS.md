@@ -1,132 +1,93 @@
 # India Daily News Brief
 
-> Published: 28 November 2026, 02:45 PM IST  
+> Published: 29 November 2026, 02:41 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **9**
+- Major stories highlighted: **4**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **Politics & Governance:** 16
-- **India & General:** 15
-- **Business & Economy:** 3
-- **Technology & Science:** 1
+- **India & General:** 19
+- **Politics & Governance:** 12
+- **Security & Defence:** 2
+- **Business & Economy:** 1
+- **Climate & Environment:** 1
 
 ## Major stories
 
-### 1. [Supreme Court clears way for Hockey India election on December 5, sets aside Orissa HC orders](https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece)
+### 1. [Aircraft aborted landing sequence as major earthquake hit Los Angeles](https://www.indiatoday.in/newsmo/short-videos/aircraft-aborted-landing-sequence-as-major-earthquake-hit-los-angeles-3049579-2026-11-29?utm_source=rss)
 
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 28 Nov 2026, 02:40 PM IST
-- **Summary:** The bench said grievances of Hockey Odisha will be redressed by a committee headed by ex-apex court judge Justice A.K. Sikri
+- **Category:** Climate & Environment
+- **Source(s):** India Today
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 29 Nov 2026, 02:00 PM IST
+- **Summary:** Aircraft aborted landing sequence as major earthquake hit Los Angeles
 
-### 2. [Supreme Court refuses to entertain plea to reduce minimum age for contesting elections](https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 28 Nov 2026, 01:38 PM IST
-- **Summary:** When the bench observed that it was not an appropriate petition, the counsel said, ‘The respondent can just inform the petitioner what is the outcome of his representation’
-
-### 3. [Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; access restricted to select witnesses](https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece)
+### 2. [Denied ticket for Punjab polls, AAP Chamkaur Sahib MLA Charanjit Singh joins SAD](https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 02:30 PM IST
-- **Summary:** Supreme Court declared that Executive authorities had wilfully disobeyed the orders of the court over the failure to light the ceremonial Karthigai Deepam at the disputed stone pillar on Thirupparankundram
+- **Published:** 29 Nov 2026, 12:17 PM IST
+- **Summary:** After the AAP denied him a ticket, Mr. Singh, who had emerged as a giant slayer after defeating former Chief Minister and Congress leader Charanjit Singh Channi in the 2022 Assembly polls, had said that he would contest the elections at any cost
 
-### 4. [Thirupparankundram row: Palaniswami condemns TVK-led govt. over Supreme Court’s remarks](https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 01:19 PM IST
-- **Summary:** The law, the Constitution, and the Supreme Court must be treated with dignity, he said
-
-### 5. [In Kolkata, the BJP redraws power lines](https://www.thehindu.com/news/cities/kolkata/in-kolkata-the-bjp-redraws-power-lines/article71749683.ece)
+### 3. [Congress sets up two election-related panels in Uttar Pradesh](https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sets-up-two-election-related-panels-in-uttar-pradesh/article71756949.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 12:13 PM IST
-- **Summary:** The BJP government in West Bengal has taken up a delimitation exercise of civic bodies of the twin cities of Kolkata and Howrah, increasing the number of wards in both municipal corporations. Opposition parties have claimed there has been gerrymandering. Elections will impact over seven million people. Shrabana Chatter
+- **Published:** 29 Nov 2026, 10:49 AM IST
+- **Summary:** The Congress also set up a Political Affairs Committee with additional ex officio members
 
-### 6. [Ten pillars of Nepal-India vision statement issued during Prime Minister Balendra Shah’s visit](https://www.thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 11:18 AM IST
-- **Summary:** Indian and Nepali delegations came up with the ten-pillar vision document titled ‘Viksit Bharat-Samunnat Nepal: Reimagining the Partnership’
-
-### 7. [Why the Supreme Court wants red warning labels on unhealthy packaged foods \| Explained](https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece)
+### 4. [Rajasthan panchayat elections: Congress wins 257 up-pradhan seats](https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 11:12 AM IST
-- **Summary:** The Supreme Court, earlier this week, directed the FSSAI to introduce a single-phase front-of-pack nutrition labelling (FoPNL) regime and gave the regulator four months to finalise the draft regulations
-
-### 8. [Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice](https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 28 Nov 2026, 10:33 AM IST
-- **Summary:** Bench directs Tamil Nadu Chief Secretary, DGP, Madurai District Collector, temple authorities to be present for next hearing on Dec. 15; court sees ‘pre-meditated conspiracy' between State and temple trustees
-
-### 9. [Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind](https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss)
-
-- **Category:** Politics & Governance
-- **Source(s):** BBC News India
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 27 Nov 2026, 06:17 AM IST
-- **Summary:** The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.
+- **Published:** 29 Nov 2026, 03:11 AM IST
+- **Summary:** The BJP registered a strong presence in Udaipur, Pali and Deeg districts, while the Congress showed an impressive performance in Jaisalmer, Rajsamand and Sawai Madhopur districts
 
 ## All collected stories
 
-- [Supreme Court clears way for Hockey India election on December 5, sets aside Orissa HC orders](https://www.thehindu.com/news/national/supreme-court-clears-way-for-hockey-india-election-on-december-5-sets-aside-orissa-hc-orders/article71754025.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court refuses to entertain plea to reduce minimum age for contesting elections](https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece) — **Politics & Governance** · The Hindu
-- [Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; access restricted to select witnesses](https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece) — **Politics & Governance** · The Hindu
-- [Thirupparankundram row: Palaniswami condemns TVK-led govt. over Supreme Court’s remarks](https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece) — **Politics & Governance** · The Hindu
-- [In Kolkata, the BJP redraws power lines](https://www.thehindu.com/news/cities/kolkata/in-kolkata-the-bjp-redraws-power-lines/article71749683.ece) — **Politics & Governance** · The Hindu
-- [Ten pillars of Nepal-India vision statement issued during Prime Minister Balendra Shah’s visit](https://www.thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece) — **Politics & Governance** · The Hindu
-- [Why the Supreme Court wants red warning labels on unhealthy packaged foods \| Explained](https://www.thehindu.com/sci-tech/health/why-the-supreme-court-wants-red-warning-labels-on-unhealthy-packaged-foods-explained/article71753487.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court orders Karthigai Deepam to be lit at ‘deepathoon’ on November 28; issues contempt notice](https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece) — **Politics & Governance** · The Hindu
-- [Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind](https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
-- [INDIA bloc leaders meet at Kharge’s residence to discuss joint strategy ahead of Parliament’s special sitting](https://www.thehindu.com/news/national/parliaments-special-sitting-india-bloc-floor-leaders-deliberate-joint-strategy/article71753841.ece) — **Politics & Governance** · The Hindu
-- [Boost To Centre As DMK Declares Support For Delimitation Bill](https://www.ndtv.com/india-news/parliament-special-session-boost-to-centre-as-dmk-declares-support-for-delimitation-bill-12387945#publisher=newsstand) — **Politics & Governance** · NDTV
-- [President Murmu says maritime domain increasingly important in interconnected world](https://www.thehindu.com/news/national/kerala/president-murmu-says-maritime-domain-increasingly-important-in-interconnected-world/article71753670.ece) — **Politics & Governance** · The Hindu
-- [DMK MPs’ meeting demands fair delimitation based on 1971 census](https://www.thehindu.com/news/national/tamil-nadu/dmk-mps-meeting-demands-fair-delimitation-based-on-1971-census/article71753766.ece) — **Politics & Governance** · The Hindu
-- [Centre’s delimitation fix steadies Yogi Adityanath’s nerves ahead of polls](https://www.thehindu.com/news/national/uttar-pradesh/centres-delimitation-fix-steadies-yogi-adityanaths-nerves-ahead-of-polls/article71753568.ece) — **Politics & Governance** · The Hindu
-- [RBI eases daily CRR requirement to 90% from 99%. What does it mean?](https://www.indiatoday.in/business/story/rbi-eases-daily-crr-requirement-to-90-from-99-what-does-it-mean-3048503-2026-11-27?utm_source=rss) — **Business & Economy** · India Today
-- [One community favoured: Ex-CJI flags bias in judicial appointments to President](https://www.indiatoday.in/india/law-news/story/former-chief-justice-of-india-br-gavai-letter-president-droupadi-murmu-diversity-judicial-appointments-3048293-2026-11-27?utm_source=rss) — **Politics & Governance** · India Today
+- [Aircraft aborted landing sequence as major earthquake hit Los Angeles](https://www.indiatoday.in/newsmo/short-videos/aircraft-aborted-landing-sequence-as-major-earthquake-hit-los-angeles-3049579-2026-11-29?utm_source=rss) — **Climate & Environment** · India Today
+- [Denied ticket for Punjab polls, AAP Chamkaur Sahib MLA Charanjit Singh joins SAD](https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece) — **Politics & Governance** · The Hindu
+- [Congress sets up two election-related panels in Uttar Pradesh](https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sets-up-two-election-related-panels-in-uttar-pradesh/article71756949.ece) — **Politics & Governance** · The Hindu
+- [Rajasthan panchayat elections: Congress wins 257 up-pradhan seats](https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece) — **Politics & Governance** · The Hindu
+- [Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation](https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece) — **Politics & Governance** · The Hindu
+- [Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP](https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece) — **Politics & Governance** · The Hindu
+- [Delimitation Bill Live Updates: Mallikarjun Kharge To Meet MK Stalin, Sharad Pawar Ahead Of Parliament Session](https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Bangladesh Cadet Named Best Foreign Trainee At Indian Naval Academy](https://www.ndtv.com/india-news/bangladesh-cadet-named-best-foreign-trainee-at-indian-naval-academy-12391878#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills](https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece) — **Politics & Governance** · The Hindu
+- [New Bills will expand Presidential electoral college, dilute value of MP-MLA votes](https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece) — **Politics & Governance** · The Hindu
+- [Delimitation in India’s strategic periphery: a national security blind spot](https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-in-indias-strategic-periphery-a-national-security-blind-spot/article71754170.ece) — **Security & Defence** · The Hindu
+- [Tamil Nadu government flags Centre’s lack of response on Chennai’s second airport, writes to Cabinet Secretary](https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece) — **Politics & Governance** · The Hindu
+- [Surging prices, stagnant wages hit household budget](https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece) — **Business & Economy** · The Hindu
+- [स्कॉर्पियो के चारों टायर खोल ले गए चोर, ईंट-पत्थरों पर खड़ी कर दी गाड़ी... मालिक ने CCTV चेक किया तो खुला राज](https://www.aajtak.in/uttar-pradesh/story/thieves-stole-all-tires-scorpio-n-parked-outside-house-suv-bricks-stones-cctv-lcla-strc-2709642-2026-11-29?utm_source=rss) — **India & General** · India Today
+- [फवाद खान-माहिरा की सीरीज पर भारत में लगा ब्रेक, विरोध के बीच नेटफ्लिक्स का बड़ा फैसला](https://www.aajtak.in/entertainment/news/story/netflix-will-not-release-pakistani-series-jo-bachay-hain-sang-samet-lo-in-india-tmovf-dskc-2709633-2026-11-29?utm_source=rss) — **India & General** · India Today
+- [GDS की नौकरी में क्या होती है TRCA? जिससे तय होती है सैलरी! कैसे होती है बढ़ोतरी?](https://www.aajtak.in/education/career/story/gds-trca-allowance-bpm-abpm-salary-details-ngix-dskc-2709621-2026-11-29?utm_source=rss) — **India & General** · India Today
+- [गले में 75 तोला सोना, साथ में थाईलैंड के 3 विदेशी डॉग... अलवर में छाए गोल्डमैन](https://www.aajtak.in/rajasthan/story/alwar-dog-show-delhi-goldman-devendra-75-tola-gold-thailand-dogs-lover-devendra-lcly-strc-2709620-2026-11-29?utm_source=rss) — **India & General** · India Today
+- [Samsung Galaxy S25 gets Rs 20,645 discount: No conditions](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-20645-discount-no-conditions-287886-28-11-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S25 Ultra available with big price drop](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-with-big-price-drop-287868-27-11-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 Pro Max gets massive discount during Croma Black Friday sale](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-gets-massive-discount-during-croma-black-friday-sale-287867-27-11-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Ultra gets Rs 69,000 discount on Black Friday, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-rs-69000-discount-on-black-friday-details-here-287859-27-11-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 price drops by up to Rs 13,000, details here](https://www.indiatoday.in/visualstories/technology/iphone-17-price-drop-alert-check-deiphone-17-price-drops-by-up-to-rs-13000-details-hereal-here-copy-287850-27-11-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 16 price cut by Rs 12,910: Full details inside](https://www.indiatoday.in/visualstories/technology/iphone-16-price-cut-by-rs-12910-full-details-inside-287833-26-11-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 17 Pro available under Rs 55,000, check deal here](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-available-under-rs-55000-check-deal-here-287823-26-11-2026?utm_source=rss) — **India & General** · India Today
-- [Anthropic denies Claude sabotages AI research, explains what is actually happening](https://www.indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28?utm_source=rss) — **Technology & Science** · India Today
-- [सुरेश रैना के बर्थडे पर ग्लैमरस लुक में छाईं प्रियंका चौधरी, कैरेमल साड़ी के साथ पहना लाखों मोतियों से सजा ब्लाउज! पति के लिए लिखा रोमांटिक मैसेज, PHOTO](https://www.aajtak.in/lifestyle/fashion/photo/suresh-raina-birthday-wife-priyanka-look-stylish-in-saree-romantic-wish-suresh-raina-ke-janamdin-pe-chayin-priyanka-tvisp-2708629-2026-11-28?utm_source=rss) — **India & General** · India Today
-- ['नारी शक्ति से किया वादा हर हाल में निभाएंगे', परिसीमन और महिला आरक्षण बिल पर बोले PM मोदी](https://www.aajtak.in/india/news/story/pm-narendra-modi-statement-on-womens-reservation-delimitation-bill-lok-sabha-seats-ntc-apdy-dskc-2708627-2026-11-28?utm_source=rss) — **India & General** · India Today
-- [इस सस्ती 7-सीटर कार का जलवा! 70% ने खरीदा CNG मॉडल](https://www.aajtak.in/visualstories/auto/maruti-ertiga-cng-sales-share-october-2026-auaw-287875-28-11-2026?utm_source=rss) — **India & General** · India Today
-- [Yogi Adityanath To Open NDTV Creators Manch Event In Varanasi Shortly](https://www.ndtv.com/india-news/ndtv-creators-manch-2026-yogi-adityanath-to-open-three-day-event-in-varanasi-12378895#publisher=newsstand) — **India & General** · NDTV
-- [Alliance Done, BJP And Akali Dal Begin Seat-Sharing Talks, But Challenges Remain](https://www.ndtv.com/india-news/punjab-assembly-elections-alliance-done-bjp-and-akali-dal-begin-seat-sharing-talks-but-challenges-remain-12388183#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Minor Driving Scorpio Injures 40-Year-Old Pedestrian In Delhi](https://www.ndtv.com/delhi-news/minor-driving-scorpio-injures-40-year-old-pedestrian-in-delhis-paharganj-12388260#publisher=newsstand) — **India & General** · NDTV
-- [The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?](https://www.ndtv.com/business-news/destination-wedding-in-india-vs-abroad-how-much-can-couples-save-12380411#publisher=newsstand) — **India & General** · NDTV
-- [60-Year-Old Woman Thrashed, Raped Inside Toilet At Railway Station In Mumbai](https://www.ndtv.com/mumbai-news/60-year-old-woman-thrashed-raped-inside-toilet-at-ghatkopar-railway-station-in-mumbai-12388159#publisher=newsstand) — **India & General** · NDTV
-- [Why Imported Whisky Costs Double In India: The Hidden Price Trail](https://www.ndtv.com/business-news/why-imported-whisky-costs-double-in-india-the-hidden-alcohol-price-trail-12388110#publisher=newsstand) — **Business & Economy** · NDTV
-- [Haryana Gangster's Lover Led His Rivals To Him. He Escapes Firing By Minutes](https://www.ndtv.com/india-news/mystery-woman-in-rohtak-firing-was-gangster-sunny-ritolias-lover-cops-12387801#publisher=newsstand) — **India & General** · NDTV
-- [Stock Market: This Defence Stock Turns Multibagger In 2026, Jumps 200%: Do You Own?](https://www.ndtv.com/business-news/stock-market-news-this-defence-stock-turns-multibagger-in-2026-jumps-200-do-you-own-12388089#publisher=newsstand) — **Business & Economy** · NDTV
-- [Coliform Bacteria Found In Bisleri Water Sample. Firm Says Product Is Safe](https://www.ndtv.com/india-news/bisleri-water-fails-lab-tests-coliform-bacteria-found-in-one-sample-report-12386738#publisher=newsstand) — **India & General** · NDTV
+- [Tourist in Thailand goes house to house, folds strangers' laundry. CCTV captures it](https://www.indiatoday.in/trending-news/story/tourist-in-thailand-goes-house-to-house-folds-strangers-laundry-cctv-captures-it-3049569-2026-11-29?utm_source=rss) — **India & General** · India Today
+- [Over 33,000 Runners Take Part In Adani Ahmedabad Marathon, Run4OurSoldiers](https://www.ndtv.com/ahmedabad-news/over-33-000-runners-take-part-in-adani-ahmedabad-marathon-run4oursoldiers-12391800#publisher=newsstand) — **India & General** · NDTV
+- [Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece) — **Politics & Governance** · The Hindu
+- [Pakistan Says It Will Send Troops To Help Saudi Arabia Fight Houthis](https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand) — **India & General** · NDTV
+- [The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census](https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece) — **Politics & Governance** · The Hindu
+- ['Will Place My Head At Sharad Pawar's Feet And Apologise If...': Congress MLA On 'Backstabber' Remark](https://www.ndtv.com/india-news/delimitation-bill-after-backstabber-dig-at-sharad-pawar-congress-mla-vijay-wadettiwar-to-apologise-if-12391944#publisher=newsstand) — **India & General** · NDTV
+- [Pakistani Man Crosses Line Of Control, Enters J&K's Poonch, Gets Arrested](https://www.ndtv.com/india-news/pakistani-man-crosses-line-of-control-enters-j-ks-poonch-gets-arrested-12391954#publisher=newsstand) — **India & General** · NDTV
+- [Ex-Pak Soldier Declares Armed Uprising In PoK As Terror Group Jaish Leads Talks](https://www.ndtv.com/world-news/ex-pakistan-soldier-declares-armed-uprising-in-pok-as-terror-group-jaish-leads-talks-12391951#publisher=newsstand) — **Security & Defence** · NDTV
+- [Maharashtra Man Stabbed To Death With Knife, Fingers Chopped Off Over "Activism"](https://www.ndtv.com/india-news/akola-man-murder-news-maharashtra-man-stabbed-to-death-with-knife-in-akola-fingers-chopped-off-over-activism-12391743#publisher=newsstand) — **India & General** · NDTV
+- [Bihar Woman, 30, Found Dead In Paddy Field, Family Alleges Murder By Lover](https://www.ndtv.com/india-news/bihar-woman-30-found-dead-in-paddy-field-family-alleges-murder-by-lover-12391755#publisher=newsstand) — **India & General** · NDTV
+- [Rahul Gandhi Asks "Brother" MK Stalin To Rethink Delimitation, Gets A Reply](https://www.ndtv.com/india-news/rahul-gandhi-asks-brother-mk-stalin-to-rethink-delimitation-gets-a-reply-12391628#publisher=newsstand) — **India & General** · NDTV
+- [Top Congress Leaders To Meet MK Stalin, Sharad Pawar Over Delimitation Decisions](https://www.ndtv.com/india-news/mallikarjun-kharge-to-meet-dmk-mk-stalin-and-ncp-sp-sharad-pawar-today-seek-rethink-on-delimitation-decisions-12391330#publisher=newsstand) — **India & General** · NDTV
 
 ## Source health
 
