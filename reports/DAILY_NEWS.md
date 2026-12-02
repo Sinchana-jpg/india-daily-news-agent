@@ -1,55 +1,54 @@
 # India Daily News Brief
 
-> Published: 01 December 2026, 11:25 PM IST  
+> Published: 03 December 2026, 04:40 AM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **6**
+- Major stories highlighted: **5**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **Politics & Governance:** 18
-- **India & General:** 13
-- **Technology & Science:** 2
+- **Politics & Governance:** 19
+- **India & General:** 12
+- **Climate & Environment:** 3
 - **Business & Economy:** 1
-- **Security & Defence:** 1
 
 ## Major stories
 
-### 1. [Left parties flay Delimitation Bill, allege Centre undermining parliamentary democracy, secularism](https://www.thehindu.com/news/national/andhra-pradesh/left-parties-flay-delimitation-bill-allege-centre-undermining-parliamentary-democracy-secularism/article71765465.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 01 Dec 2026, 10:28 PM IST
-- **Summary:** The Left parties and people’s organisations call for State-wide protests with black badges on December 4, coinciding with Prime Minister Narendra Modi's scheduled visit to Andhra Pradesh
-
-### 2. [Supreme Court firms up appointment norms for DGPs](https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece)
+### 1. [Delimitation Bills: Women BJP leaders celebrate in Kolkata](https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 01 Dec 2026, 10:54 PM IST
-- **Summary:** Bench says eligible police officers who have completed 32 years of service (Level-16 pay matrix) will be considered by the Empanelment Committee of UPSC in the first instance
+- **Published:** 03 Dec 2026, 03:38 AM IST
+- **Summary:** State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition
 
-### 3. [YSRCP accuses Andhra Pradesh coalition government of political vendetta](https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-accuses-andhra-pradesh-coalition-government-of-political-vendetta/article71765407.ece)
+### 2. ["Patience": Gadi Eisenkot Vows To Form Israel Government Despite Ally Threat](https://www.ndtv.com/world-news/gadi-eisenkot-vows-to-form-israel-government-despite-ally-threat-12409615#publisher=newsstand)
+
+- **Category:** Politics & Governance
+- **Source(s):** NDTV
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 03 Dec 2026, 03:19 AM IST
+- **Summary:** Israeli prime ministerial hopeful Gadi Eisenkot said late Wednesday he was committed to forming a government after a key ally threatened at the last minute to withhold support.
+
+### 3. [Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls](https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 01 Dec 2026, 10:23 PM IST
-- **Summary:** The party Lok Sabha floor leader alleges false cases against party functionaries and violation of Supreme Court orders over his family’s Tirupati property; seeks safeguards for regional representation in delimitation
+- **Published:** 03 Dec 2026, 01:38 AM IST
+- **Summary:** Jagroop Gill and Kulwant Bazigar’s resignations come days after they were denied tickets by the ruling AAP for the 2027 Punjab Assembly elections
 
-### 4. [Supreme Court-appointed retired judges take charge as administrators of Thirupparankundram temple, issue dress code for devotees](https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece)
+### 4. [Only 2 complaints of police excesses during CJP protest, Supreme Court told](https://www.indiatoday.in/india/law-news/story/cjp-protest-probe-supreme-court-seeks-interim-report-after-two-complaints-cockroach-3052075-2026-12-02?utm_source=rss)
 
 - **Category:** Politics & Governance
-- **Source(s):** The Hindu
+- **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 01 Dec 2026, 10:09 PM IST
-- **Summary:** Men are required to wear a shirt and either a dhoti or full-length trousers and women are advised to wear sari, half-saree (davani), or a churidar with a dupatta.
+- **Published:** 02 Dec 2026, 04:25 PM IST
+- **Summary:** Only complaints of police excesses during CJP protest Supreme Court told
 
 ### 5. [India's Gambhir hits back at critics after NZ draw](https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&at_campaign=rss)
 
@@ -59,51 +58,43 @@
 - **Published:** 01 Dec 2026, 05:16 PM IST
 - **Summary:** India coach Gautam Gambhir hits back at critics after his team selection for the drawn Test series against New Zealand is questioned.
 
-### 6. [Supreme Court strikes down Odisha's DGP eligibility list, orders fresh review](https://www.indiatoday.in/education-today/news/story/odisha-dgp-appointment-supreme-court-quashes-eligibility-list-orders-upsc-review-3051200-2026-12-01?utm_source=rss)
-
-- **Category:** Politics & Governance
-- **Source(s):** India Today
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 01 Dec 2026, 04:25 PM IST
-- **Summary:** Supreme Court strikes down Odishas DGP eligibility list orders fresh review
-
 ## All collected stories
 
-- [Left parties flay Delimitation Bill, allege Centre undermining parliamentary democracy, secularism](https://www.thehindu.com/news/national/andhra-pradesh/left-parties-flay-delimitation-bill-allege-centre-undermining-parliamentary-democracy-secularism/article71765465.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court firms up appointment norms for DGPs](https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece) — **Politics & Governance** · The Hindu
-- [YSRCP accuses Andhra Pradesh coalition government of political vendetta](https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-accuses-andhra-pradesh-coalition-government-of-political-vendetta/article71765407.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court-appointed retired judges take charge as administrators of Thirupparankundram temple, issue dress code for devotees](https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece) — **Politics & Governance** · The Hindu
+- [Delimitation Bills: Women BJP leaders celebrate in Kolkata](https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece) — **Politics & Governance** · The Hindu
+- ["Patience": Gadi Eisenkot Vows To Form Israel Government Despite Ally Threat](https://www.ndtv.com/world-news/gadi-eisenkot-vows-to-form-israel-government-despite-ally-threat-12409615#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls](https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece) — **Politics & Governance** · The Hindu
+- [Only 2 complaints of police excesses during CJP protest, Supreme Court told](https://www.indiatoday.in/india/law-news/story/cjp-protest-probe-supreme-court-seeks-interim-report-after-two-complaints-cockroach-3052075-2026-12-02?utm_source=rss) — **Politics & Governance** · India Today
 - [India's Gambhir hits back at critics after NZ draw](https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
-- [Supreme Court strikes down Odisha's DGP eligibility list, orders fresh review](https://www.indiatoday.in/education-today/news/story/odisha-dgp-appointment-supreme-court-quashes-eligibility-list-orders-upsc-review-3051200-2026-12-01?utm_source=rss) — **Politics & Governance** · India Today
-- [Supriya Sule, Kanimozhi defend their parties’ positions during delimitation debate in Parliament](https://www.thehindu.com/news/national/supriya-sule-kanimozhi-defend-their-parties-positions-during-delimitation-debate-in-parliament/article71765883.ece) — **Politics & Governance** · The Hindu
-- [India’s role in 1971 Liberation War is ‘documented history, not opinion’: MEA](https://www.thehindu.com/news/national/indias-role-in-1971-liberation-war-is-documented-history-not-opinion-mea/article71766299.ece) — **Politics & Governance** · The Hindu
-- [Special Parliament session on delimitation highlights: Grateful to MPs cutting across party lines to support the Bills, PM Modi says](https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece) — **Politics & Governance** · The Hindu
-- ["Closer Than Ever": Eisenkot Vows To Be Israel PM After Coalition With Allies](https://www.ndtv.com/world-news/closer-than-ever-eisenkot-vows-to-be-israel-pm-after-coalition-with-allies-12403233#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Shrapnel From Russian Missile Attack On Kyiv Hits UK Ambassador's Home](https://www.ndtv.com/world-news/shrapnel-from-russian-missile-attack-on-kyiv-hits-uk-ambassadors-home-12403040#publisher=newsstand) — **Security & Defence** · NDTV
-- ["She Was Threatened": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says "Not True"](https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand) — **Politics & Governance** · NDTV
-- ["Our MP Detained In Ghaziabad": Akhilesh Yadav As Parliament Votes On Delimitation](https://www.ndtv.com/india-news/our-mp-detained-in-ghaziabad-akhilesh-yadav-as-parliament-votes-on-delimitation-12402164#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price](https://www.thehindu.com/news/national/haryana//article71770181.ece) — **Politics & Governance** · The Hindu
+- [Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills](https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece) — **Politics & Governance** · The Hindu
+- [Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills](https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece) — **Politics & Governance** · The Hindu
+- [President Murmu relieves L. Murugan of MoS duties after resignation](https://www.thehindu.com/news/national/president-murmu-relieves-l-murugan-of-mos-duties-after-resignation/article71770777.ece) — **Politics & Governance** · The Hindu
+- [Former GP president shot dead in wedding hall in Aurad; father accuses MLA’s son](https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece) — **Politics & Governance** · The Hindu
+- [Karnataka Cabinet: Stamp duty exemption for industries on registration of certain documents](https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-stamp-duty-exemption-for-industries-on-registration-of-certain-documents/article71770674.ece) — **Politics & Governance** · The Hindu
+- [Karnataka Cabinet clears repeal of anti-conversion Act](https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece) — **Politics & Governance** · The Hindu
+- [MPs Rashid, Hanifa’s vote for Delimitation Bill evoke surprise; Ruhullah says ‘smart way of deception’](https://www.thehindu.com/news/national/jammu-and-kashmir/mps-rashid-hanifas-vote-for-delimitation-bill-evoke-surprise-ruhullah-sayssmart-way-of-deception/article71770019.ece) — **Politics & Governance** · The Hindu
+- [Karnataka Cabinet: Cauvery VI Stage approved](https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-cauvery-vi-stage-approved/article71770518.ece) — **Politics & Governance** · The Hindu
+- [Cabinet approves Karnataka AI University Act, BRAINZ](https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece) — **Politics & Governance** · The Hindu
+- [Bengaluru woman shares how she manages life in the city on Rs 27,000 monthly budget](https://www.indiatoday.in/trending-news/story/bengaluru-woman-shares-how-she-manages-life-in-the-city-on-rs-27000-monthly-budget-3052021-2026-12-02?utm_source=rss) — **Business & Economy** · India Today
+- [India wants a bigger parliament – but who wins, who loses?](https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
 - [Modi government's bills to expand parliament clear first hurdle](https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
-- [The rupee, oil and RBI's December dilemma](https://www.indiatoday.in/india-today-insight/story/the-rupee-oil-and-rbis-december-dilemma-3051366-2026-12-01?utm_source=rss) — **Business & Economy** · India Today
-- [Ex-ISRO scientist builds a keyboard for 10 Indian languages after years of research](https://www.indiatoday.in/education-today/news/story/indian-language-keyboard-ka-naada-phonetic-typing-10-languages-3051317-2026-12-01?utm_source=rss) — **Technology & Science** · India Today
-- [India could get a bigger parliament - but will that make democracy stronger?](https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
-- [PM Modi's lunch diplomacy, Opposition's divisions: Delimitation debate heats up in Parliament](https://www.indiatoday.in/programme/5ive-live/video/pm-modis-lunch-diplomacy-oppositions-divisions-delimitation-debate-heats-up-in-parliament-3050577-2026-11-30?utm_source=rss) — **Politics & Governance** · India Today
-- [What lies beneath the tumult within NCP(SP) over support to delimitation Bill? \| Explained](https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece) — **Politics & Governance** · The Hindu
+- [Google Pixel 11 is now cheaper: Here's the latest price](https://www.indiatoday.in/visualstories/technology/google-pixel-11-is-now-cheaper-heres-the-latest-price-288001-02-12-2026?utm_source=rss) — **India & General** · India Today
+- [Samsung Galaxy S25 Ultra price drops by Rs 41,000, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-price-drops-by-rs-41000-details-here-287993-02-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 price drops below Rs 59,000, check deal here](https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-59000-check-deal-here-287970-01-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S25 gets Rs 30,000 discount, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-30000-discount-details-here-287969-01-12-2026?utm_source=rss) — **India & General** · India Today
 - [OnePlus Nord 6 price hike coming, but Flipkart has an offer right now](https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-price-hike-coming-but-flipkart-has-an-offer-right-now-287942-30-11-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S25 FE price drops below Rs 47,000, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-fe-price-drops-below-rs-47000-details-here-287933-30-11-2026?utm_source=rss) — **India & General** · India Today
-- [Google Pixel 10 gets Rs 12,000 discount, details here](https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-12000-discount-details-here-287930-30-11-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 17 Pro gets Rs 80,000 off, check deal here](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-gets-rs-80000-off-check-deal-here-287931-30-11-2026?utm_source=rss) — **India & General** · India Today
-- [Karnataka govt. unveils Urban Solutions Challenge; asks start-ups to come up with sustainability solutions in 6 core areas by December 24](https://www.thehindu.com/news/national/karnataka/karnataka-govt-unveils-urban-solutions-challenge-asks-start-ups-to-come-up-with-sustainability-solutions-in-6-core-areas-by-december-24/article71766242.ece) — **India & General** · The Hindu
-- [मुंबई के माहिम में ज्वेलरी शोरूम पर फायरिंग का मामला, 10 करोड़ की रंगदारी मांगने वाले गैंग का मददगार गिरफ्तार](https://www.aajtak.in/crime/news/story/mumbai-mahim-jewellery-showroom-firing-extortion-10-crore-irfan-namakwala-arrested-ntc-pvzs-rpti-2711817-2026-12-01?utm_source=rss) — **India & General** · India Today
-- [Gold Rate Fall: सोना 1100 रुपये सस्ता... दिल्ली में अब इस भाव पर मिल रहा 10 ग्राम 24 कैरेट गोल्ड](https://www.aajtak.in/business/utility/photo/gold-rate-fall-1st-december-silver-more-crash-from-high-check-10-gram-24-karat-gold-rate-delhi-tutc-2711815-2026-12-01?utm_source=rss) — **India & General** · India Today
-- [22 flights cancelled, several diverted due to poor visibility in Srinagar; air quality hits unprecedented low](https://www.thehindu.com/news/national/jammu-and-kashmir/22-flights-cancelled-several-diverted-due-to-poor-visibility-in-srinagar-air-quality-hits-unprecedented-low/article71765784.ece) — **India & General** · The Hindu
-- [Would have delayed resignation had I known Delimitation Bill was to be tabled: Ruhullah Mehdi](https://www.thehindu.com/news/national/jammu-and-kashmir/would-have-delayed-resignation-had-i-known-delimitation-bill-was-to-be-tabled-ruhullah-mehdi/article71766496.ece) — **Politics & Governance** · The Hindu
-- [Over one lakh workers march through Delhi, seek minimum wage of ₹42,000](https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece) — **India & General** · The Hindu
-- ["Big Day For Nari Shakti": PM Modi On Delimitation Success, Women MPs Cheer](https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand) — **India & General** · NDTV
-- [Hensoldt's Bengaluru Centre To Boost India's Role In Global Defence Tech](https://www.ndtv.com/india-news/hensoldts-bengaluru-centre-to-boost-indias-role-in-global-defence-tech-12403747#publisher=newsstand) — **Technology & Science** · NDTV
-- [In PM Modi's Delimitation Victory, A 'Nuclear' Echo From Manmohan Singh Era](https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-congress-bjp-rahul-gandhi-in-pm-modis-delimitation-victory-a-nuclear-echo-from-manmohan-singh-era-12403344#publisher=newsstand) — **India & General** · NDTV
-- [Canada Government Data Compromised In AI-Enabled Cyberattack](https://www.ndtv.com/world-news/canada-government-data-compromised-in-ai-enabled-cyberattack-12403494#publisher=newsstand) — **Politics & Governance** · NDTV
+- [After 12-hour questioning, Nvidia CEO asked to testify before House Intelligence panel](https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-classified-us-hearing-china-ai-chip-exports-3052546-2026-12-03?utm_source=rss) — **India & General** · India Today
+- [माधुरी दीक्षित के कान के पीछे दिखा छोटा सा डिवाइस, क्या कह रहे हैं एक्सपर्ट्स?](https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-ear-signal-device-ttecm-dskc-2712655-2026-12-02?utm_source=rss) — **India & General** · India Today
+- [T20 क्रिकेट का वर्ल्ड र‍िकॉर्ड, एक ही मैच में बने 582 रन... पहली बार हुआ ऐसा, अभ‍िषेक शर्मा ने अकेले फोड़े 140 रन](https://www.aajtak.in/sports/cricket/story/t20-world-record-582-runs-punjab-vs-mumbai-smat-2026-abhishek-sharma-sarfaraz-tspok-dskc-2712645-2026-12-02?utm_source=rss) — **India & General** · India Today
+- [बलूचिस्तान से खैबर पख्तूनख्वा तक धमाकों और मुठभेड़ से दहला पाकिस्तान, 6 जवानों और 3 बच्चों की मौत, 16 आतंकी ढेर](https://www.aajtak.in/world/story/pakistan-violence-16-militants-killed-6-anf-personnel-dead-in-balochistan-3-children-killed-in-bannu-blast-ntc-apdy-dskc-2712749-2026-12-03?utm_source=rss) — **India & General** · India Today
+- [Ukrainian National Opera Musician Killed, Several Injured In Russian Strike](https://www.ndtv.com/world-news/ukrainian-national-opera-musician-killed-several-injured-in-russian-strike-12409676#publisher=newsstand) — **Climate & Environment** · NDTV
+- [Delimitation Bill Highlights: Rajya Sabha Adjourned Till 11 am](https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Iran Arrests 6 Bahai Minority Women In New Wave Of Crackdown](https://www.ndtv.com/world-news/iran-arrests-six-bahai-women-in-new-wave-of-arrests-group-12409555#publisher=newsstand) — **India & General** · NDTV
+- [Setback For Gadi Eisenkot As Key Ally Threatens To Quit Over Arab Party Support](https://www.ndtv.com/world-news/setback-for-gadi-eisenkot-as-key-ally-threatens-to-quit-over-arab-party-support-12409541#publisher=newsstand) — **Politics & Governance** · NDTV
+- ["Insane", "Crazy": November Temperatures Soared Far Above Normal](https://www.ndtv.com/world-news/november-temperatures-soared-far-above-normal-say-scientists-12409485#publisher=newsstand) — **Climate & Environment** · NDTV
+- [More Than 100 Feared Dead On Migrant Boat Off Mauritania](https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand) — **India & General** · NDTV
+- [1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea](https://www.ndtv.com/world-news/1-dead-9-missing-after-iranian-cargo-ship-sinks-in-caspian-sea-12409436#publisher=newsstand) — **Climate & Environment** · NDTV
 
 ## Source health
 

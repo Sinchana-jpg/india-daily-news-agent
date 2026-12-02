@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-01T17:55:56.193186+00:00",
-  "generated_at_ist": "2026-12-01T23:25:56.193186+05:30",
+  "generated_at_utc": "2026-12-02T23:10:55.518853+00:00",
+  "generated_at_ist": "2026-12-03T04:40:55.518853+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 6 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 5 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,17 +14,16 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 18,
-    "Security & Defence": 1,
+    "Politics & Governance": 19,
     "Business & Economy": 1,
-    "Technology & Science": 2,
-    "India & General": 13
+    "India & General": 12,
+    "Climate & Environment": 3
   },
   "stories": [
     {
-      "id": "dffa72c77a22047c",
-      "title": "Left parties flay Delimitation Bill, allege Centre undermining parliamentary democracy, secularism",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/left-parties-flay-delimitation-bill-allege-centre-undermining-parliamentary-democracy-secularism/article71765465.ece",
+      "id": "0eea969f8a0c595d",
+      "title": "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
+      "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -32,62 +31,41 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/left-parties-flay-delimitation-bill-allege-centre-undermining-parliamentary-democracy-secularism/article71765465.ece"
+          "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
         }
       ],
-      "published_at_utc": "2026-12-01T16:58:19+00:00",
-      "published_at_ist": "2026-12-01T22:28:19+05:30",
-      "summary": "The Left parties and people’s organisations call for State-wide protests with black badges on December 4, coinciding with Prime Minister Narendra Modi's scheduled visit to Andhra Pradesh",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "910f21f974f0c7f2",
-      "title": "Supreme Court firms up appointment norms for DGPs",
-      "url": "https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:24:56+00:00",
-      "published_at_ist": "2026-12-01T22:54:56+05:30",
-      "summary": "Bench says eligible police officers who have completed 32 years of service (Level-16 pay matrix) will be considered by the Empanelment Committee of UPSC in the first instance",
+      "published_at_utc": "2026-12-02T22:08:09+00:00",
+      "published_at_ist": "2026-12-03T03:38:09+05:30",
+      "summary": "State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "0ef9398bbf6606c5",
-      "title": "YSRCP accuses Andhra Pradesh coalition government of political vendetta",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-accuses-andhra-pradesh-coalition-government-of-political-vendetta/article71765407.ece",
-      "source": "The Hindu",
+      "id": "3f5ee00e1c7063b9",
+      "title": "\"Patience\": Gadi Eisenkot Vows To Form Israel Government Despite Ally Threat",
+      "url": "https://www.ndtv.com/world-news/gadi-eisenkot-vows-to-form-israel-government-despite-ally-threat-12409615#publisher=newsstand",
+      "source": "NDTV",
       "sources": [
-        "The Hindu"
+        "NDTV"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-accuses-andhra-pradesh-coalition-government-of-political-vendetta/article71765407.ece"
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/gadi-eisenkot-vows-to-form-israel-government-despite-ally-threat-12409615#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-01T16:53:07+00:00",
-      "published_at_ist": "2026-12-01T22:23:07+05:30",
-      "summary": "The party Lok Sabha floor leader alleges false cases against party functionaries and violation of Supreme Court orders over his family’s Tirupati property; seeks safeguards for regional representation in delimitation",
+      "published_at_utc": "2026-12-02T21:49:52+00:00",
+      "published_at_ist": "2026-12-03T03:19:52+05:30",
+      "summary": "Israeli prime ministerial hopeful Gadi Eisenkot said late Wednesday he was committed to forming a government after a key ally threatened at the last minute to withhold support.",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "522230fdfe762965",
-      "title": "Supreme Court-appointed retired judges take charge as administrators of Thirupparankundram temple, issue dress code for devotees",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece",
+      "id": "35d02df10b73e04a",
+      "title": "Two more AAP MLAs quit, switch to BJP ahead of 2027 Punjab polls",
+      "url": "https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -95,12 +73,33 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-appointed-retired-judges-take-charge-as-administrators-of-thirupparankundram-temple/article71765077.ece"
+          "url": "https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece"
         }
       ],
-      "published_at_utc": "2026-12-01T16:39:56+00:00",
-      "published_at_ist": "2026-12-01T22:09:56+05:30",
-      "summary": "Men are required to wear a shirt and either a dhoti or full-length trousers and women are advised to wear sari, half-saree (davani), or a churidar with a dupatta.",
+      "published_at_utc": "2026-12-02T20:08:04+00:00",
+      "published_at_ist": "2026-12-03T01:38:04+05:30",
+      "summary": "Jagroop Gill and Kulwant Bazigar’s resignations come days after they were denied tickets by the ruling AAP for the 2027 Punjab Assembly elections",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "faf1b5cc070bd401",
+      "title": "Only 2 complaints of police excesses during CJP protest, Supreme Court told",
+      "url": "https://www.indiatoday.in/india/law-news/story/cjp-protest-probe-supreme-court-seeks-interim-report-after-two-complaints-cockroach-3052075-2026-12-02?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india/law-news/story/cjp-protest-probe-supreme-court-seeks-interim-report-after-two-complaints-cockroach-3052075-2026-12-02?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-02T10:55:08+00:00",
+      "published_at_ist": "2026-12-02T16:25:08+05:30",
+      "summary": "Only complaints of police excesses during CJP protest Supreme Court told",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
@@ -127,9 +126,219 @@
       "is_major": true
     },
     {
-      "id": "3a9832d2f9333c05",
-      "title": "Supreme Court strikes down Odisha's DGP eligibility list, orders fresh review",
-      "url": "https://www.indiatoday.in/education-today/news/story/odisha-dgp-appointment-supreme-court-quashes-eligibility-list-orders-upsc-review-3051200-2026-12-01?utm_source=rss",
+      "id": "a63895bec17b57d6",
+      "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
+      "url": "https://www.thehindu.com/news/national/haryana//article71770181.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/haryana//article71770181.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T21:08:48+00:00",
+      "published_at_ist": "2026-12-03T02:38:48+05:30",
+      "summary": "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "75b44225e69ffd19",
+      "title": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+      "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T20:45:53+00:00",
+      "published_at_ist": "2026-12-03T02:15:53+05:30",
+      "summary": "The Opposition’s attack against the Bills was spearheaded by members of the Congress, the Samajwadi Party and Left parties",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "44a89b1d48b2610f",
+      "title": "Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
+      "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T20:42:29+00:00",
+      "published_at_ist": "2026-12-03T02:12:29+05:30",
+      "summary": "In a clear indication that the Bills will be passed without any hurdles, parties like the NCP, AIADMK, BRS, BJD, and YSRCP also promised to support the legislation",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "a373a1d128139624",
+      "title": "President Murmu relieves L. Murugan of MoS duties after resignation",
+      "url": "https://www.thehindu.com/news/national/president-murmu-relieves-l-murugan-of-mos-duties-after-resignation/article71770777.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/president-murmu-relieves-l-murugan-of-mos-duties-after-resignation/article71770777.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T19:40:04+00:00",
+      "published_at_ist": "2026-12-03T01:10:04+05:30",
+      "summary": "He resigned on October 13 from the Modi government and said he wanted to return to Tamil Nadu to strengthen the BJP in the State",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "62d9750b2982c9e0",
+      "title": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA’s son",
+      "url": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T18:27:49+00:00",
+      "published_at_ist": "2026-12-02T23:57:49+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "706f89766aad0021",
+      "title": "Karnataka Cabinet: Stamp duty exemption for industries on registration of certain documents",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-stamp-duty-exemption-for-industries-on-registration-of-certain-documents/article71770674.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-stamp-duty-exemption-for-industries-on-registration-of-certain-documents/article71770674.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T18:12:37+00:00",
+      "published_at_ist": "2026-12-02T23:42:37+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "c05fd49b59cdb10d",
+      "title": "Karnataka Cabinet clears repeal of anti-conversion Act",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T18:00:08+00:00",
+      "published_at_ist": "2026-12-02T23:30:08+05:30",
+      "summary": "The legislation allowing for its repeal is expected to be tabled and cleared during the ongoing winter sessionThe government was under pressure from the minority communities of Christians and Muslims to repeal the two controversial legislations, and leaders from both the communities had been publicly demanding a rollback of the legislation over the last few weeks",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "058e163ff74fc84f",
+      "title": "MPs Rashid, Hanifa’s vote for Delimitation Bill evoke surprise; Ruhullah says ‘smart way of deception’",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/mps-rashid-hanifas-vote-for-delimitation-bill-evoke-surprise-ruhullah-sayssmart-way-of-deception/article71770019.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/mps-rashid-hanifas-vote-for-delimitation-bill-evoke-surprise-ruhullah-sayssmart-way-of-deception/article71770019.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T17:54:42+00:00",
+      "published_at_ist": "2026-12-02T23:24:42+05:30",
+      "summary": "Confirming that MP Rashid voted in favour of the Bill in the Parliament, former Member of Parliament Aga Syed Ruhullah, who rejected such reports on Tuesday (December 1, 2026), termed it “a smart way of deception”",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "9ed63aa0f367daff",
+      "title": "Karnataka Cabinet: Cauvery VI Stage approved",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-cauvery-vi-stage-approved/article71770518.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-cauvery-vi-stage-approved/article71770518.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T17:34:19+00:00",
+      "published_at_ist": "2026-12-02T23:04:19+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "58a0f0c82e69ef62",
+      "title": "Cabinet approves Karnataka AI University Act, BRAINZ",
+      "url": "https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-02T17:30:07+00:00",
+      "published_at_ist": "2026-12-02T23:00:07+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "7c24b2a4f91cf81a",
+      "title": "Bengaluru woman shares how she manages life in the city on Rs 27,000 monthly budget",
+      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-woman-shares-how-she-manages-life-in-the-city-on-rs-27000-monthly-budget-3052021-2026-12-02?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -137,159 +346,33 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/odisha-dgp-appointment-supreme-court-quashes-eligibility-list-orders-upsc-review-3051200-2026-12-01?utm_source=rss"
+          "url": "https://www.indiatoday.in/trending-news/story/bengaluru-woman-shares-how-she-manages-life-in-the-city-on-rs-27000-monthly-budget-3052021-2026-12-02?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T10:55:25+00:00",
-      "published_at_ist": "2026-12-01T16:25:25+05:30",
-      "summary": "Supreme Court strikes down Odishas DGP eligibility list orders fresh review",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "0cbceaf7372685b9",
-      "title": "Supriya Sule, Kanimozhi defend their parties’ positions during delimitation debate in Parliament",
-      "url": "https://www.thehindu.com/news/national/supriya-sule-kanimozhi-defend-their-parties-positions-during-delimitation-debate-in-parliament/article71765883.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supriya-sule-kanimozhi-defend-their-parties-positions-during-delimitation-debate-in-parliament/article71765883.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:35:58+00:00",
-      "published_at_ist": "2026-12-01T23:05:58+05:30",
-      "summary": "The Union government had fulfilled their demands, say the two women leaders, who supported each other more than once during the heated debate",
-      "category": "Politics & Governance",
+      "published_at_utc": "2026-12-02T10:37:20+00:00",
+      "published_at_ist": "2026-12-02T16:07:20+05:30",
+      "summary": "Bengaluru woman shares how she manages life in the city on Rs monthly budget",
+      "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "dee137863022601a",
-      "title": "India’s role in 1971 Liberation War is ‘documented history, not opinion’: MEA",
-      "url": "https://www.thehindu.com/news/national/indias-role-in-1971-liberation-war-is-documented-history-not-opinion-mea/article71766299.ece",
-      "source": "The Hindu",
+      "id": "dc0f0c1bc4c57403",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News India",
       "sources": [
-        "The Hindu"
+        "BBC News India"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/indias-role-in-1971-liberation-war-is-documented-history-not-opinion-mea/article71766299.ece"
+          "source": "BBC News India",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:30:07+00:00",
-      "published_at_ist": "2026-12-01T23:00:07+05:30",
-      "summary": "The MEA was responding to the Bangladesh Parliament Speaker’s recent remarks in Karachi, when he said that India had served its own interests in thhe 1971 conflict; MEA slams ‘whitewashing’ attempts",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "1de9495cab25ab45",
-      "title": "Special Parliament session on delimitation highlights: Grateful to MPs cutting across party lines to support the Bills, PM Modi says",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:17:33+00:00",
-      "published_at_ist": "2026-12-01T22:47:33+05:30",
-      "summary": "Three RJD MPs, TMC (Mamata Banerjee) MP Kirti Azad support the Bill; Home Minister Amit Shah says women’s power has been given its rightful place",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "ef0a67274dfbd1a7",
-      "title": "\"Closer Than Ever\": Eisenkot Vows To Be Israel PM After Coalition With Allies",
-      "url": "https://www.ndtv.com/world-news/closer-than-ever-eisenkot-vows-to-be-israel-pm-after-coalition-with-allies-12403233#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/closer-than-ever-eisenkot-vows-to-be-israel-pm-after-coalition-with-allies-12403233#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-01T15:52:31+00:00",
-      "published_at_ist": "2026-12-01T21:22:31+05:30",
-      "summary": "Netanyahu, 77, who has been in and out of power for three decades, made clear he would not exit without a fight and called on supporters to join a rally with his far-right allies outside parliament late Tuesday.",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "66bf11fd85a820a2",
-      "title": "Shrapnel From Russian Missile Attack On Kyiv Hits UK Ambassador's Home",
-      "url": "https://www.ndtv.com/world-news/shrapnel-from-russian-missile-attack-on-kyiv-hits-uk-ambassadors-home-12403040#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/shrapnel-from-russian-missile-attack-on-kyiv-hits-uk-ambassadors-home-12403040#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-01T15:10:47+00:00",
-      "published_at_ist": "2026-12-01T20:40:47+05:30",
-      "summary": "It is understood the shrapnel struck the British ambassador's housecat around 6 am",
-      "category": "Security & Defence",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "7a5ead3690dacc86",
-      "title": "\"She Was Threatened\": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says \"Not True\"",
-      "url": "https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/she-was-threatened-rahul-gandhis-big-claim-on-supriya-sule-in-parliament-she-says-not-true-12401722#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-01T14:20:45+00:00",
-      "published_at_ist": "2026-12-01T19:50:45+05:30",
-      "summary": "The debate over the Delimitation Bill in the Lok Sabha saw a high drama today as Congress' Leader of the Opposition Rahul Gandhi accused the BJP of using underhand tactics to ensure the passage of the bill",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "d8675dd9cd557821",
-      "title": "\"Our MP Detained In Ghaziabad\": Akhilesh Yadav As Parliament Votes On Delimitation",
-      "url": "https://www.ndtv.com/india-news/our-mp-detained-in-ghaziabad-akhilesh-yadav-as-parliament-votes-on-delimitation-12402164#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/our-mp-detained-in-ghaziabad-akhilesh-yadav-as-parliament-votes-on-delimitation-12402164#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-01T14:04:03+00:00",
-      "published_at_ist": "2026-12-01T19:34:03+05:30",
-      "summary": "The Samajwadi Party, which has 37 MPs in the Lower House, has issued a three-line whip directing all its Lok Sabha members to remain present throughout the special session and vote against the proposed legislation.",
+      "published_at_utc": "2026-12-02T01:15:13+00:00",
+      "published_at_ist": "2026-12-02T06:45:13+05:30",
+      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
@@ -316,9 +399,9 @@
       "is_major": false
     },
     {
-      "id": "a1a2ad1d21e22960",
-      "title": "The rupee, oil and RBI's December dilemma",
-      "url": "https://www.indiatoday.in/india-today-insight/story/the-rupee-oil-and-rbis-december-dilemma-3051366-2026-12-01?utm_source=rss",
+      "id": "5f991791754ea566",
+      "title": "Google Pixel 11 is now cheaper: Here's the latest price",
+      "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-is-now-cheaper-heres-the-latest-price-288001-02-12-2026?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -326,20 +409,20 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/india-today-insight/story/the-rupee-oil-and-rbis-december-dilemma-3051366-2026-12-01?utm_source=rss"
+          "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-is-now-cheaper-heres-the-latest-price-288001-02-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T12:38:49+00:00",
-      "published_at_ist": "2026-12-01T18:08:49+05:30",
-      "summary": "The rupee oil and RBIs December dilemma",
-      "category": "Business & Economy",
-      "importance_score": 2,
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
+      "summary": "Google Pixel is now cheaper Heres the latest price",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "806cb6ba7c463f77",
-      "title": "Ex-ISRO scientist builds a keyboard for 10 Indian languages after years of research",
-      "url": "https://www.indiatoday.in/education-today/news/story/indian-language-keyboard-ka-naada-phonetic-typing-10-languages-3051317-2026-12-01?utm_source=rss",
+      "id": "5a0cd1b780e68eb1",
+      "title": "Samsung Galaxy S25 Ultra price drops by Rs 41,000, details here",
+      "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-price-drops-by-rs-41000-details-here-287993-02-12-2026?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -347,80 +430,13 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/indian-language-keyboard-ka-naada-phonetic-typing-10-languages-3051317-2026-12-01?utm_source=rss"
+          "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-price-drops-by-rs-41000-details-here-287993-02-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T12:29:54+00:00",
-      "published_at_ist": "2026-12-01T17:59:54+05:30",
-      "summary": "ExISRO scientist builds a keyboard for Indian languages after years of research",
-      "category": "Technology & Science",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "c0371c2514364c54",
-      "title": "India could get a bigger parliament - but will that make democracy stronger?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News India",
-      "sources": [
-        "BBC News India"
-      ],
-      "source_links": [
-        {
-          "source": "BBC News India",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-01T00:03:12+00:00",
-      "published_at_ist": "2026-12-01T05:33:12+05:30",
-      "summary": "India plans to expand parliament, but will more MPs strengthen democracy without reforms to ensure accountability and scrutiny?",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "6868ead75529d204",
-      "title": "PM Modi's lunch diplomacy, Opposition's divisions: Delimitation debate heats up in Parliament",
-      "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modis-lunch-diplomacy-oppositions-divisions-delimitation-debate-heats-up-in-parliament-3050577-2026-11-30?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modis-lunch-diplomacy-oppositions-divisions-delimitation-debate-heats-up-in-parliament-3050577-2026-11-30?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modis-lunch-diplomacy-oppositions-divisions-delimitation-debate-heats-up-in-parliament-3050577-2026-11-30?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-11-30T14:21:15+00:00",
-      "published_at_ist": "2026-11-30T19:51:15+05:30",
-      "summary": "PM Modis lunch diplomacy Oppositions divisions Delimitation debate heats up in Parliament",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "b276ded4d6651c0b",
-      "title": "What lies beneath the tumult within NCP(SP) over support to delimitation Bill? | Explained",
-      "url": "https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:50:17+00:00",
-      "published_at_ist": "2026-12-01T23:20:17+05:30",
-      "summary": "Though this is not the first time Sharad Pawar’s party has supported the BJP, the move this time has led to a barrage of criticism and rebellions in the party ranks",
-      "category": "Politics & Governance",
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
+      "summary": "Samsung Galaxy S Ultra price drops by Rs details here",
+      "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
@@ -438,8 +454,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-59000-check-deal-here-287970-01-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
       "summary": "iPhone price drops below Rs check deal here",
       "category": "India & General",
       "importance_score": 1,
@@ -459,8 +475,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-30000-discount-details-here-287969-01-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
       "summary": "Samsung Galaxy S gets Rs discount details here",
       "category": "India & General",
       "importance_score": 1,
@@ -480,8 +496,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-price-hike-coming-but-flipkart-has-an-offer-right-now-287942-30-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
       "summary": "OnePlus Nord price hike coming but Flipkart has an offer right now",
       "category": "India & General",
       "importance_score": 1,
@@ -501,17 +517,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-fe-price-drops-below-rs-47000-details-here-287933-30-11-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
+      "published_at_utc": "2026-12-02T23:10:05+00:00",
+      "published_at_ist": "2026-12-03T04:40:05+05:30",
       "summary": "Samsung Galaxy S FE price drops below Rs details here",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f5f5017d09bde7e0",
-      "title": "Google Pixel 10 gets Rs 12,000 discount, details here",
-      "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-12000-discount-details-here-287930-30-11-2026?utm_source=rss",
+      "id": "0a1b0580dd3aab8b",
+      "title": "After 12-hour questioning, Nvidia CEO asked to testify before House Intelligence panel",
+      "url": "https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-classified-us-hearing-china-ai-chip-exports-3052546-2026-12-03?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -519,20 +535,28 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-12000-discount-details-here-287930-30-11-2026?utm_source=rss"
+          "url": "https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-classified-us-hearing-china-ai-chip-exports-3052546-2026-12-03?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-classified-us-hearing-china-ai-chip-exports-3052546-2026-12-03?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/world/story/nvidia-ceo-jensen-huang-classified-us-hearing-china-ai-chip-exports-3052546-2026-12-03?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
-      "summary": "Google Pixel gets Rs discount details here",
+      "published_at_utc": "2026-12-02T23:07:40+00:00",
+      "published_at_ist": "2026-12-03T04:37:40+05:30",
+      "summary": "After hour questioning Nvidia CEO asked to testify before House Intelligence panel",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "c581d5786fc70a3c",
-      "title": "iPhone 17 Pro gets Rs 80,000 off, check deal here",
-      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-gets-rs-80000-off-check-deal-here-287931-30-11-2026?utm_source=rss",
+      "id": "bc4dcae03effadf0",
+      "title": "माधुरी दीक्षित के कान के पीछे दिखा छोटा सा डिवाइस, क्या कह रहे हैं एक्सपर्ट्स?",
+      "url": "https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-ear-signal-device-ttecm-dskc-2712655-2026-12-02?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -540,62 +564,20 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-gets-rs-80000-off-check-deal-here-287931-30-11-2026?utm_source=rss"
+          "url": "https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-ear-signal-device-ttecm-dskc-2712655-2026-12-02?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:50:03+00:00",
-      "published_at_ist": "2026-12-01T23:20:03+05:30",
-      "summary": "iPhone Pro gets Rs off check deal here",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d3c94f53dd750ac4",
-      "title": "Karnataka govt. unveils Urban Solutions Challenge; asks start-ups to come up with sustainability solutions in 6 core areas by December 24",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-govt-unveils-urban-solutions-challenge-asks-start-ups-to-come-up-with-sustainability-solutions-in-6-core-areas-by-december-24/article71766242.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-govt-unveils-urban-solutions-challenge-asks-start-ups-to-come-up-with-sustainability-solutions-in-6-core-areas-by-december-24/article71766242.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:49:51+00:00",
-      "published_at_ist": "2026-12-01T23:19:51+05:30",
-      "summary": "The state-wide initiative, carried out in partnership with Brigade Group, will shortlist 18 start-ups who cumulatively get a grant of ₹4.5 cr",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "ad5a6edb5f3bf325",
-      "title": "मुंबई के माहिम में ज्वेलरी शोरूम पर फायरिंग का मामला, 10 करोड़ की रंगदारी मांगने वाले गैंग का मददगार गिरफ्तार",
-      "url": "https://www.aajtak.in/crime/news/story/mumbai-mahim-jewellery-showroom-firing-extortion-10-crore-irfan-namakwala-arrested-ntc-pvzs-rpti-2711817-2026-12-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/crime/news/story/mumbai-mahim-jewellery-showroom-firing-extortion-10-crore-irfan-namakwala-arrested-ntc-pvzs-rpti-2711817-2026-12-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:48:03+00:00",
-      "published_at_ist": "2026-12-01T23:18:03+05:30",
+      "published_at_utc": "2026-12-02T23:06:02+00:00",
+      "published_at_ist": "2026-12-03T04:36:02+05:30",
       "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f6cc0222422b69fd",
-      "title": "Gold Rate Fall: सोना 1100 रुपये सस्ता... दिल्ली में अब इस भाव पर मिल रहा 10 ग्राम 24 कैरेट गोल्ड",
-      "url": "https://www.aajtak.in/business/utility/photo/gold-rate-fall-1st-december-silver-more-crash-from-high-check-10-gram-24-karat-gold-rate-delhi-tutc-2711815-2026-12-01?utm_source=rss",
+      "id": "5b13e9bd8cc47624",
+      "title": "T20 क्रिकेट का वर्ल्ड र‍िकॉर्ड, एक ही मैच में बने 582 रन... पहली बार हुआ ऐसा, अभ‍िषेक शर्मा ने अकेले फोड़े 140 रन",
+      "url": "https://www.aajtak.in/sports/cricket/story/t20-world-record-582-runs-punjab-vs-mumbai-smat-2026-abhishek-sharma-sarfaraz-tspok-dskc-2712645-2026-12-02?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -603,104 +585,41 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.aajtak.in/business/utility/photo/gold-rate-fall-1st-december-silver-more-crash-from-high-check-10-gram-24-karat-gold-rate-delhi-tutc-2711815-2026-12-01?utm_source=rss"
+          "url": "https://www.aajtak.in/sports/cricket/story/t20-world-record-582-runs-punjab-vs-mumbai-smat-2026-abhishek-sharma-sarfaraz-tspok-dskc-2712645-2026-12-02?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:48:03+00:00",
-      "published_at_ist": "2026-12-01T23:18:03+05:30",
-      "summary": "Gold Rate Fall",
+      "published_at_utc": "2026-12-02T23:06:02+00:00",
+      "published_at_ist": "2026-12-03T04:36:02+05:30",
+      "summary": "T",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "6f1f3315952bcd9f",
-      "title": "22 flights cancelled, several diverted due to poor visibility in Srinagar; air quality hits unprecedented low",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/22-flights-cancelled-several-diverted-due-to-poor-visibility-in-srinagar-air-quality-hits-unprecedented-low/article71765784.ece",
-      "source": "The Hindu",
+      "id": "5c7192be47d66f6e",
+      "title": "बलूचिस्तान से खैबर पख्तूनख्वा तक धमाकों और मुठभेड़ से दहला पाकिस्तान, 6 जवानों और 3 बच्चों की मौत, 16 आतंकी ढेर",
+      "url": "https://www.aajtak.in/world/story/pakistan-violence-16-militants-killed-6-anf-personnel-dead-in-balochistan-3-children-killed-in-bannu-blast-ntc-apdy-dskc-2712749-2026-12-03?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/22-flights-cancelled-several-diverted-due-to-poor-visibility-in-srinagar-air-quality-hits-unprecedented-low/article71765784.ece"
+          "source": "India Today",
+          "url": "https://www.aajtak.in/world/story/pakistan-violence-16-militants-killed-6-anf-personnel-dead-in-balochistan-3-children-killed-in-bannu-blast-ntc-apdy-dskc-2712749-2026-12-03?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-01T17:47:44+00:00",
-      "published_at_ist": "2026-12-01T23:17:44+05:30",
-      "summary": "Experts attribute the poor air quality to prolonged dry spell, vehicles, use of firewood-dependent hamams, and burning of pruned wood and leaves in orchards. Kashmir reels under temperatures below freezing point",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "51130b4d8e871157",
-      "title": "Would have delayed resignation had I known Delimitation Bill was to be tabled: Ruhullah Mehdi",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/would-have-delayed-resignation-had-i-known-delimitation-bill-was-to-be-tabled-ruhullah-mehdi/article71766496.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/would-have-delayed-resignation-had-i-known-delimitation-bill-was-to-be-tabled-ruhullah-mehdi/article71766496.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:42:06+00:00",
-      "published_at_ist": "2026-12-01T23:12:06+05:30",
-      "summary": "The former MP said even INDIA bloc members he was in touch with did not know about the Bill but added that NC chief Farooq Abdullah would have got prior information about it",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "7d908d39f285a3fd",
-      "title": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
-      "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:39:40+00:00",
-      "published_at_ist": "2026-12-01T23:09:40+05:30",
-      "summary": "Protesters continue sit-in at Ramlila Maidan; CITU holds talks with three Union Ministries; workers seek repeal of four labour codes, restoration of MGNREGA, and recognition of ASHA, anganwadi and mid-day meal workers as formal workers",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8b27b8770db95993",
-      "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
-      "url": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-01T17:33:36+00:00",
-      "published_at_ist": "2026-12-01T23:03:36+05:30",
+      "published_at_utc": "2026-12-02T23:06:02+00:00",
+      "published_at_ist": "2026-12-03T04:36:02+05:30",
       "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "49a02d1f0e3ae748",
-      "title": "Hensoldt's Bengaluru Centre To Boost India's Role In Global Defence Tech",
-      "url": "https://www.ndtv.com/india-news/hensoldts-bengaluru-centre-to-boost-indias-role-in-global-defence-tech-12403747#publisher=newsstand",
+      "id": "e23bc655a712ef8e",
+      "title": "Ukrainian National Opera Musician Killed, Several Injured In Russian Strike",
+      "url": "https://www.ndtv.com/world-news/ukrainian-national-opera-musician-killed-several-injured-in-russian-strike-12409676#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -708,20 +627,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/hensoldts-bengaluru-centre-to-boost-indias-role-in-global-defence-tech-12403747#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/ukrainian-national-opera-musician-killed-several-injured-in-russian-strike-12409676#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-01T17:32:05+00:00",
-      "published_at_ist": "2026-12-01T23:02:05+05:30",
-      "summary": "The Bengaluru centre will add to India's list of foreign firms' offices",
-      "category": "Technology & Science",
+      "published_at_utc": "2026-12-02T22:35:19+00:00",
+      "published_at_ist": "2026-12-03T04:05:19+05:30",
+      "summary": "The National Opera's website said Melnyk, 80, had played the double bass in the orchestra since 1980.",
+      "category": "Climate & Environment",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "44337a3b78916a05",
-      "title": "In PM Modi's Delimitation Victory, A 'Nuclear' Echo From Manmohan Singh Era",
-      "url": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-congress-bjp-rahul-gandhi-in-pm-modis-delimitation-victory-a-nuclear-echo-from-manmohan-singh-era-12403344#publisher=newsstand",
+      "id": "59666c4d9a552556",
+      "title": "Delimitation Bill Highlights: Rajya Sabha Adjourned Till 11 am",
+      "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -729,20 +648,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/delimitation-bill-lok-sabha-congress-bjp-rahul-gandhi-in-pm-modis-delimitation-victory-a-nuclear-echo-from-manmohan-singh-era-12403344#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-01T17:15:55+00:00",
-      "published_at_ist": "2026-12-01T22:45:55+05:30",
-      "summary": "Manmohan Singh and PM Modi.",
+      "published_at_utc": "2026-12-02T22:16:45+00:00",
+      "published_at_ist": "2026-12-03T03:46:45+05:30",
+      "summary": "Delimitation Bill LIVE Updates: The special sitting of the Rajya Sabha will commence today.",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "53b3f468efd1054a",
+      "title": "Iran Arrests 6 Bahai Minority Women In New Wave Of Crackdown",
+      "url": "https://www.ndtv.com/world-news/iran-arrests-six-bahai-women-in-new-wave-of-arrests-group-12409555#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/iran-arrests-six-bahai-women-in-new-wave-of-arrests-group-12409555#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-02T21:27:47+00:00",
+      "published_at_ist": "2026-12-03T02:57:47+05:30",
+      "summary": "The Bahai faith is a monotheistic religion dating back to the early 19th century.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f64658cc8f3bc6a2",
-      "title": "Canada Government Data Compromised In AI-Enabled Cyberattack",
-      "url": "https://www.ndtv.com/world-news/canada-government-data-compromised-in-ai-enabled-cyberattack-12403494#publisher=newsstand",
+      "id": "42c57faf7b1d6c16",
+      "title": "Setback For Gadi Eisenkot As Key Ally Threatens To Quit Over Arab Party Support",
+      "url": "https://www.ndtv.com/world-news/setback-for-gadi-eisenkot-as-key-ally-threatens-to-quit-over-arab-party-support-12409541#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -750,13 +690,76 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/canada-government-data-compromised-in-ai-enabled-cyberattack-12403494#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/setback-for-gadi-eisenkot-as-key-ally-threatens-to-quit-over-arab-party-support-12409541#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-01T16:50:15+00:00",
-      "published_at_ist": "2026-12-01T22:20:15+05:30",
-      "summary": "The attack on Canada's government is the latest instance in a growing number of cyberattacks",
+      "published_at_utc": "2026-12-02T20:49:33+00:00",
+      "published_at_ist": "2026-12-03T02:19:33+05:30",
+      "summary": "Gadi Eisenkot faces a Sunday deadline to build his 48-seat bloc and form a new government.",
       "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "0ce557a3dcae4ecd",
+      "title": "\"Insane\", \"Crazy\": November Temperatures Soared Far Above Normal",
+      "url": "https://www.ndtv.com/world-news/november-temperatures-soared-far-above-normal-say-scientists-12409485#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/november-temperatures-soared-far-above-normal-say-scientists-12409485#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-02T20:26:54+00:00",
+      "published_at_ist": "2026-12-03T01:56:54+05:30",
+      "summary": "The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.",
+      "category": "Climate & Environment",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "cff94420dda501e7",
+      "title": "More Than 100 Feared Dead On Migrant Boat Off Mauritania",
+      "url": "https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-02T19:40:44+00:00",
+      "published_at_ist": "2026-12-03T01:10:44+05:30",
+      "summary": "More than 100 people are feared dead on a migrant boat off the coast of Mauritania.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "b37fdffcdde6815b",
+      "title": "1 Dead, 9 Missing After Iranian Cargo Ship Sinks In Caspian Sea",
+      "url": "https://www.ndtv.com/world-news/1-dead-9-missing-after-iranian-cargo-ship-sinks-in-caspian-sea-12409436#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/1-dead-9-missing-after-iranian-cargo-ship-sinks-in-caspian-sea-12409436#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-02T19:38:48+00:00",
+      "published_at_ist": "2026-12-03T01:08:48+05:30",
+      "summary": "ISNA initially attributed the sinking to bad weather, but later said an investigation was under way.",
+      "category": "Climate & Environment",
       "importance_score": 1,
       "is_major": false
     }
