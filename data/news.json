@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-05T09:37:58.629000+00:00",
-  "generated_at_ist": "2026-12-05T15:07:58.629000+05:30",
+  "generated_at_utc": "2026-12-06T09:18:21.993796+00:00",
+  "generated_at_ist": "2026-12-06T14:48:21.993796+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 8 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 5 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -15,18 +15,17 @@
   "total_stories": 35,
   "categories": {
     "Politics & Governance": 13,
-    "Culture & Society": 1,
     "Business & Economy": 2,
-    "India & General": 15,
-    "Education": 1,
+    "India & General": 16,
+    "Security & Defence": 2,
     "Technology & Science": 1,
-    "Security & Defence": 2
+    "Culture & Society": 1
   },
   "stories": [
     {
-      "id": "f5b7dc6951ac4d32",
-      "title": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/prime-ministers-visit-to-thirupparankundram-is-politically-motivated-alleges-cpim/article71777391.ece",
+      "id": "6b957b0831c11556",
+      "title": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
+      "url": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -34,20 +33,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/prime-ministers-visit-to-thirupparankundram-is-politically-motivated-alleges-cpim/article71777391.ece"
+          "url": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T07:49:33+00:00",
-      "published_at_ist": "2026-12-05T13:19:33+05:30",
-      "summary": "CPI(M) State secretary P. Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved",
+      "published_at_utc": "2026-12-06T06:48:07+00:00",
+      "published_at_ist": "2026-12-06T12:18:07+05:30",
+      "summary": "The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament",
       "category": "Politics & Governance",
       "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "c3f72d47fe36bed6",
-      "title": "Five-judge Supreme Court Bench to hear on December 8 pleas challenging 2023 law on CEC, EC appointments",
-      "url": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece",
+      "id": "e7e771000cb80ddd",
+      "title": "PM Modi’s vision rooted in Ambedkar’s ideas: Nitin Nabin",
+      "url": "https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -55,41 +54,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/five-judge-supreme-court-bench-to-hear-on-december-8-pleas-challenging-2023-law-on-cec-ec-appointments/article71780119.ece"
+          "url": "https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T07:26:10+00:00",
-      "published_at_ist": "2026-12-05T12:56:10+05:30",
-      "summary": "The batch of pleas has challenged the constitutional validity of the provisions of the 2023 Act, which excludes the CJI from the selection panel for appointing election commissioners and chief election commissioners",
+      "published_at_utc": "2026-12-06T06:41:39+00:00",
+      "published_at_ist": "2026-12-06T12:11:39+05:30",
+      "summary": "The BJP national president paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision",
       "category": "Politics & Governance",
       "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "9b9fcc3150f74719",
-      "title": "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-      "url": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-04T19:53:28+00:00",
-      "published_at_ist": "2026-12-05T01:23:28+05:30",
-      "summary": "Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "547e4434525899d8",
-      "title": "AAP Scores Big Ahead Of Punjab Polls, Sweeps 3 Civic Bodies",
-      "url": "https://www.ndtv.com/india-news/aap-wins-3-civic-bodies-patiala-mc-dharamkot-baghapurana-ahead-of-punjab-polls-12421196#publisher=newsstand",
+      "id": "35bbdbe3b2f1a24a",
+      "title": "'Mauka Ditta, Dhokha Mileya': Congress Releases Punjab AAP 'Chargesheet'",
+      "url": "https://www.ndtv.com/india-news/mauka-ditta-dhokha-mileya-congress-releases-punjab-aap-chargesheet-ahead-of-assembly-election-2027-12424770#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -97,41 +75,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/aap-wins-3-civic-bodies-patiala-mc-dharamkot-baghapurana-ahead-of-punjab-polls-12421196#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/mauka-ditta-dhokha-mileya-congress-releases-punjab-aap-chargesheet-ahead-of-assembly-election-2027-12424770#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T09:14:37+00:00",
-      "published_at_ist": "2026-12-05T14:44:37+05:30",
-      "summary": "Polling for wards in Patiala and Baghapurana and Dharamkot was held on November 28 following orders from the Supreme Court in October.",
+      "published_at_utc": "2026-12-06T09:02:19+00:00",
+      "published_at_ist": "2026-12-06T14:32:19+05:30",
+      "summary": "Things are heating up in Punjab ahead of the assembly election",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "4019d9fc79af9a54",
-      "title": "5-judge SC bench to hear pleas challenging law excluding CJI from EC selection panel",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-cji-exclusion-election-commission-selection-panel-challenge-ptag-3054477-2026-12-05?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-cji-exclusion-election-commission-selection-panel-challenge-ptag-3054477-2026-12-05?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-05T08:42:44+00:00",
-      "published_at_ist": "2026-12-05T14:12:44+05:30",
-      "summary": "judge SC bench to hear pleas challenging law excluding CJI from EC selection panel",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "68a2a98fe00b5f46",
-      "title": "Exclusive | Breaking down ‘Devi Mahathme’: Nagaraj Somayaji opens up",
-      "url": "https://www.thehindu.com/the-huddle/videos/exclusive-breaking-down-devi-mahathme-nagaraj-somayaji-opens-up/article71780214.ece",
+      "id": "6d8f3e4b9ff8b5fa",
+      "title": "Superintendent of Police praises Home Guards for role in election duty and police operations",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -139,20 +96,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/the-huddle/videos/exclusive-breaking-down-devi-mahathme-nagaraj-somayaji-opens-up/article71780214.ece"
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T07:15:48+00:00",
-      "published_at_ist": "2026-12-05T12:45:48+05:30",
-      "summary": "In this conversation with filmmaker Nagaraj Somayaji, The Hindu decodes the latest Kannada release ‘Devi Mahathme’, starring Rangayana Raghu.",
-      "category": "Culture & Society",
+      "published_at_utc": "2026-12-06T06:32:50+00:00",
+      "published_at_ist": "2026-12-06T12:02:50+05:30",
+      "summary": "The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute",
+      "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "38350210cb77745a",
-      "title": "Court grants bail to Raj Thackeray in Malegaon case",
-      "url": "https://www.thehindu.com/news/national/maharashtra/court-grants-bail-to-raj-thackeray-in-malegaon-case/article71778152.ece",
+      "id": "e576dbeecdda2966",
+      "title": "PM Modi to visit Thirupparakundram today",
+      "url": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -160,57 +117,15 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/maharashtra/court-grants-bail-to-raj-thackeray-in-malegaon-case/article71778152.ece"
+          "url": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T02:36:55+00:00",
-      "published_at_ist": "2026-12-05T08:06:55+05:30",
-      "summary": "The case originated from a protest that workers staged following the arrest of Mr. Thackeray during an agitation concerning the selection of candidates from Maharashtra for recruitment in trains",
+      "published_at_utc": "2026-12-06T06:31:52+00:00",
+      "published_at_ist": "2026-12-06T12:01:52+05:30",
+      "summary": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
-    },
-    {
-      "id": "820d3e9b4e440dc3",
-      "title": "Who is a journalist? Why Supreme Court moved in to draw the line",
-      "url": "https://www.indiatoday.in/india-today-insight/story/who-is-a-journalist-why-supreme-court-moved-in-to-draw-the-line-3054131-2026-12-04?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india-today-insight/story/who-is-a-journalist-why-supreme-court-moved-in-to-draw-the-line-3054131-2026-12-04?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-04T13:53:42+00:00",
-      "published_at_ist": "2026-12-04T19:23:42+05:30",
-      "summary": "Who is a journalist Why Supreme Court moved in to draw the line",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "e457cb2721618cf7",
-      "title": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
-      "url": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-05T09:05:02+00:00",
-      "published_at_ist": "2026-12-05T14:35:02+05:30",
-      "summary": "Lalu Prasad’s daughter Rohini Acharya asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
     },
     {
       "id": "2f74c80610586b94",
@@ -226,17 +141,38 @@
           "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T08:16:36+00:00",
-      "published_at_ist": "2026-12-05T13:46:36+05:30",
-      "summary": "The Winter Session will be held from December 21 to 30, with Parliamentary Affairs Minister Kiren Rijiju saying that the Christmas holiday would be taken into consideration",
+      "published_at_utc": "2026-12-06T07:22:39+00:00",
+      "published_at_ist": "2026-12-06T12:52:39+05:30",
+      "summary": "The winter session will be held from December 21 to 30, with Parliamentary Affairs Minister Kiren Rijiju saying that the Christmas holiday would be taken into consideration",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "ff078f0c55ba3d19",
-      "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-      "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+      "id": "27658e23529d43f1",
+      "title": "Devendra Fadnavis Meets Sharad Pawar At Hospital. Supriya Sule Also Present",
+      "url": "https://www.ndtv.com/india-news/maharashtra-chief-minister-devendra-fadnavis-visits-sharad-pawar-at-hospital-enquires-about-his-health-12424278#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/maharashtra-chief-minister-devendra-fadnavis-visits-sharad-pawar-at-hospital-enquires-about-his-health-12424278#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-06T06:55:07+00:00",
+      "published_at_ist": "2026-12-06T12:25:07+05:30",
+      "summary": "Devendra Fadnavis visited NCP (SP) president Sharad Pawar at a hospital. (File)",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "2a9d3eb0c69868ee",
+      "title": "President Murmu leads nation in paying tributes to Ambedkar on death anniversary",
+      "url": "https://www.thehindu.com/news/national/mahaparinirvan-diwas-br-ambedkar-death-anniversary-december-6-2026/article71783029.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -244,40 +180,61 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
+          "url": "https://www.thehindu.com/news/national/mahaparinirvan-diwas-br-ambedkar-death-anniversary-december-6-2026/article71783029.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T07:27:19+00:00",
-      "published_at_ist": "2026-12-05T12:57:19+05:30",
-      "summary": "Why has the RBI raised interest rates? Are more rate hikes on the horizon? How will the hike impact new borrowers?",
+      "published_at_utc": "2026-12-06T04:15:10+00:00",
+      "published_at_ist": "2026-12-06T09:45:10+05:30",
+      "summary": "“My respectful tribute to Bharat Ratna Babasaheb Dr Bhimrao Ambedkar ji on the occasion of his 'Mahaparinirvan Diwas',” Mr. Modi said",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "c1b8f14aac1e5c0a",
+      "title": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+      "url": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-06T03:37:04+00:00",
+      "published_at_ist": "2026-12-06T09:07:04+05:30",
+      "summary": "Over 30 years ago, the Indian Constitution was amended to ensure women were represented in village governance. Maharashtra soon reserved 50% of seats at the panchayat level for women. Yet men, money, and muscle still block their paths to Parliament, with many men forcing themselves into proxy positions in the gram panchayats. Radheshyam Jadhav reports on the women who did not let that happen and who still hope Parliament will open its doors to gr",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "065a2da7c20803ef",
+      "title": "Price rise disrupts family budgets in Andhra Pradesh",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-06T03:32:44+00:00",
+      "published_at_ist": "2026-12-06T09:02:44+05:30",
+      "summary": "Vegetable and grocery costs now take an increasingly large bite out of household budgets; rising residential rents consume another huge chunk, leaving little money for education and healthcare needs",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "41f7789826fb3585",
-      "title": "TDB to increase Sabarimala online, spot booking slots to ease rush",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-to-increase-sabarimala-online-spot-booking-slots-to-ease-rush/article71780180.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/tdb-to-increase-sabarimala-online-spot-booking-slots-to-ease-rush/article71780180.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-05T07:08:21+00:00",
-      "published_at_ist": "2026-12-05T12:38:21+05:30",
-      "summary": "TDB president K. Jayakumar says rush at Nilakkal is largely due to a shortage of online booking slots, forcing pilgrims who failed to secure online reservations to reach the spot booking counters in hopes of getting darshan",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "d33d0c9866459c25",
-      "title": "Parliament Winter Session from December 21 to 30; Christmas holiday to be taken care of: Rijiju",
+      "id": "c5b8e538772a1c05",
+      "title": "Parliament Winter Session from December 21 to 30, includes three-day Christmas break",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
       "source": "The Hindu",
       "sources": [
@@ -289,38 +246,17 @@
           "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T06:21:17+00:00",
-      "published_at_ist": "2026-12-05T11:51:17+05:30",
-      "summary": "\"The Session will commence on 21 December, 2026 and continue till 30 December, 2026, for constructive debate, discussion and decisions on issues of national importance,” says Kiren Rijiju",
+      "published_at_utc": "2026-12-06T03:31:10+00:00",
+      "published_at_ist": "2026-12-06T09:01:10+05:30",
+      "summary": "The House will have an extended weekend from December 25 to 27. The government is expected to seek Parliament’s approval for the first batch of supplementary demands for grants for 2026-27",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "3eba401a1a4c3281",
-      "title": "The missing hands in India's push for a supersized Parliament",
-      "url": "https://www.indiatoday.in/india/story/lok-sabha-delimitation-mps-mplads-administrative-machinery-government-employee-vacancies-itspc-3048424-2026-12-05?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/story/lok-sabha-delimitation-mps-mplads-administrative-machinery-government-employee-vacancies-itspc-3048424-2026-12-05?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-05T04:28:29+00:00",
-      "published_at_ist": "2026-12-05T09:58:29+05:30",
-      "summary": "The missing hands in Indias push for a supersized Parliament",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "f4d5252296091cc5",
-      "title": "Squeeze on household budgets as cost of living soars in Keralam",
-      "url": "https://www.thehindu.com/news/national/kerala/squeeze-on-household-budgets-as-cost-of-living-soars-in-keralam/article71778362.ece",
+      "id": "ef3f39588d2b9fec",
+      "title": "Don’t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
+      "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -328,45 +264,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/squeeze-on-household-budgets-as-cost-of-living-soars-in-keralam/article71778362.ece"
+          "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T04:18:30+00:00",
-      "published_at_ist": "2026-12-05T09:48:30+05:30",
-      "summary": "Running a family within a limited budget today requires real skill and plenty of sacrifices, says a home maker based in Kochi",
-      "category": "Business & Economy",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "2e7566cd70336a54",
-      "title": "PM Modi visits Tirupati after Delimitation Bill passes Parliament test",
-      "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modi-visits-tirupati-after-delimitation-bill-passes-parliament-test-3054122-2026-12-04?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modi-visits-tirupati-after-delimitation-bill-passes-parliament-test-3054122-2026-12-04?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/programme/5ive-live/video/pm-modi-visits-tirupati-after-delimitation-bill-passes-parliament-test-3054122-2026-12-04?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-04T13:45:10+00:00",
-      "published_at_ist": "2026-12-04T19:15:10+05:30",
-      "summary": "PM Modi visits Tirupati after Delimitation Bill passes Parliament test",
+      "published_at_utc": "2026-12-06T01:54:36+00:00",
+      "published_at_ist": "2026-12-06T07:24:36+05:30",
+      "summary": "The Congress leader points out that the Joint Parliamentary Committee was constituted only in September, and says the panel should not be allowed to submit its report unless all stakeholders are taken into confidence",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "06ad68a9eaabf084",
-      "title": "Bihar jeweller throws acid on brother-in-law after he seeks refund for fake gold",
-      "url": "https://www.indiatoday.in/cities/other-cities/story/munger-jeweller-throws-acid-on-brother-in-law-after-he-seeks-refund-for-fake-gold-ornaments-in-bihar-3054575-2026-12-05?utm_source=rss",
+      "id": "f40fded7335ab155",
+      "title": "What RBI's 50 bps interest rate hike, the highest in four years, signifies",
+      "url": "https://www.indiatoday.in/india-today-insight/story/what-rbis-50-bps-interest-rate-hike-the-highest-in-four-years-signifies-3054865-2026-12-05?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -374,18 +285,35 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/cities/other-cities/story/munger-jeweller-throws-acid-on-brother-in-law-after-he-seeks-refund-for-fake-gold-ornaments-in-bihar-3054575-2026-12-05?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/cities/other-cities/story/munger-jeweller-throws-acid-on-brother-in-law-after-he-seeks-refund-for-fake-gold-ornaments-in-bihar-3054575-2026-12-05?utm_source=rss"
+          "url": "https://www.indiatoday.in/india-today-insight/story/what-rbis-50-bps-interest-rate-hike-the-highest-in-four-years-signifies-3054865-2026-12-05?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:36:31+00:00",
-      "published_at_ist": "2026-12-05T15:06:31+05:30",
-      "summary": "Bihar jeweller throws acid on brotherinlaw after he seeks refund for fake gold",
-      "category": "India & General",
-      "importance_score": 1,
+      "published_at_utc": "2026-12-05T14:56:20+00:00",
+      "published_at_ist": "2026-12-05T20:26:20+05:30",
+      "summary": "What RBIs bps interest rate hike the highest in four years signifies",
+      "category": "Business & Economy",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "5b05e5caf3d2052a",
+      "title": "Misa bharti loses cool, appears to spit outside parliament",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/misa-bharti-loses-cool-appears-to-spit-outside-parliament-3054656-2026-12-05?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/newsmo/short-videos/misa-bharti-loses-cool-appears-to-spit-outside-parliament-3054656-2026-12-05?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-05T10:45:04+00:00",
+      "published_at_ist": "2026-12-05T16:15:04+05:30",
+      "summary": "Misa bharti loses cool appears to spit outside parliament",
+      "category": "Politics & Governance",
+      "importance_score": 2,
       "is_major": false
     },
     {
@@ -402,8 +330,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-rs-40000-discount-on-flipkart-details-here-288066-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "Samsung Galaxy S Ultra gets Rs discount on Flipkart details here",
       "category": "India & General",
       "importance_score": 1,
@@ -423,8 +351,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-288064-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "Samsung Galaxy S gets Rs discount details here",
       "category": "India & General",
       "importance_score": 1,
@@ -444,8 +372,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-price-drop-by-rs-15000-check-the-deal-288063-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "Google Pixel price drop by Rs check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -465,8 +393,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-18-pro-gets-rs-59000-off-check-deal-here-2-288062-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "iPhone Pro gets Rs off check deal here",
       "category": "India & General",
       "importance_score": 1,
@@ -486,8 +414,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/apple-airpods-pro-3-gets-big-discount-on-flipkart-details-here-288055-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "Apple AirPods Pro gets big discount on Flipkart details here",
       "category": "India & General",
       "importance_score": 1,
@@ -507,17 +435,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-available-at-lowest-price-on-flipkart-details-here-288047-04-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:35:03+00:00",
-      "published_at_ist": "2026-12-05T15:05:03+05:30",
+      "published_at_utc": "2026-12-06T09:15:03+00:00",
+      "published_at_ist": "2026-12-06T14:45:03+05:30",
       "summary": "OnePlus Nord available at lowest price on Flipkart Details here",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "b68527e3ec3dfcca",
-      "title": "2 रुपये के मेडिकल ग्लव्स की MRP 151 रुपये, 8 रुपये का स्टॉपकॉक 480 में, अस्पतालों में सामान की कीमत पर उठे सवाल",
-      "url": "https://www.aajtak.in/health/story/karnataka-medical-supplies-price-hike-nppa-investigation-demand-tvisa-dskc-2714908-2026-12-05?utm_source=rss",
+      "id": "180f027413554c53",
+      "title": "Robert Kiyosaki Viral Post: क्रिप्टो को बाय-बाय... अब Gold के साथ यहां दांव लगा रहे रॉबर्ट कियोसाकी",
+      "url": "https://www.aajtak.in/business/news/story/100-percent-out-from-crypto-invest-robert-kiyosaki-abandons-bitcoin-for-gold-real-estate-tutc-dskc-2715564-2026-12-06?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -525,41 +453,87 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.aajtak.in/health/story/karnataka-medical-supplies-price-hike-nppa-investigation-demand-tvisa-dskc-2714908-2026-12-05?utm_source=rss"
+          "url": "https://www.aajtak.in/business/news/story/100-percent-out-from-crypto-invest-robert-kiyosaki-abandons-bitcoin-for-gold-real-estate-tutc-dskc-2715564-2026-12-06?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:30:10+00:00",
-      "published_at_ist": "2026-12-05T15:00:10+05:30",
-      "summary": "MRP",
+      "published_at_utc": "2026-12-06T09:15:02+00:00",
+      "published_at_ist": "2026-12-06T14:45:02+05:30",
+      "summary": "Robert Kiyosaki Viral Post Gold",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "1962e4427eaafb51",
-      "title": "Injured Tiger Escapes From Rescue Centre Near Chennai, Drone Search Underway",
-      "url": "https://www.ndtv.com/chennai-news/injured-tiger-escapes-from-rescue-centre-near-chennai-drone-search-underway-12421324#publisher=newsstand",
-      "source": "NDTV",
+      "id": "0f169dcc6a892e08",
+      "title": "गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर",
+      "url": "https://www.aajtak.in/world/story/gaza-israel-strike-hamas-military-chief-nafez-sabih-killed-ntc-aktw-dskc-2715545-2026-12-06?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/chennai-news/injured-tiger-escapes-from-rescue-centre-near-chennai-drone-search-underway-12421324#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.aajtak.in/world/story/gaza-israel-strike-hamas-military-chief-nafez-sabih-killed-ntc-aktw-dskc-2715545-2026-12-06?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/bihar/story/who-is-sanjay-yadav-tejashwi-closest-aide-faces-fresh-controversy-ntc-rmxk-rptc-2715542-2026-12-06?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-05T09:21:52+00:00",
-      "published_at_ist": "2026-12-05T14:51:52+05:30",
-      "summary": "Officials said the tiger escaped after opening the latch of its cage (Representational)",
+      "published_at_utc": "2026-12-06T09:15:02+00:00",
+      "published_at_ist": "2026-12-06T14:45:02+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "7b0704ee29b72af6",
-      "title": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
-      "url": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+      "id": "49423500df106be4",
+      "title": "Prakash Raj on Attackers: 'अगली बार अंडों के साथ चिकन भी लाना, बिरयानी बनाऊंगा', कार हमले के बाद प्रकाश राज का पलटवार",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/prakash-raj-slams-attackers-after-eggs-thrown-at-car-kothagudem-video-fans-reacts-tmovf-dskc-2715540-2026-12-06?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/prakash-raj-slams-attackers-after-eggs-thrown-at-car-kothagudem-video-fans-reacts-tmovf-dskc-2715540-2026-12-06?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-06T09:15:02+00:00",
+      "published_at_ist": "2026-12-06T14:45:02+05:30",
+      "summary": "Prakash Raj on Attackers",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "2a114673435b794d",
+      "title": "Rahul Mahajan 3 Divorce Reason: 'मैंने किसी को नहीं छोड़ा', 3 टूटी शादियों पर बोले राहुल महाजन, 52 की उम्र में बनेंगे दूल्हा",
+      "url": "https://www.aajtak.in/entertainment/television/photo/pramod-mahajan-son-rahul-mahajan-getting-married-4th-time-at-52-age-divorce-reason-tmovb-2715535-2026-12-06?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/entertainment/television/photo/pramod-mahajan-son-rahul-mahajan-getting-married-4th-time-at-52-age-divorce-reason-tmovb-2715535-2026-12-06?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-06T09:15:02+00:00",
+      "published_at_ist": "2026-12-06T14:45:02+05:30",
+      "summary": "Rahul Mahajan Divorce Reason",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "278fa2e0cb497439",
+      "title": "Odisha hooch tragedy toll mounts to 41 as four more die during treatment",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-increases-as-more-die-during-treatment/article71783373.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -567,20 +541,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
+          "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-increases-as-more-die-during-treatment/article71783373.ece"
         }
       ],
-      "published_at_utc": "2026-12-05T09:06:21+00:00",
-      "published_at_ist": "2026-12-05T14:36:21+05:30",
-      "summary": "The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men",
+      "published_at_utc": "2026-12-06T09:08:46+00:00",
+      "published_at_ist": "2026-12-06T14:38:46+05:30",
+      "summary": "The police officer said that the tragedy unfolded after people consumed liquor at a den in Simulia, which is at the border of Balasore and Bhadrak districts.",
+      "category": "Security & Defence",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "ab5b6d561de0c6e1",
+      "title": "Congress Inches Closer To Big Win In Ladakh's 1st Council Polls, BJP Trails",
+      "url": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-06T09:06:08+00:00",
+      "published_at_ist": "2026-12-06T14:36:08+05:30",
+      "summary": "In Leh district, Congress is leading in four seats, compared to one for the BJP.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "3bed270a3984526d",
-      "title": "On Camera, MNS Leader Assaults Man, His Mother Over Family Dispute In Mumbai",
-      "url": "https://www.ndtv.com/mumbai-news/on-camera-mns-leader-sonali-patil-assaults-man-his-mother-over-family-dispute-in-mumbai-12421104#publisher=newsstand",
+      "id": "54601692bc0e91b6",
+      "title": "Kalady varsity decides to revoke suspension of 16 students with a rider, Minister welcomes move",
+      "url": "https://www.thehindu.com/news/national/kerala/kalady-varsity-decides-to-revoke-suspension-of-16-students-with-a-rider-minister-welcomes-move/article71783316.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/kalady-varsity-decides-to-revoke-suspension-of-16-students-with-a-rider-minister-welcomes-move/article71783316.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-06T08:58:48+00:00",
+      "published_at_ist": "2026-12-06T14:28:48+05:30",
+      "summary": "The University Syndicate, which met online, took the key decision two days after a Division Bench of the Kerala High Court quashed a Single Judge order that had in November revoked the students’ suspension",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9bf8bbacd41b41c9",
+      "title": "South Korean Politician Says Sorry For Calling Indians, Chinese \"Dirtiest Races\"",
+      "url": "https://www.ndtv.com/world-news/south-korean-politician-han-jun-ho-says-sorry-for-calling-indians-chinese-dirtiest-races-12423710#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -588,20 +604,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/mumbai-news/on-camera-mns-leader-sonali-patil-assaults-man-his-mother-over-family-dispute-in-mumbai-12421104#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/south-korean-politician-han-jun-ho-says-sorry-for-calling-indians-chinese-dirtiest-races-12423710#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T08:45:17+00:00",
-      "published_at_ist": "2026-12-05T14:15:17+05:30",
-      "summary": "The incident occurred at the residence of 70-year-old Chamela Gupta",
+      "published_at_utc": "2026-12-06T08:35:16+00:00",
+      "published_at_ist": "2026-12-06T14:05:16+05:30",
+      "summary": "Han also faces allegations of discrepancies in his academic and professional credentials.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "079a22f15476c726",
-      "title": "Groom's Car Rams Guests Dancing At His Wedding In Gujarat, 17 Injured",
-      "url": "https://www.ndtv.com/india-news/ahmedabad-grooms-car-rams-guests-dancing-at-his-wedding-in-gujarat-17-injured-12421058#publisher=newsstand",
+      "id": "6498afe20470732c",
+      "title": "SpiceJet Crisis: Rs 1,843 Crore Loss, Grounded Planes, And A Fight To Survive",
+      "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-1-843-crore-loss-grounded-planes-and-a-fight-to-survive-12424662#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -609,41 +625,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/ahmedabad-grooms-car-rams-guests-dancing-at-his-wedding-in-gujarat-17-injured-12421058#publisher=newsstand"
+          "url": "https://www.ndtv.com/business-news/spicejet-crisis-rs-1-843-crore-loss-grounded-planes-and-a-fight-to-survive-12424662#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T07:54:08+00:00",
-      "published_at_ist": "2026-12-05T13:24:08+05:30",
-      "summary": "Authorities are looking into the exact sequence of events and examining the CCTV footage.",
-      "category": "Education",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "1c9b6419c189168a",
-      "title": "Hundreds Stranded Near Atal Tunnel In Himachal As Heavy Snow Chokes Road",
-      "url": "https://www.ndtv.com/india-news/hundreds-stranded-near-atal-tunnel-in-himachal-as-heavy-snow-chokes-road-12420502#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/hundreds-stranded-near-atal-tunnel-in-himachal-as-heavy-snow-chokes-road-12420502#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-05T07:33:35+00:00",
-      "published_at_ist": "2026-12-05T13:03:35+05:30",
-      "summary": "Daily life in Lahaul-Spiti was hamstrung after snowfall on Friday night. V",
+      "published_at_utc": "2026-12-06T08:31:35+00:00",
+      "published_at_ist": "2026-12-06T14:01:35+05:30",
+      "summary": "SpiceJet has faced financial difficulties before. The airline came close to shutting down in 2014.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f60d5a0d9483b008",
-      "title": "No Room For Two In The Kitchen? Urban Homebuyers Don't Mind",
-      "url": "https://www.ndtv.com/business-news/no-room-for-two-in-the-kitchen-urban-homebuyers-dont-mind-12417525#publisher=newsstand",
+      "id": "356a51f2a4ce9dd8",
+      "title": "Women In Power, Chips: PM Modi's Spotify Wrapped-Style Recap Of 2026 Achievements",
+      "url": "https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -651,20 +646,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/no-room-for-two-in-the-kitchen-urban-homebuyers-dont-mind-12417525#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T07:30:53+00:00",
-      "published_at_ist": "2026-12-05T13:00:53+05:30",
-      "summary": "The kitchen, often described as the heart of an Indian home, is steadily losing space.",
+      "published_at_utc": "2026-12-06T08:28:00+00:00",
+      "published_at_ist": "2026-12-06T13:58:00+05:30",
+      "summary": "The carousel also highlights India's progress in space technology.",
       "category": "Technology & Science",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "ab563851c4cd607e",
-      "title": "Man Dies In Maharashtra After Lover's Husband Puts Him In Plastic Drum, Closes Lid",
-      "url": "https://www.ndtv.com/india-news/man-suffocates-to-death-in-maharashtra-after-lovers-husband-puts-him-in-plastic-drum-closes-lid-12420377#publisher=newsstand",
+      "id": "a97c81d44a39ca0d",
+      "title": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+      "url": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -672,62 +667,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/man-suffocates-to-death-in-maharashtra-after-lovers-husband-puts-him-in-plastic-drum-closes-lid-12420377#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T07:25:58+00:00",
-      "published_at_ist": "2026-12-05T12:55:58+05:30",
-      "summary": "The couple has been booked under charges of murder and destruction of evidence.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "09d86a5e3ab3c6e4",
-      "title": "Opinion: Opinion | Vijay And The Art Of Fence-Sitting: Why His Silence On Delimitation Is So Loud",
-      "url": "https://www.ndtv.com/opinion/vijays-mona-lisa-act-inside-his-curious-loud-silence-on-the-delimitation-saga-12420792#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/opinion/vijays-mona-lisa-act-inside-his-curious-loud-silence-on-the-delimitation-saga-12420792#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-05T07:14:01+00:00",
-      "published_at_ist": "2026-12-05T12:44:01+05:30",
-      "summary": "We could call him 'Mauna' Lisa, perhaps, invoking the Hindi (and Tamil) word that was once used by then opposition leader PM Modi to describe Manmohan Singh as Maun Mohan'.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "62b0a3fe59996417",
-      "title": "AAP MP Malwinder Singh Kang, Suspended Over Cross-Voting, Gets Y+ Security By Centre",
-      "url": "https://www.ndtv.com/india-news/aap-mp-malwinder-singh-kang-suspended-over-cross-voting-on-delimitation-gets-y-security-by-centre-12420925#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/aap-mp-malwinder-singh-kang-suspended-over-cross-voting-on-delimitation-gets-y-security-by-centre-12420925#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-05T07:11:07+00:00",
-      "published_at_ist": "2026-12-05T12:41:07+05:30",
-      "summary": "Malvinder Singh Kang was suspended by the AAP on December 3",
+      "published_at_utc": "2026-12-06T08:24:44+00:00",
+      "published_at_ist": "2026-12-06T13:54:44+05:30",
+      "summary": "The airstrike hit an apartment building in Gaza City.",
       "category": "Security & Defence",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "cda0bfed29b3ae67",
-      "title": "Telangana Man Kills Brother Over 4 Acres Land, Then Files Missing Complaint",
-      "url": "https://www.ndtv.com/telangana-news/telangana-man-kills-brother-over-4-acres-land-then-files-missing-complaint-12420892#publisher=newsstand",
+      "id": "028945b5f41ecc3d",
+      "title": "Babri Replica In Bengal To Be Renamed After Objection Over Name: Humayun Kabir",
+      "url": "https://www.ndtv.com/india-news/babri-replica-in-bengal-to-be-renamed-after-objection-over-name-humayun-kabir-12424145#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -735,20 +688,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/telangana-news/telangana-man-kills-brother-over-4-acres-land-then-files-missing-complaint-12420892#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/babri-replica-in-bengal-to-be-renamed-after-objection-over-name-humayun-kabir-12424145#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T06:58:38+00:00",
-      "published_at_ist": "2026-12-05T12:28:38+05:30",
-      "summary": "The victim, identified as Bhupal, was allegedly killed by his elder brother Jaipal",
+      "published_at_utc": "2026-12-06T08:17:29+00:00",
+      "published_at_ist": "2026-12-06T13:47:29+05:30",
+      "summary": "The foundation stone for the proposed mosque was laid on December 6 last year.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "e113ce5d0017f35f",
-      "title": "Stronger Border Security, Drug-Free India: Amit Shah Opens 61st Police Chiefs' Conference In Andhra",
-      "url": "https://www.ndtv.com/india-news/stronger-border-security-drug-free-india-amit-shah-opens-61st-police-chiefs-conference-in-andhra-12420851#publisher=newsstand",
+      "id": "5c66a784dbfc61b3",
+      "title": "4 Masked Thieves Break In At Gujarat Shiv Temple, Steal Silver Snakes, Cash",
+      "url": "https://www.ndtv.com/india-news/4-masked-thieves-break-in-at-gujarat-shiv-temple-steal-silver-snakes-donated-cash-12424534#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -756,13 +709,55 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/stronger-border-security-drug-free-india-amit-shah-opens-61st-police-chiefs-conference-in-andhra-12420851#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/4-masked-thieves-break-in-at-gujarat-shiv-temple-steal-silver-snakes-donated-cash-12424534#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-05T06:50:22+00:00",
-      "published_at_ist": "2026-12-05T12:20:22+05:30",
-      "summary": "Amit Shah urged participants to focus on implementing the Quadrangular Security Grid in border areas.",
-      "category": "Security & Defence",
+      "published_at_utc": "2026-12-06T08:16:19+00:00",
+      "published_at_ist": "2026-12-06T13:46:19+05:30",
+      "summary": "The entire break-in was captured on CCTV cameras installed at the temple.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "0ac9081d5f8c1722",
+      "title": "'Paid Price For His Sin': Fort Hood Survivor On Nidal Hasan's Execution",
+      "url": "https://www.ndtv.com/world-news/nidal-hasans-execution-fort-hood-shooter-survivor-says-paid-price-for-his-sin-12423663#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/nidal-hasans-execution-fort-hood-shooter-survivor-says-paid-price-for-his-sin-12423663#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-06T08:01:32+00:00",
+      "published_at_ist": "2026-12-06T13:31:32+05:30",
+      "summary": "More than 50 family members of victims and survivors returned to Fort Hood to witness the execution.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "eb2292fc7cb0d2fd",
+      "title": "\"When Life Gives You Eggs...\": Actor Prakash Raj After Car Attacked Allegedly By BJP Workers",
+      "url": "https://www.ndtv.com/telangana-news/eggs-thrown-at-actor-prakash-rajs-car-in-telangana-allegedly-by-bjp-workers-12423883#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/telangana-news/eggs-thrown-at-actor-prakash-rajs-car-in-telangana-allegedly-by-bjp-workers-12423883#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-06T07:51:32+00:00",
+      "published_at_ist": "2026-12-06T13:21:32+05:30",
+      "summary": "The police said some BJP workers attacked Prakash Raj's car in Telangana",
+      "category": "Culture & Society",
       "importance_score": 1,
       "is_major": false
     }
