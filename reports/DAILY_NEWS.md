@@ -1,159 +1,117 @@
 # India Daily News Brief
 
-> Published: 07 December 2026, 03:50 PM IST  
+> Published: 08 December 2026, 05:42 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **13**
+- Major stories highlighted: **7**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **Politics & Governance:** 15
-- **India & General:** 13
-- **Business & Economy:** 3
-- **Education:** 1
-- **Health:** 1
+- **India & General:** 18
+- **Politics & Governance:** 12
+- **Business & Economy:** 2
+- **Climate & Environment:** 2
 - **Security & Defence:** 1
-- **Technology & Science:** 1
 
 ## Major stories
 
-### 1. [Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard](https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece)
+### 1. [Supreme Court denies bail to two accused in Zubeen death case](https://www.thehindu.com/news/national/assam/supreme-court-denies-bail-to-two-accused-in-zubeen-death-case/article71791041.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 03:25 PM IST
-- **Summary:** Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records
+- **Published:** 08 Dec 2026, 04:54 PM IST
+- **Summary:** The top court also dismissed the Assam government's appeal challenging the bail recently granted by the Gauhati High Court to Amritprava Mahanta and Sandipon Garg, the other accused in the case
 
-### 2. [Assam Assembly ratifies Delimitation Bills](https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 03:06 PM IST
-- **Summary:** Finance Minister Ajanta Neog, speaking in favour of the resolution, maintained that the Bills for women quota were the most important measures taken by Prime Minister Narendra Modi during his tenure for women's empowerment.
-
-### 3. [Supreme Court notes Govt.’s new panel to review UGC diversity rules, declines to press for names](https://www.thehindu.com/news/national/supreme-court-notes-govts-new-panel-to-review-ugc-diversity-rules-declines-to-press-for-names/article71786467.ece)
+### 2. [In plea to SC, dargah on Thirupparankundram Hill claims CRPF ‘obstructing’ ceremonies, flouting court’s orders](https://www.thehindu.com/news/national/tamil-nadu/in-plea-to-sc-dargah-on-thirupparankundram-hill-claims-crpf-obstructing-ceremonies-flouting-courts-orders/article71790629.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 03:05 PM IST
-- **Summary:** Petitioners urged the Court to direct the government to reveal the people on the panel reviewing the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026
+- **Published:** 08 Dec 2026, 04:39 PM IST
+- **Summary:** Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9
 
-### 4. [Manipur sexual violence: Supreme Court asks CBI to arrange interpreter for recording of third survivor's testimony](https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece)
+### 3. [Indian Ocean system may intensify into Cyclone Kaani tomorrow, says IMD](https://www.indiatoday.in/science/story/india-weather-deep-depression-cyclone-december-9-imd-3056771-2026-12-08?utm_source=rss)
 
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 02:56 PM IST
-- **Summary:** The incident dates back to May 4, 2023, during the ethnic violence in Manipur, when a mob allegedly stripped and paraded three women from the Kuki-Zo community in Thoubal district
-
-### 5. [Alliances could play a key role in U.P. Assembly elections](https://www.thehindu.com/data/alliances-could-play-a-key-role-in-up-assembly-elections/article71783958.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 02:32 PM IST
-- **Summary:** Apart from the BJP and its allies, the AIMIM-Aazad Samaj Party alliance could be a significant challenge to the INDIA bloc
-
-### 6. [Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026](https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 02:11 PM IST
-- **Summary:** The changes are meant to be in place for the 2029 general election
-
-### 7. [Supreme Court dismisses PIL seeking enforcement of education, child labour laws](https://www.indiatoday.in/india/law-news/story/supreme-court-rejects-rte-child-labour-laws-enforcement-plea-ptag-3055738-2026-12-07?utm_source=rss)
-
-- **Category:** Politics & Governance
+- **Category:** Climate & Environment
 - **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 01:35 PM IST
-- **Summary:** Supreme Court dismisses PIL seeking enforcement of education child labour laws
+- **Published:** 08 Dec 2026, 04:34 PM IST
+- **Summary:** Indian Ocean system may intensify into Cyclone Kaani tomorrow says IMD
 
-### 8. [Supreme Court To Hear Bilkis Bano In Bail Appeal Of 2 Men Convicted Of Raping Her](https://www.ndtv.com/india-news/supreme-court-makes-bilkis-bano-party-in-appeals-filed-by-2-men-convicted-of-raping-her-12427999#publisher=newsstand)
-
-- **Category:** Politics & Governance
-- **Source(s):** NDTV
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 12:52 PM IST
-- **Summary:** Bilkis Bano, the survivor in the 2002 Gujarat riots
-
-### 9. ["Why Did You Show Army In Bad Light?" Supreme Court On 'Maatrubhumi' Song Row](https://www.ndtv.com/india-news/supreme-court-on-salman-khans-maatrubhumi-song-row-madirapan-karenge-saare-why-did-you-show-army-in-bad-light-12428075#publisher=newsstand)
-
-- **Category:** Politics & Governance
-- **Source(s):** NDTV
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 12:49 PM IST
-- **Summary:** The song'Madirapan Karenge Saare' shows uniformed soldiers drinking and dancing.
-
-### 10. [Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case](https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece)
+### 4. [Sanskrit varsity row: Suspended students reject ‘peace bond’, to challenge Kerala HC verdict in Supreme Court](https://www.thehindu.com/news/national/kerala/sanskrit-varsity-row-suspended-students-reject-peace-bond-to-challenge-kerala-hc-verdict-in-supreme-court/article71790652.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 12:48 PM IST
-- **Summary:** The case pertains to alleged offences committed during Mr. Maran’s tenure as Union Minister for Communications and Information Technology between 2004 and 2007
+- **Published:** 08 Dec 2026, 04:01 PM IST
+- **Summary:** The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension
 
-### 11. [Supreme Court Setback To DMK MP Dayanidhi Maran In "Illegal" Telephone Exchanges Case](https://www.ndtv.com/india-news/supreme-court-setback-to-dmk-mp-in-illegal-telephone-exchanges-case-12427841#publisher=newsstand)
+### 5. [Three satellites try to figure out how Cyclone Bertrand formed close to equator](https://www.indiatoday.in/science/story/cyclones-dont-form-near-equator-three-satellites-capture-how-bertrand-defied-the-odds-3056701-2026-12-08?utm_source=rss)
+
+- **Category:** Climate & Environment
+- **Source(s):** India Today
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 08 Dec 2026, 03:00 PM IST
+- **Summary:** Three satellites try to figure out how Cyclone Bertrand formed close to equator
+
+### 6. [PIL in Supreme Court seeks probe into 'disruption' of international cargo operations at Navi Mumbai airport](https://www.thehindu.com/news/cities/mumbai/pil-in-supreme-court-seeks-probe-into-disruption-of-international-cargo-operations-at-navi-mumbai-airport/article71790688.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 08 Dec 2026, 02:49 PM IST
+- **Summary:** The PIL has raised concerns over reported disruption of international air-cargo operations allegedly arising from inadequate cargo-handling infrastructure, operational shortcomings and difficulties in customs clearance
+
+### 7. [Ex-High Court Judge Paralysed After Dog Bite, Supreme Court Raps Civic Body](https://www.ndtv.com/india-news/rajasthan-ex-high-court-judge-paralysed-after-dog-bite-supreme-court-raps-civic-body-12433246#publisher=newsstand)
 
 - **Category:** Politics & Governance
 - **Source(s):** NDTV
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 12:04 PM IST
-- **Summary:** DMK MP Dayanidhi Maran (File Photo)
-
-### 12. [Beyond breaking news, our focus is on impact that drives change: Kalli Purie at Agenda AajTak](https://www.indiatoday.in/india/story/kalli-purie-agenda-aaj-tak-2026-impact-journalism-public-issues-3055661-2026-12-07?utm_source=rss)
-
-- **Category:** India & General
-- **Source(s):** India Today
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 07 Dec 2026, 11:37 AM IST
-- **Summary:** Beyond breaking news our focus is on impact that drives change Kalli Purie at Agenda AajTak
+- **Published:** 08 Dec 2026, 02:28 PM IST
+- **Summary:** The bench noted that in May 2026, a retired judge of the Rajasthan High Court was attacked and bitten by a stray dog.
 
 ## All collected stories
 
-- [Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard](https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece) — **Politics & Governance** · The Hindu
-- [Assam Assembly ratifies Delimitation Bills](https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court notes Govt.’s new panel to review UGC diversity rules, declines to press for names](https://www.thehindu.com/news/national/supreme-court-notes-govts-new-panel-to-review-ugc-diversity-rules-declines-to-press-for-names/article71786467.ece) — **Politics & Governance** · The Hindu
-- [Manipur sexual violence: Supreme Court asks CBI to arrange interpreter for recording of third survivor's testimony](https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece) — **Politics & Governance** · The Hindu
-- [Alliances could play a key role in U.P. Assembly elections](https://www.thehindu.com/data/alliances-could-play-a-key-role-in-up-assembly-elections/article71783958.ece) — **Politics & Governance** · The Hindu
-- [Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026](https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court dismisses PIL seeking enforcement of education, child labour laws](https://www.indiatoday.in/india/law-news/story/supreme-court-rejects-rte-child-labour-laws-enforcement-plea-ptag-3055738-2026-12-07?utm_source=rss) — **Politics & Governance** · India Today
-- [Supreme Court To Hear Bilkis Bano In Bail Appeal Of 2 Men Convicted Of Raping Her](https://www.ndtv.com/india-news/supreme-court-makes-bilkis-bano-party-in-appeals-filed-by-2-men-convicted-of-raping-her-12427999#publisher=newsstand) — **Politics & Governance** · NDTV
-- ["Why Did You Show Army In Bad Light?" Supreme Court On 'Maatrubhumi' Song Row](https://www.ndtv.com/india-news/supreme-court-on-salman-khans-maatrubhumi-song-row-madirapan-karenge-saare-why-did-you-show-army-in-bad-light-12428075#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case](https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court Setback To DMK MP Dayanidhi Maran In "Illegal" Telephone Exchanges Case](https://www.ndtv.com/india-news/supreme-court-setback-to-dmk-mp-in-illegal-telephone-exchanges-case-12427841#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Beyond breaking news, our focus is on impact that drives change: Kalli Purie at Agenda AajTak](https://www.indiatoday.in/india/story/kalli-purie-agenda-aaj-tak-2026-impact-journalism-public-issues-3055661-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [Congress wins big in Ladakh hill council and municipal committee polls](https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece) — **Politics & Governance** · The Hindu
-- [Akhilesh suspects two SP MPs ‘holed up in BJP leader’s office’ during delimitation vote](https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-suspects-2-sp-mps-holed-up-in-bjp-leaders-office-during-delimitation-vote/article71786444.ece) — **Politics & Governance** · The Hindu
-- [Keralam govt eyes leveraging University Township Project announced in Union Budget](https://www.thehindu.com/news/national/kerala/keralam-govt-eyes-leveraging-university-township-project-announced-in-union-budget/article71786240.ece) — **Business & Economy** · The Hindu
-- [Telangana Govt to identify additional drought-hit mandals](https://www.thehindu.com/news/national/telangana/telangana-govt-to-identify-additional-drought-hit-mandals/article71784659.ece) — **Politics & Governance** · The Hindu
-- [Opposition's Parliamentary Strategy Minus Lalu Yadav, Sharad Pawar's Parties](https://www.ndtv.com/india-news/india-bloc-struggles-to-find-direction-after-allies-back-delimitation-bill-12427972#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Rising prices squeeze family budgets in Delhi, impact education, healthcare](https://www.thehindu.com/news/cities/Delhi/rising-prices-squeeze-family-budgets-in-delhi-impact-education-healthcare/article71783818.ece) — **Business & Economy** · The Hindu
-- [What about Bengaluru North, Cuttack? Ashwini Vaishnaw's delimitation dig at Congress](https://www.indiatoday.in/india/story/assam-delimitation-ashwini-vaishnaw-rebuts-congress-upa-seat-boundaries-3055875-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [Vaibhav Sooryavanshi doesn't get pocket money, father explains why](https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-pocket-money-father-agenda-aaj-tak-3055890-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [These Indian firms are offering Rs 2 crore salary to fresh engineering students](https://www.indiatoday.in/technology/news/story/these-indian-firms-are-offering-rs-2-crore-salary-to-fresh-engineering-students-3055883-2026-12-07?utm_source=rss) — **Education** · India Today
-- [Amavasya 2026: अमावस्या पर अपनी राशि के अनुसार जरूर करें इन चीजों का दान, पितरों का मिलेगा आशीर्वाद!](https://www.aajtak.in/religion/news/story/margashirsha-amavasya-2026-rashi-wise-daan-12-zodiac-signs-amavasya-par-kya-daan-kare-tviss-dskc-2716366-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [ब्रह्मोस मिसाइल के खौफ में तुर्की, भारत-साइप्रस की बातचीत पर UN में जताई आपत्ति](https://www.aajtak.in/defence-news/story/turkey-has-raised-india-cyprus-brahmos-talks-at-the-un-dskc-2716364-2026-12-07?utm_source=rss) — **India & General** · India Today
-- ['रामायण पर अड़ने वाले नाराज फूफा जैसे', शशि थरूर ने ट्रोलिंग को बताया 'संस्कृति के साथ अन्याय'](https://www.aajtak.in/entertainment/bollywood-news/story/shashi-tharoor-backs-ramayana-naraz-fufa-statement-talks-about-different-versions-tmova-dskc-2716344-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [Mysterious purple flash lights up Japan's Osaka before explosion-like boom](https://www.indiatoday.in/science/story/watch-mysterious-purple-flash-lights-up-japans-osaka-before-explosion-like-boom-3055863-2026-12-07?utm_source=rss) — **India & General** · India Today
-- [No shortcuts: Ashwini Vaishnaw says path to made in India AI GPU now visible](https://www.indiatoday.in/technology/news/story/no-shortcuts-ashwini-vaishnaw-says-india-making-good-progress-in-ai-path-to-homegrown-ai-gpu-visible-3055876-2026-12-07?utm_source=rss) — **India & General** · India Today
+- [Supreme Court denies bail to two accused in Zubeen death case](https://www.thehindu.com/news/national/assam/supreme-court-denies-bail-to-two-accused-in-zubeen-death-case/article71791041.ece) — **Politics & Governance** · The Hindu
+- [In plea to SC, dargah on Thirupparankundram Hill claims CRPF ‘obstructing’ ceremonies, flouting court’s orders](https://www.thehindu.com/news/national/tamil-nadu/in-plea-to-sc-dargah-on-thirupparankundram-hill-claims-crpf-obstructing-ceremonies-flouting-courts-orders/article71790629.ece) — **Politics & Governance** · The Hindu
+- [Indian Ocean system may intensify into Cyclone Kaani tomorrow, says IMD](https://www.indiatoday.in/science/story/india-weather-deep-depression-cyclone-december-9-imd-3056771-2026-12-08?utm_source=rss) — **Climate & Environment** · India Today
+- [Sanskrit varsity row: Suspended students reject ‘peace bond’, to challenge Kerala HC verdict in Supreme Court](https://www.thehindu.com/news/national/kerala/sanskrit-varsity-row-suspended-students-reject-peace-bond-to-challenge-kerala-hc-verdict-in-supreme-court/article71790652.ece) — **Politics & Governance** · The Hindu
+- [Three satellites try to figure out how Cyclone Bertrand formed close to equator](https://www.indiatoday.in/science/story/cyclones-dont-form-near-equator-three-satellites-capture-how-bertrand-defied-the-odds-3056701-2026-12-08?utm_source=rss) — **Climate & Environment** · India Today
+- [PIL in Supreme Court seeks probe into 'disruption' of international cargo operations at Navi Mumbai airport](https://www.thehindu.com/news/cities/mumbai/pil-in-supreme-court-seeks-probe-into-disruption-of-international-cargo-operations-at-navi-mumbai-airport/article71790688.ece) — **Politics & Governance** · The Hindu
+- [Ex-High Court Judge Paralysed After Dog Bite, Supreme Court Raps Civic Body](https://www.ndtv.com/india-news/rajasthan-ex-high-court-judge-paralysed-after-dog-bite-supreme-court-raps-civic-body-12433246#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel](https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece) — **Politics & Governance** · The Hindu
+- [Budget 2027: Stock Market Investors May Get Tax Relief, Here's How](https://www.ndtv.com/business-news/budget-2027-stock-market-investors-may-get-stt-tax-relief-nirmala-sitharaman-12433578#publisher=newsstand) — **Politics & Governance** · NDTV
+- [A Rs 123-crore Thriller! Michael Jackson's iconic jacket makes auction history](https://www.indiatoday.in/lifestyle/what-s-hot/story/michael-jackson-thriller-jacket-auction-record-13-3-million-abu-dhabi-auction-3056856-2026-12-08?utm_source=rss) — **India & General** · India Today
+- [Google Pixel 10 gets a massive Rs 26,000 discount, check details](https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-11000-discount-details-here-copy-288159-08-12-2026?utm_source=rss) — **India & General** · India Today
+- [Samsung Galaxy S25 price drops below Rs 56,000, check deal here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-price-drops-below-rs-56000-check-deal-here-288154-08-12-2026?utm_source=rss) — **India & General** · India Today
+- [OnePlus Nord 6 gets Rs 21,229 discount, check details](https://www.indiatoday.in/visualstories/technology/oneplus-nord-6-gets-rs-21229-discount-check-details-288151-08-12-2026?utm_source=rss) — **India & General** · India Today
+- [iPhone 17 Pro Max price drops below Rs 93,000, check details](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-price-drops-below-rs-93000-check-details-288141-08-12-2026?utm_source=rss) — **India & General** · India Today
+- [iPhone 16 Plus hits its lowest price: Details here](https://www.indiatoday.in/visualstories/technology/iphone-16-plus-hits-its-lowest-price-details-here-288134-07-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S25 Ultra price drops by Rs 41,000, check deal here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-price-drops-by-rs-41000-check-deal-here-288128-07-12-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 17 price drops below Rs 53,000, details here](https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-53000-details-here-288127-07-12-2026?utm_source=rss) — **India & General** · India Today
-- [Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?](https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss) — **India & General** · BBC News India
-- [Who Is Neal Katyal, Indian-Origin Lawyer Roped In By Nvidia To Defend Jensen Huang](https://www.ndtv.com/world-news/who-is-neal-katyal-indian-origin-lawyer-roped-in-by-nvidia-to-defend-jensen-huang-12428437#publisher=newsstand) — **Business & Economy** · NDTV
-- [Himanta Sarma Rings Alarm Bell Over "Demographic Shift" Concerns In Assam](https://www.ndtv.com/india-news/himanta-sarma-rings-alarm-bell-over-demographic-shift-concerns-in-assam-12428378#publisher=newsstand) — **India & General** · NDTV
-- [AI Smarter Than Humans Is Almost Here, Says OpenAI CEO Sam Altman](https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232#publisher=newsstand) — **Technology & Science** · NDTV
-- [BJP MLA Walks To Madhya Pradesh Assembly After His Scooty Gets Stolen](https://www.ndtv.com/india-news/bjp-mla-pritam-lodhi-walks-to-madhya-pradesh-assembly-after-his-scooty-gets-stolen-12428223#publisher=newsstand) — **India & General** · NDTV
-- [Akali Dal, BJP Target AAP After Woman Delivers Baby Outside Locked Hospital In Punjab](https://www.ndtv.com/india-news/akali-dal-bjp-target-aap-after-woman-delivers-baby-outside-locked-government-hospital-in-punjab-12428214#publisher=newsstand) — **Health** · NDTV
-- [155-Year-Old Iconic Mumbai Cafe Loses Licence Over Unhygienic Kitchen](https://www.ndtv.com/india-news/mumbais-iconic-leopold-cafes-licence-suspended-over-unhygienic-kitchen-12428124#publisher=newsstand) — **Security & Defence** · NDTV
+- [APPSC recruitment 2026: Apply online for DIET, SCERT lecturer posts by December 31](https://www.thehindu.com/news/national/andhra-pradesh/appsc-recruitment-2026-apply-online-for-diet-scert-lecturer-posts-by-december-31/article71789975.ece) — **India & General** · The Hindu
+- [कब होगी भारत-US ट्रेड डील? पीयूष गोयल बोले- इकोनॉमी के लिए ऐतिहासिक होगा दिसंबर](https://www.aajtak.in/business/story/india-us-trade-deal-update-piyush-goyal-says-december-could-be-historic-for-indian-economy-tutc-dskc-2717436-2026-12-08?utm_source=rss) — **India & General** · India Today
+- [दिल्ली में महंगी हो सकती है शराब, 1 अप्रैल से लागू होगी नई एक्साइज पॉलिसी, बंद होंगे 75 सरकारी ठेके](https://www.aajtak.in/india/delhi/story/delhi-new-excise-policy-from-april-1-liquor-prices-may-rise-75-govt-shops-to-close-ntc-apdy-rptc-2717434-2026-12-08?utm_source=rss) — **India & General** · India Today
+- [365 दिन की वैलिडिटी, Jio या Airtel... किसका प्लान है पैसा वसूल?](https://www.aajtak.in/visualstories/technology/jio-vs-airtel-3599-annual-recharge-plan-comparison-prym-288153-08-12-2026?utm_source=rss) — **India & General** · India Today
+- [Cybercrimes against women on the rise in Keralam](https://www.thehindu.com/news/national/kerala/cybercrimes-against-women-on-the-rise-in-keralam/article71791040.ece) — **Politics & Governance** · The Hindu
+- [Kanaka Mahalakshmi temple in Visakhapatnam earns FSSAI Eat Right certification for prasadam](https://www.thehindu.com/news/cities/Visakhapatnam/kanaka-mahalakshmi-temple-in-visakhapatnam-earns-fssai-eat-right-certification-for-prasadam/article71790995.ece) — **India & General** · The Hindu
+- [SIR in Karnataka: The right to vote, on trial](https://www.thehindu.com/news/cities/bangalore/sir-the-right-to-vote-on-trial/article71498267.ece) — **India & General** · The Hindu
+- [Telangana tourism sector attracts investment proposals worth ₹11,536 crore](https://www.thehindu.com/news/national/telangana/telangana-tourism-sector-attracts-investment-proposals-worth-11536-crore/article71791101.ece) — **Politics & Governance** · The Hindu
+- [Delhi court rejects gangster Anmol Bishnoi’s custody parole plea to attend his father's funeral](https://www.thehindu.com/news/cities/Delhi/delhi-court-rejects-gangster-anmol-bishnois-custody-parole-plea-to-attend-his-fathers-funeral/article71791291.ece) — **Politics & Governance** · The Hindu
+- [Two-day traffic advisory issued for Fred Again’s concerts at Mahalaxmi Racecourse](https://www.thehindu.com/news/cities/mumbai/two-day-traffic-advisory-issued-for-fred-agains-concerts-at-mahalaxmi-racecourse/article71790603.ece) — **India & General** · The Hindu
+- [Indian Envoy Visits Myanmar's Border Town Putao, Interacts With Locals](https://www.ndtv.com/world-news/indian-envoy-visits-myanmars-border-town-putao-interacts-with-locals-12434411#publisher=newsstand) — **Security & Defence** · NDTV
+- [Adani Green Energy Crosses 10 GWh Battery Storage In Gujarat's Khavda](https://www.ndtv.com/india-news/adani-green-energy-crosses-10-gwh-battery-storage-in-gujarats-khavda-12434045#publisher=newsstand) — **India & General** · NDTV
+- [Cars Vandalised, Massive Protest In Ayodhya Over Akhilesh Yadav's Visit](https://www.ndtv.com/india-news/cars-vandalised-massive-protest-in-ayodhya-over-akhilesh-yadavs-visit-12434102#publisher=newsstand) — **India & General** · NDTV
+- [Symbol Frozen, Meghalaya Trinamool Leaders Look To Exit Before 2028 Polls](https://www.ndtv.com/india-news/symbol-frozen-meghalaya-trinamool-leaders-look-to-exit-before-2028-polls-12434350#publisher=newsstand) — **India & General** · NDTV
+- [Insulting Karnataka's Cultural Icons To Attract Up To 3 Years In Jail Under New Bill](https://www.ndtv.com/india-news/insulting-karnatakas-cultural-icons-to-attract-up-to-3-years-in-jail-under-new-bill-12434301#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Don't Politicise Sabarimala Pilgrimage, Kerala Home Minister Tells BJP](https://www.ndtv.com/india-news/dont-politicise-sabarimala-pilgrimage-kerala-home-minister-tells-bjp-12434214#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Live, Work, Shop Near Metros: Delhi Clears 9 Projects With 1,850 Homes](https://www.ndtv.com/india-news/live-work-shop-near-metros-delhi-clears-9-projects-with-1-850-homes-12434163#publisher=newsstand) — **India & General** · NDTV
+- [Christmas-New Year Rush: 5 Ways Businesses Are Preparing For More Orders, Bigger Crowds](https://www.ndtv.com/business-news/christmas-new-year-rush-5-ways-businesses-are-preparing-for-more-orders-bigger-crowds-12433925#publisher=newsstand) — **Business & Economy** · NDTV
+- [Stock Market Highlights, Sensex Today: Sensex, Nifty Close Flat As Oil Prices Fall](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-8-december-us-fed-policy-oil-prices-12432099#publisher=newsstand) — **Business & Economy** · NDTV
 
 ## Source health
 
