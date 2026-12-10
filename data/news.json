@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-09T13:22:29.557435+00:00",
-  "generated_at_ist": "2026-12-09T18:52:29.557435+05:30",
+  "generated_at_utc": "2026-12-10T15:47:25.822364+00:00",
+  "generated_at_ist": "2026-12-10T21:17:25.822364+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 9 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 5 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,121 +14,18 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 16,
-    "Business & Economy": 1,
-    "India & General": 17,
-    "Technology & Science": 1
+    "Politics & Governance": 17,
+    "India & General": 13,
+    "Business & Economy": 2,
+    "Climate & Environment": 1,
+    "Education": 1,
+    "Security & Defence": 1
   },
   "stories": [
     {
-      "id": "95b140a0161f7c22",
-      "title": "India seeks Canada investment pledge in return for market access in trade deal, says envoy",
-      "url": "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:49:51+00:00",
-      "published_at_ist": "2026-12-09T17:19:51+05:30",
-      "summary": "A deal would mark the latest step in Prime Minister Mark Carney's push to diversify trade away from the United ‌States after U.S. President Donald Trump's tariffs hit key Canadian sectors and cut exports to Canada's biggest trading ‌partner",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "6e5abe25533b2b77",
-      "title": "Supreme Court defers SIR petitions, including Rahul Gandhi’s plea, to January 2027",
-      "url": "https://www.thehindu.com/news/national/sc-defers-sir-petitions-including-rahul-gandhis-plea-to-january-2027/article71795059.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/sc-defers-sir-petitions-including-rahul-gandhis-plea-to-january-2027/article71795059.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:52:34+00:00",
-      "published_at_ist": "2026-12-09T18:22:34+05:30",
-      "summary": "Senior advocate Kapil Sibal urged the court to take up the cases early in January, saying any delay would render the entire litigation infructuous",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "ae8346a737a5674f",
-      "title": "Child born out of rape is also victim, entitled to independent compensation: Supreme Court",
-      "url": "https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:50:25+00:00",
-      "published_at_ist": "2026-12-09T18:20:25+05:30",
-      "summary": "\"It is to be emphasised that the victim in this crime is not only the woman who was subjected to rape, but also the child born out of the offence committed,\" the Bench said",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "2baeef77dbfe06f5",
-      "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
-      "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:50:08+00:00",
-      "published_at_ist": "2026-12-09T18:20:08+05:30",
-      "summary": "Agriculture Minister Shivraj Singh Chouhan credited Prime Minister Narendra Modi's policies and said the agriculture sector had become more resilient despite adverse weather",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "1490a7fc139c9cc2",
-      "title": "ECI team visits Manipur to review election preparedness",
-      "url": "https://www.thehindu.com/news/national/manipur/eci-team-visits-manipur-to-review-election-preparedness/article71795613.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/manipur/eci-team-visits-manipur-to-review-election-preparedness/article71795613.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:50:06+00:00",
-      "published_at_ist": "2026-12-09T18:20:06+05:30",
-      "summary": "\"The visit forms part of the Election Commission’s engagement with the State to review poll preparedness and assess ongoing initiatives, including voter awareness and Systematic Voters’ Education and Electoral Participation (SVEEP) activities,\" says Manipur poll official",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "447e9c29a8c8cad5",
-      "title": "EWS quota from unreserved 50%, no double reservation for SC/ST/OBC: Supreme Court",
-      "url": "https://www.indiatoday.in/india/law-news/story/ews-quota-supreme-court-bars-extension-to-sc-st-obc-communities-3057745-2026-12-09?utm_source=rss",
+      "id": "304276d70cf05e57",
+      "title": "PM Modi lands in Prague on 1st ever visit by Indian Prime Minister to Czech Republic",
+      "url": "https://www.indiatoday.in/india/story/pm-modi-reaches-prague-on-first-visit-by-indian-pm-to-czech-republic-to-hold-talks-with-czech-leadership-3058649-2026-12-10?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -136,24 +33,24 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/ews-quota-supreme-court-bars-extension-to-sc-st-obc-communities-3057745-2026-12-09?utm_source=rss"
+          "url": "https://www.indiatoday.in/india/story/pm-modi-reaches-prague-on-first-visit-by-indian-pm-to-czech-republic-to-hold-talks-with-czech-leadership-3058649-2026-12-10?utm_source=rss"
         },
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/ews-quota-supreme-court-bars-extension-to-sc-st-obc-communities-3057745-2026-12-09?utm_source=rss"
+          "url": "https://www.indiatoday.in/india/story/pm-modi-reaches-prague-on-first-visit-by-indian-pm-to-czech-republic-to-hold-talks-with-czech-leadership-3058649-2026-12-10?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T11:59:03+00:00",
-      "published_at_ist": "2026-12-09T17:29:03+05:30",
-      "summary": "EWS quota from unreserved no double reservation for SCSTOBC Supreme Court",
+      "published_at_utc": "2026-12-10T14:54:54+00:00",
+      "published_at_ist": "2026-12-10T20:24:54+05:30",
+      "summary": "PM Modi lands in Prague on st ever visit by Indian Prime Minister to Czech Republic",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "f96e81ee6ce52a29",
-      "title": "Supreme Court to hear pleas challenging CAPF Act from January 11",
-      "url": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece",
+      "id": "06f61f100c5972f4",
+      "title": "ECI begins review of poll preparedness in Manipur",
+      "url": "https://www.thehindu.com/news/national/manipur/manipur-political-parties-seek-single-phase-assembly-poll-by-march-2027/article71799223.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -161,20 +58,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece"
+          "url": "https://www.thehindu.com/news/national/manipur/manipur-political-parties-seek-single-phase-assembly-poll-by-march-2027/article71799223.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T11:25:45+00:00",
-      "published_at_ist": "2026-12-09T16:55:45+05:30",
-      "summary": "\"The matter may be listed in January so that arguments can be advanced on the vires of the Act. List this matter on January 11 at 2 p.m. The cadre review exercise shall continue and be brought to its logical conclusion,\" says Supreme Court Bench",
+      "published_at_utc": "2026-12-10T14:47:36+00:00",
+      "published_at_ist": "2026-12-10T20:17:36+05:30",
+      "summary": "All political parties appealed to the Election Commission of India to hold elections on time in Manipur, while some urged holding them in a single phase",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "895c3373667d08b7",
-      "title": "Supreme Court assures Uroos permission to Thirupparankundram dargah, but says will consider ‘manner’ of conduct",
-      "url": "https://www.thehindu.com/news/national/supreme-court-assures-uroos-permission-to-sikkandar-dargah-but-says-will-consider-manner-of-conduct/article71794712.ece",
+      "id": "6f69f93c103f9c78",
+      "title": "‘Complete paralysis’: Supreme Court pulls up Rajasthan over Jojari river pollution, warns of environmental compensation",
+      "url": "https://www.thehindu.com/news/national/complete-paralysis-supreme-court-pulls-up-rajasthan-over-jojari-river-pollution-warns-of-environmental-compensation/article71800044.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -182,20 +79,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-assures-uroos-permission-to-sikkandar-dargah-but-says-will-consider-manner-of-conduct/article71794712.ece"
+          "url": "https://www.thehindu.com/news/national/complete-paralysis-supreme-court-pulls-up-rajasthan-over-jojari-river-pollution-warns-of-environmental-compensation/article71800044.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T11:08:12+00:00",
-      "published_at_ist": "2026-12-09T16:38:12+05:30",
-      "summary": "The Court was hearing an urgent application filed by dargah management that the Central Reserve Police Forces was making them run “pillar-to-pole” for permission to prepare for the Sandhana Koodu and Uroos festival, particularly the ceremonial flag-hoisting conducted from time immemorial",
+      "published_at_utc": "2026-12-10T14:44:34+00:00",
+      "published_at_ist": "2026-12-10T20:14:34+05:30",
+      "summary": "Supreme Court said the continued failure of Rajasthan to demonstrate any meaningful progress, despite repeated judicial intervention, is “completely unacceptable and deplorable”",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "c3830cdfff19ad5a",
-      "title": "IAS officer who emptied Delhi stadium to walk dog reinstated by Supreme Court",
-      "url": "https://www.indiatoday.in/india/law-news/story/ias-officer-rinku-dhugga-reinstated-supreme-court-thyagaraj-stadium-dog-walking-case-3056950-2026-12-09?utm_source=rss",
+      "id": "f370c49c7d85d300",
+      "title": "From breaking Kairon family's stronghold to death in jail: Laljit Bhullar's story",
+      "url": "https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -203,20 +100,70 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/ias-officer-rinku-dhugga-reinstated-supreme-court-thyagaraj-stadium-dog-walking-case-3056950-2026-12-09?utm_source=rss"
+          "url": "https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T07:05:54+00:00",
-      "published_at_ist": "2026-12-09T12:35:54+05:30",
-      "summary": "IAS officer who emptied Delhi stadium to walk dog reinstated by Supreme Court",
+      "published_at_utc": "2026-12-10T14:17:13+00:00",
+      "published_at_ist": "2026-12-10T19:47:13+05:30",
+      "summary": "From breaking Kairon familys stronghold to death in jail Laljit Bhullars story",
+      "category": "India & General",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "6d3ae4e5e33ba3f9",
+      "title": "Inhuman to deny welfare for deleted voters, Supreme Court told; Bengal govt denies",
+      "url": "https://www.indiatoday.in/india/law-news/story/west-bengal-voter-deletions-supreme-court-welfare-benefits-3058496-2026-12-10?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india/law-news/story/west-bengal-voter-deletions-supreme-court-welfare-benefits-3058496-2026-12-10?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-10T12:01:41+00:00",
+      "published_at_ist": "2026-12-10T17:31:41+05:30",
+      "summary": "Inhuman to deny welfare for deleted voters Supreme Court told Bengal govt denies",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "98a462e96e98dc8e",
-      "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
-      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
+      "id": "9cc971dea608b0b5",
+      "title": "Parliamentary panel asks RBI to revise Rs 4 lakh collateral-free education loan cap",
+      "url": "https://www.indiatoday.in/education-today/news/story/rbi-education-loan-cap-review-collateral-free-parliamentary-panel-pm-vidyalaxmi-3058461-2026-12-10?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/education-today/news/story/rbi-education-loan-cap-review-collateral-free-parliamentary-panel-pm-vidyalaxmi-3058461-2026-12-10?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-10T11:25:43+00:00",
+      "published_at_ist": "2026-12-10T16:55:43+05:30",
+      "summary": "Parliamentary panel asks RBI to revise Rs lakh collateralfree education loan cap",
+      "category": "Politics & Governance",
+      "importance_score": 3,
+      "is_major": false
+    },
+    {
+      "id": "be570626807edcc0",
+      "title": "A.P. planning one more illegal project from NSP with TG govt. connivance: KTR",
+      "url": "https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -224,20 +171,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece"
+          "url": "https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T13:18:34+00:00",
-      "published_at_ist": "2026-12-09T18:48:34+05:30",
-      "summary": "The amendment has two components: 50 per cent increase in number of seats in the LS and state assemblies, and reservation of one-third of the seats for women in Parliament and state legislatures",
+      "published_at_utc": "2026-12-10T15:08:29+00:00",
+      "published_at_ist": "2026-12-10T20:38:29+05:30",
+      "summary": "BRS working president says together with Palnadu water-grid tunnel from NSP, the new LI scheme from it would leave Krishna Basin area in TG parched for ever",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "ab95b7cd3c72826d",
-      "title": "Tata Sons to give RBI six-month listing timeline after shareholders' nod: Report",
-      "url": "https://www.indiatoday.in/business/story/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-reuters-3057804-2026-12-09?utm_source=rss",
+      "id": "30768bcc03517150",
+      "title": "BJP Yuva Morcha district president booked for trespassing into Congress office",
+      "url": "https://www.thehindu.com/news/national/karnataka/bjp-yuva-morcha-district-president-booked-for-trespassing-into-congress-office/article71800195.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/bjp-yuva-morcha-district-president-booked-for-trespassing-into-congress-office/article71800195.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-10T15:05:18+00:00",
+      "published_at_ist": "2026-12-10T20:35:18+05:30",
+      "summary": "BJP workers allegedly defaced Congress office walls with derogatory remarks",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "ca4a9fa0cd758dd7",
+      "title": "Proposals for Bay Tech City in Vizag, licence in three days for MSMEs get A.P. Cabinet nod",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/proposals-for-bay-tech-city-in-vizag-licences-in-three-days-for-msmes-get-ap-cabinet-nod/article71799479.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/proposals-for-bay-tech-city-in-vizag-licences-in-three-days-for-msmes-get-ap-cabinet-nod/article71799479.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-10T14:48:37+00:00",
+      "published_at_ist": "2026-12-10T20:18:37+05:30",
+      "summary": "Cabinet also approves draft Andhra Pradesh Advocates Protection Bill-2026 aimed at preventing attacks on advocates, their family members and property",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "a0a8288383a00eaf",
+      "title": "Bow my head to Prabhakaran: Tamil MP's speech in Sri Lanka Parliament sparks row",
+      "url": "https://www.indiatoday.in/world/story/sri-lanka-parliament-jaffna-mp-kowsalya-narenthiran-ltte-prabhakaran-itspc-3058601-2026-12-10?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -245,106 +234,149 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-reuters-3057804-2026-12-09?utm_source=rss"
+          "url": "https://www.indiatoday.in/world/story/sri-lanka-parliament-jaffna-mp-kowsalya-narenthiran-ltte-prabhakaran-itspc-3058601-2026-12-10?utm_source=rss"
         },
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-reuters-3057804-2026-12-09?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-reuters-3057804-2026-12-09?utm_source=rss"
+          "url": "https://www.indiatoday.in/world/story/sri-lanka-parliament-jaffna-mp-kowsalya-narenthiran-ltte-prabhakaran-itspc-3058601-2026-12-10?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T12:52:37+00:00",
-      "published_at_ist": "2026-12-09T18:22:37+05:30",
-      "summary": "Tata Sons to give RBI sixmonth listing timeline after shareholders nod Report",
+      "published_at_utc": "2026-12-10T14:33:30+00:00",
+      "published_at_ist": "2026-12-10T20:03:30+05:30",
+      "summary": "Bow my head to Prabhakaran Tamil MPs speech in Sri Lanka Parliament sparks row",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "b48d3db709b30eb7",
+      "title": "Delimitation Commission To Be Formed This Month: Centre's Roadmap For New Electoral Map, Women's Quota By 2029",
+      "url": "https://www.ndtv.com/india-news/delimitation-commission-this-month-presidents-assent-by-december-16-governments-roadmap-for-womens-quota-in-2029-12445667#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/delimitation-commission-this-month-presidents-assent-by-december-16-governments-roadmap-for-womens-quota-in-2029-12445667#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:49:10+00:00",
+      "published_at_ist": "2026-12-10T19:19:10+05:30",
+      "summary": "PM Modi with women leaders at Parliament.",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "d5226ae670812aae",
+      "title": "Vinesh Phogat reveals WFI accused her of threatening to kill its president",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-wfi-suspension-death-threat-allegation-sanjay-singh-3058586-2026-12-10?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-wfi-suspension-death-threat-allegation-sanjay-singh-3058586-2026-12-10?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:48:27+00:00",
+      "published_at_ist": "2026-12-10T19:18:27+05:30",
+      "summary": "Vinesh Phogat reveals WFI accused her of threatening to kill its president",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "903c4e31c1086139",
+      "title": "Delhi Police files FIR against AISA president after protest over delimitation, SIR",
+      "url": "https://www.indiatoday.in/cities/delhi/story/neha-bora-aisa-president-fir-delhi-sir-delimitation-protest-3058546-2026-12-10?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/cities/delhi/story/neha-bora-aisa-president-fir-delhi-sir-delimitation-protest-3058546-2026-12-10?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:48:07+00:00",
+      "published_at_ist": "2026-12-10T19:18:07+05:30",
+      "summary": "Delhi Police files FIR against AISA president after protest over delimitation SIR",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "f9f85796eee03dbf",
+      "title": "Anthropic CEO Dario Amodei named TIME's Person of the Year 2026",
+      "url": "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today",
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10?utm_source=rss"
+        },
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year-12445604#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:45:19+00:00",
+      "published_at_ist": "2026-12-10T19:15:19+05:30",
+      "summary": "He is seen both as an optimist for AI cures and a critic of uncontrolled AI use.",
+      "category": "India & General",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "3280ecd65f7a9383",
+      "title": "Budget 2027: 7 Things Salaried Borrowers Must Do Before February 1",
+      "url": "https://www.ndtv.com/business-news/budget-2027-7-things-salaried-borrowers-must-do-before-february-1-12442565#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/budget-2027-7-things-salaried-borrowers-must-do-before-february-1-12442565#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T10:56:20+00:00",
+      "published_at_ist": "2026-12-10T16:26:20+05:30",
+      "summary": "Things to look out for before Budget 2027",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "a17057aacea0bb04",
-      "title": "One nation, one bumper inflation: Congress' dig at government",
-      "url": "https://www.thehindu.com/news/national/one-nation-one-bumper-inflation-congress-dig-at-government/article71795209.ece",
-      "source": "The Hindu",
+      "id": "997b90cc4d500f8a",
+      "title": "iPhone 16 price drops below Rs 59,000: Check the deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/one-nation-one-bumper-inflation-congress-dig-at-government/article71795209.ece"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T12:18:52+00:00",
-      "published_at_ist": "2026-12-09T17:48:52+05:30",
-      "summary": "In the RBI's 'Household Inflation Expectations Survey', families have expressed apprehension that the inflation rate could reach 10% over the next three months, Jairam Ramesh",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "a5cdbbd5216b9af4",
-      "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
-      "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:04:21+00:00",
-      "published_at_ist": "2026-12-09T17:34:21+05:30",
-      "summary": "The scheme would be for a period of ten years, that is, FY 2026-27 and FY 2035-36.",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "89f353d66079f1f9",
-      "title": "Sonia Gandhi should return as AICC president after Kharge’s term: Jagga Reddy",
-      "url": "https://www.thehindu.com/news/national/telangana/sonia-gandhi-should-return-as-aicc-president-after-kharges-term-jagga-reddy/article71795072.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/telangana/sonia-gandhi-should-return-as-aicc-president-after-kharges-term-jagga-reddy/article71795072.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:55:59+00:00",
-      "published_at_ist": "2026-12-09T17:25:59+05:30",
-      "summary": "On Sonia Gandhi’s 80th birthday, TPCC president Jagga Reddy has urged Ms. Gandhi to take over as AICC President, highlighting her contribution in various schemes",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "d91387b2b3741e96",
-      "title": "KTR questions Congress Govt’s water management in Telangana, expenditure on Musi project",
-      "url": "https://www.thehindu.com/news/national/telangana/ktr-questions-congress-govts-water-management-in-telangana-expenditure-on-musi-project/article71794700.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/telangana/ktr-questions-congress-govts-water-management-in-telangana-expenditure-on-musi-project/article71794700.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-09T10:56:41+00:00",
-      "published_at_ist": "2026-12-09T16:26:41+05:30",
-      "summary": "KCR’s hunger strike paved way for announcement on Telangana Statehood on December 9, says BRS working president",
-      "category": "Politics & Governance",
-      "importance_score": 2,
+      "published_at_utc": "2026-12-10T15:45:04+00:00",
+      "published_at_ist": "2026-12-10T21:15:04+05:30",
+      "summary": "iPhone price drops below Rs Check the deal",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
@@ -361,8 +393,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
+      "published_at_utc": "2026-12-10T15:45:04+00:00",
+      "published_at_ist": "2026-12-10T21:15:04+05:30",
       "summary": "iPhone gets big price drop on Vijay Sales details inside",
       "category": "India & General",
       "importance_score": 1,
@@ -382,8 +414,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
+      "published_at_utc": "2026-12-10T15:45:04+00:00",
+      "published_at_ist": "2026-12-10T21:15:04+05:30",
       "summary": "Google Pixel gets Rs discount details here",
       "category": "India & General",
       "importance_score": 1,
@@ -403,357 +435,164 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
+      "published_at_utc": "2026-12-10T15:45:04+00:00",
+      "published_at_ist": "2026-12-10T21:15:04+05:30",
       "summary": "Samsung Galaxy FE price drops below Rs details here",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "8ef20f119d2f2176",
-      "title": "WhatsApp SIM binding rule explained in 10 points",
-      "url": "https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss",
-      "source": "India Today",
+      "id": "fa630bbfc696777a",
+      "title": "Keralam govt. gives in-principle nod to ‘floor level’ in plan devolution",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-gives-in-principle-nod-to-floor-level-in-plan-devolution/article71800667.ece",
+      "source": "The Hindu",
       "sources": [
-        "India Today"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-gives-in-principle-nod-to-floor-level-in-plan-devolution/article71800667.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
-      "summary": "WhatsApp SIM binding rule explained in points",
+      "published_at_utc": "2026-12-10T15:34:51+00:00",
+      "published_at_ist": "2026-12-10T21:04:51+05:30",
+      "summary": "The commission’s Supplementary Report for the 2026-27 fiscal handed over to the Governor in June had recommended that the Development Fund should be equal to or above 11% of the net State’s own tax revenue (SOTR)",
+      "category": "Business & Economy",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "b4d9d04ea1051b10",
+      "title": "Nadakkavu overbridge inauguration turns controversial over Pisharody’s missing name",
+      "url": "https://www.thehindu.com/news/national/kerala/nadakkavu-overbridge-inauguration-turns-controversial-over-pisharodys-missing-name/article71800751.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/nadakkavu-overbridge-inauguration-turns-controversial-over-pisharodys-missing-name/article71800751.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-10T15:34:27+00:00",
+      "published_at_ist": "2026-12-10T21:04:27+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "90305630f7ec3d1d",
-      "title": "Google Pixel 10 gets a massive Rs 26,000 discount, check details",
-      "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-11000-discount-details-here-copy-288159-08-12-2026?utm_source=rss",
-      "source": "India Today",
+      "id": "be99cb3146e2e903",
+      "title": "Karnataka High Court quashes KHB’s action of doubling site price seven years after collecting lower amount for allotment",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-quashes-khbs-action-of-doubling-site-price-seven-years-after-collecting-lower-amount-for-allotment/article71800038.ece",
+      "source": "The Hindu",
       "sources": [
-        "India Today"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-11000-discount-details-here-copy-288159-08-12-2026?utm_source=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-quashes-khbs-action-of-doubling-site-price-seven-years-after-collecting-lower-amount-for-allotment/article71800038.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
-      "summary": "Google Pixel gets a massive Rs discount check details",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8ad081c14e186565",
-      "title": "Samsung Galaxy S25 price drops below Rs 56,000, check deal here",
-      "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-price-drops-below-rs-56000-check-deal-here-288154-08-12-2026?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-price-drops-below-rs-56000-check-deal-here-288154-08-12-2026?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-09T13:20:04+00:00",
-      "published_at_ist": "2026-12-09T18:50:04+05:30",
-      "summary": "Samsung Galaxy S price drops below Rs check deal here",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d8a7ec856f9cf0c5",
-      "title": "'अनमोल बिश्नोई पर पाकिस्तान से हमला हो सकता है', पिता के अंतिम संस्कार में शामिल होने के लिए कस्टडी पेरोल पर HC में सुनवाई",
-      "url": "https://www.aajtak.in/india/news/story/anmol-bishnoi-parole-plea-nia-cites-attack-threat-near-pakistan-border-in-fazilka-ntc-dhrj-rpti-2718295-2026-12-09?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/india/news/story/anmol-bishnoi-parole-plea-nia-cites-attack-threat-near-pakistan-border-in-fazilka-ntc-dhrj-rpti-2718295-2026-12-09?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-09T13:15:03+00:00",
-      "published_at_ist": "2026-12-09T18:45:03+05:30",
-      "summary": "HC",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "f06b2a812f33ee5d",
-      "title": "पवार से अलायंस की चर्चाओं के बीच फडणवीस का दिल्ली दौरा, सुप्रिया सुले को महाराष्ट्र CM बनाने की चर्चा",
-      "url": "https://www.aajtak.in/india/maharashtra/story/devendra-fadnavis-delhi-visit-ncp-bjp-alliance-speculation-supriya-sule-ntcppl-rpti-2718286-2026-12-09?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/india/maharashtra/story/devendra-fadnavis-delhi-visit-ncp-bjp-alliance-speculation-supriya-sule-ntcppl-rpti-2718286-2026-12-09?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-09T13:15:03+00:00",
-      "published_at_ist": "2026-12-09T18:45:03+05:30",
-      "summary": "CM",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "14797991133ea029",
-      "title": "IND vs SL: विराट कोहली को पसंद हैं ये 2 मैदान... पर रिकॉर्ड वाइजैग में तगड़ा, श्रीलंका की ODI सीरीज में लगेगी 'लंका'",
-      "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-favourite-venues-bengaluru-mumbai-vizag-record-india-vs-sri-lanka-odi-tspok-dskc-2718276-2026-12-09?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-favourite-venues-bengaluru-mumbai-vizag-record-india-vs-sri-lanka-odi-tspok-dskc-2718276-2026-12-09?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-09T13:15:03+00:00",
-      "published_at_ist": "2026-12-09T18:45:03+05:30",
-      "summary": "IND vs SL ODI",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "42ce01e88ed75377",
-      "title": "Centre Clears Rs 8,873-Crore Sagarmala 2.0 Scheme For Port Development",
-      "url": "https://www.ndtv.com/india-news/centre-clears-rs-8-873-crore-sagarmala-2-0-scheme-for-port-development-12440311#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/centre-clears-rs-8-873-crore-sagarmala-2-0-scheme-for-port-development-12440311#publisher=newsstand"
-        },
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/centre-clears-rs-8-873-crore-sagarmala-2-0-scheme-for-port-development-12440311#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T13:05:31+00:00",
-      "published_at_ist": "2026-12-09T18:35:31+05:30",
-      "summary": "Under the scheme, financial assistance is provided under five pillars.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "f44ddab6a886eb42",
-      "title": "DMK Opposes Foreign Funding Bill, But MP Cites A Delimitation-Like Clause",
-      "url": "https://www.ndtv.com/india-news/include-amendments-will-support-foreign-funding-bill-dmks-a-raja-12440068#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/include-amendments-will-support-foreign-funding-bill-dmks-a-raja-12440068#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T12:53:11+00:00",
-      "published_at_ist": "2026-12-09T18:23:11+05:30",
-      "summary": "\"We are unanimously of the view that further discussion on this Bill is needed,\" JPC chairman said.",
+      "published_at_utc": "2026-12-10T15:33:55+00:00",
+      "published_at_ist": "2026-12-10T21:03:55+05:30",
+      "summary": "The High Court has said that the Karnataka Housing Board has carried out the exercise of price revision for the second time without any reasons",
       "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "c03a6b789bc6235f",
-      "title": "Lawrence Bishnoi Gang Member Shot In Leg During Encounter In Gujarat",
-      "url": "https://www.ndtv.com/india-news/lawrence-bishnoi-gang-member-shot-in-leg-during-encounter-in-gujarat-12440228#publisher=newsstand",
-      "source": "NDTV",
+      "id": "cb9b7dfcb936c682",
+      "title": "Forest Department seeks to distance Climate Conclave from Jubilee Hills tree felling",
+      "url": "https://www.thehindu.com/news/national/telangana/forest-department-seeks-to-distance-climate-conclave-from-jubilee-hills-tree-felling/article71800215.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/lawrence-bishnoi-gang-member-shot-in-leg-during-encounter-in-gujarat-12440228#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/forest-department-seeks-to-distance-climate-conclave-from-jubilee-hills-tree-felling/article71800215.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T12:50:58+00:00",
-      "published_at_ist": "2026-12-09T18:20:58+05:30",
-      "summary": "Ashu Bishnoi has several cases registered against him.",
+      "published_at_utc": "2026-12-10T15:31:11+00:00",
+      "published_at_ist": "2026-12-10T21:01:11+05:30",
+      "summary": "",
+      "category": "Climate & Environment",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "e4de25a65c03f6a5",
+      "title": "Raja’s Seat: Entry restricted till December 20",
+      "url": "https://www.thehindu.com/news/national/karnataka/rajas-seat-entry-restricted-till-december-20/article71800561.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/rajas-seat-entry-restricted-till-december-20/article71800561.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-10T15:30:48+00:00",
+      "published_at_ist": "2026-12-10T21:00:48+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "cc32319dd9635149",
-      "title": "New Details Emerge After Rs 50,000-Clothes Stolen From Janhvi Kapoor's Home",
-      "url": "https://www.ndtv.com/india-news/man-who-stole-janhvi-kapoors-clothes-is-mentally-distressed-says-mother-12439819#publisher=newsstand",
-      "source": "NDTV",
+      "id": "a5d4b62d20c26fc8",
+      "title": "Karnataka government transfers B.Ed. colleges to Higher Education Department",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-transfers-bed-colleges-to-higher-education-department/article71800230.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/man-who-stole-janhvi-kapoors-clothes-is-mentally-distressed-says-mother-12439819#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-transfers-bed-colleges-to-higher-education-department/article71800230.ece"
         }
       ],
-      "published_at_utc": "2026-12-09T12:17:02+00:00",
-      "published_at_ist": "2026-12-09T17:47:02+05:30",
-      "summary": "He escaped after stealing a long-sleeved shirt and a pair of jeans worth Rs 50,000.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "de9c15acb3aa1628",
-      "title": "27-Year-Old Job Aspirant Collapses, Dies During Forest Department's Fitness Test In Andaman",
-      "url": "https://www.ndtv.com/india-news/27-year-old-job-aspirant-collapses-dies-during-forest-departments-fitness-test-in-andaman-12439753#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/27-year-old-job-aspirant-collapses-dies-during-forest-departments-fitness-test-in-andaman-12439753#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:30:43+00:00",
-      "published_at_ist": "2026-12-09T17:00:43+05:30",
-      "summary": "The exact cause of the death can only be established after an autopsy",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "6e9f536e26702cc0",
-      "title": "Days After Firing Incident, Live Cartridges Found Near Tiger Shroff's Home",
-      "url": "https://www.ndtv.com/india-news/tiger-shroff-live-cartridges-found-in-mumbai-locality-home-to-several-bollywood-celebs-12439656#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/tiger-shroff-live-cartridges-found-in-mumbai-locality-home-to-several-bollywood-celebs-12439656#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:23:30+00:00",
-      "published_at_ist": "2026-12-09T16:53:30+05:30",
-      "summary": "The cartridges were found dumped together a few hundred metres from Shroff's residence.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "0a3642e404c3dd34",
-      "title": "Kerala Influencers Pose As Ravana, Sita For Furniture Ad, Land In Trouble",
-      "url": "https://www.ndtv.com/india-news/kerala-influencers-pose-as-ravana-sita-for-furniture-ad-land-in-trouble-12439650#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/kerala-influencers-pose-as-ravana-sita-for-furniture-ad-land-in-trouble-12439650#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:17:06+00:00",
-      "published_at_ist": "2026-12-09T16:47:06+05:30",
-      "summary": "A police complaint has been filed against the owner of the furniture store.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "99edcfda5ca67959",
-      "title": "Hong Kong Tech Glitch Triggers Flight Chaos In Japan, 14,000 Passengers Hit",
-      "url": "https://www.ndtv.com/world-news/hong-kong-tech-glitch-triggers-flight-chaos-in-japan-14-000-passengers-hit-12439559#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/hong-kong-tech-glitch-triggers-flight-chaos-in-japan-14-000-passengers-hit-12439559#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T11:02:16+00:00",
-      "published_at_ist": "2026-12-09T16:32:16+05:30",
-      "summary": "The software outage was tied to travel tech provider Amadeus",
-      "category": "Technology & Science",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "b9dee0df41c3fbde",
-      "title": "Centre Hikes Copra MSP By Up To Rs 417 Per Quintal For 2027",
-      "url": "https://www.ndtv.com/india-news/centre-hikes-copra-msp-by-up-to-rs-417-per-quintal-for-2027-12439531#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/centre-hikes-copra-msp-by-up-to-rs-417-per-quintal-for-2027-12439531#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T10:58:02+00:00",
-      "published_at_ist": "2026-12-09T16:28:02+05:30",
-      "summary": "The copra season in India typically begins around January and runs through April.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "bfb90dd3d9e75765",
-      "title": "Ex-Chinese Official Executed In $330 Million Corruption Case",
-      "url": "https://www.ndtv.com/world-news/ex-chinese-official-yang-youlin-executed-in-330-million-corruption-case-12438982#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/ex-chinese-official-yang-youlin-executed-in-330-million-corruption-case-12438982#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-09T10:43:43+00:00",
-      "published_at_ist": "2026-12-09T16:13:43+05:30",
-      "summary": "He was sentenced to death in July in a corruption case involving more than 2.2 billion yuan.",
+      "published_at_utc": "2026-12-10T15:28:49+00:00",
+      "published_at_ist": "2026-12-10T20:58:49+05:30",
+      "summary": "The move follows a proposal from the Commissioner of the Department of Public Instruction to shift the BEd admission process to the Higher Education Department, citing the workload of the Centralised Admission Cell.",
       "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "1b6cc71a5a161737",
-      "title": "Akhilesh Yadav's 'Low On Order' Jab At BJP After Ayodhya Convoy Attack",
-      "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-low-on-order-jab-at-bjp-after-ayodhya-convoy-attack-12439280#publisher=newsstand",
+      "id": "c144cd64b132faf1",
+      "title": "Government moves to fill vacancies in urban local bodies",
+      "url": "https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-10T15:28:25+00:00",
+      "published_at_ist": "2026-12-10T20:58:25+05:30",
+      "summary": "The State government has submitted a proposal to the Finance Department seeking approval to fill vacant direct recruitment posts in urban local bodies, Minister for Municipal Administration H.C. Balakrishna informed the Legislative Council on Thursday",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f055774c799e31c0",
+      "title": "Gauri Khan's Mumbai Restaurant Torii Shut In Food Safety Crackdown",
+      "url": "https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -761,13 +600,181 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-low-on-order-jab-at-bjp-after-ayodhya-convoy-attack-12439280#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-09T10:40:59+00:00",
-      "published_at_ist": "2026-12-09T16:10:59+05:30",
-      "summary": "He also accused the BJP of being apprehensive about the growing political consolidation of the PDA.",
+      "published_at_utc": "2026-12-10T15:08:19+00:00",
+      "published_at_ist": "2026-12-10T20:38:19+05:30",
+      "summary": "Besides Gauri Khan's Torii in Khar West, 24 other Mumbai establishments were hit",
       "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "37e5befecdc8e8e4",
+      "title": "\"Too Many MLAs\", A New Delimitation Worry: Why Flat 50% Increase In Assembly Seats Is Troubling Some States",
+      "url": "https://www.ndtv.com/india-news/too-many-mlas-a-new-delimitation-worry-why-a-flat-50-rise-in-assembly-seats-is-troubling-some-states-like-goa-assam-12446094#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/too-many-mlas-a-new-delimitation-worry-why-a-flat-50-rise-in-assembly-seats-is-troubling-some-states-like-goa-assam-12446094#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T15:02:26+00:00",
+      "published_at_ist": "2026-12-10T20:32:26+05:30",
+      "summary": "Delimitation is set to begin but the debate now is: how big should state Assemblies be, actually?",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "1dc6a5b9c7032d36",
+      "title": "Zubeen Garg Chants Disrupt Singer Abhijeet Bhattacharya's Assam Show, 3 Arrested",
+      "url": "https://www.ndtv.com/india-news/zubeen-garg-chants-disrupt-singer-abhijeet-bhattacharya-assam-show-3-arrested-12446145#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/zubeen-garg-chants-disrupt-singer-abhijeet-bhattacharya-assam-show-3-arrested-12446145#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T14:51:57+00:00",
+      "published_at_ist": "2026-12-10T20:21:57+05:30",
+      "summary": "The disruption forced organisers to call off the programme.",
+      "category": "Education",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "e1a3be2d9a1d3c79",
+      "title": "UP 2027 Polls: BJP May Keep 350 Of 403 Seats, Allies May Get The Rest",
+      "url": "https://www.ndtv.com/india-news/up-2027-polls-bjp-may-keep-350-of-403-seats-allies-may-get-the-rest-12446195#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/up-2027-polls-bjp-may-keep-350-of-403-seats-allies-may-get-the-rest-12446195#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T14:49:59+00:00",
+      "published_at_ist": "2026-12-10T20:19:59+05:30",
+      "summary": "The change of heart became apparent after a meeting between Anupriya Patel Union Home Minister Amit Shah.",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9e7f5f1549a9df2c",
+      "title": "10 Drones Hidden In Truck Seized Along India-Bangladesh Border, 1 Arrested",
+      "url": "https://www.ndtv.com/india-news/10-drones-hidden-in-truck-seized-along-india-bangladesh-border-near-petrapole-check-post-in-west-bengals-north-24-parganas-1-arrested-12445911#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/10-drones-hidden-in-truck-seized-along-india-bangladesh-border-near-petrapole-check-post-in-west-bengals-north-24-parganas-1-arrested-12445911#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T14:04:59+00:00",
+      "published_at_ist": "2026-12-10T19:34:59+05:30",
+      "summary": "Acting on the information, they intercepted the truck and carried out a search.",
+      "category": "Security & Defence",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "fd5d0a70b5b88736",
+      "title": "Lawrence Bishnoi's Bail Request To Attend Father's Funeral In Punjab Rejected",
+      "url": "https://www.ndtv.com/india-news/lawrence-bishnois-bail-request-to-attend-fathers-funeral-in-punjab-rejected-12445703#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/lawrence-bishnois-bail-request-to-attend-fathers-funeral-in-punjab-rejected-12445703#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:50:05+00:00",
+      "published_at_ist": "2026-12-10T19:20:05+05:30",
+      "summary": "Lawrence Bishnoi is currently lodged in Ahmedabad's Sabarmati Central Jail (File Photo)",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "bac22ea566bcb0cc",
+      "title": "Akhilesh Yadav vs UP Poll Officer Over WhatsApp Assurance, A Late Realisation",
+      "url": "https://www.ndtv.com/india-news/he-whatsapped-me-akhilesh-yadav-vs-up-chief-poll-officer-over-pace-and-lists-of-voter-additions-12445274#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/he-whatsapped-me-akhilesh-yadav-vs-up-chief-poll-officer-over-pace-and-lists-of-voter-additions-12445274#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:45:20+00:00",
+      "published_at_ist": "2026-12-10T19:15:20+05:30",
+      "summary": "Akhilesh Yadav has expressed doubts over the process of additions after BJP doubted the draft numbers.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "65e33cafffc10512",
+      "title": "Instagram, WhatsApp, Zangi: How 3 Men Used Social Media To Recruit For Jaish",
+      "url": "https://www.ndtv.com/india-news/instagram-group-extremist-chats-how-3-men-used-social-media-to-recruit-for-jaish-e-mohammad-jem-gujarat-anti-terrorist-squad-12445424#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/instagram-group-extremist-chats-how-3-men-used-social-media-to-recruit-for-jaish-e-mohammad-jem-gujarat-anti-terrorist-squad-12445424#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:31:06+00:00",
+      "published_at_ist": "2026-12-10T19:01:06+05:30",
+      "summary": "The accused were identified as Sharik Khan, Naushad Tabrez Alam Ansari, Sohrab Alam Rustam Ansari",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "cd259f8905315585",
+      "title": "'Take Away Detention Powers Under NSA From Top Noida Official': Court To UP",
+      "url": "https://www.ndtv.com/india-news/take-away-detention-powers-under-nsa-from-noida-district-magistrate-medha-roopam-allahabad-high-court-to-up-12445528#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/take-away-detention-powers-under-nsa-from-noida-district-magistrate-medha-roopam-allahabad-high-court-to-up-12445528#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-10T13:04:53+00:00",
+      "published_at_ist": "2026-12-10T18:34:53+05:30",
+      "summary": "Noida District Magistrate Medha Roopam (File Photo)",
+      "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     }

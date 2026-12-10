@@ -1,132 +1,102 @@
 # India Daily News Brief
 
-> Published: 09 December 2026, 06:52 PM IST  
+> Published: 10 December 2026, 09:17 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **9**
+- Major stories highlighted: **5**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **India & General:** 17
-- **Politics & Governance:** 16
-- **Business & Economy:** 1
-- **Technology & Science:** 1
+- **Politics & Governance:** 17
+- **India & General:** 13
+- **Business & Economy:** 2
+- **Climate & Environment:** 1
+- **Education:** 1
+- **Security & Defence:** 1
 
 ## Major stories
 
-### 1. [India seeks Canada investment pledge in return for market access in trade deal, says envoy](https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 09 Dec 2026, 05:19 PM IST
-- **Summary:** A deal would mark the latest step in Prime Minister Mark Carney's push to diversify trade away from the United ‌States after U.S. President Donald Trump's tariffs hit key Canadian sectors and cut exports to Canada's biggest trading ‌partner
-
-### 2. [Supreme Court defers SIR petitions, including Rahul Gandhi’s plea, to January 2027](https://www.thehindu.com/news/national/sc-defers-sir-petitions-including-rahul-gandhis-plea-to-january-2027/article71795059.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 06:22 PM IST
-- **Summary:** Senior advocate Kapil Sibal urged the court to take up the cases early in January, saying any delay would render the entire litigation infructuous
-
-### 3. [Child born out of rape is also victim, entitled to independent compensation: Supreme Court](https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 06:20 PM IST
-- **Summary:** "It is to be emphasised that the victim in this crime is not only the woman who was subjected to rape, but also the child born out of the offence committed," the Bench said
-
-### 4. [India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government](https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 06:20 PM IST
-- **Summary:** Agriculture Minister Shivraj Singh Chouhan credited Prime Minister Narendra Modi's policies and said the agriculture sector had become more resilient despite adverse weather
-
-### 5. [ECI team visits Manipur to review election preparedness](https://www.thehindu.com/news/national/manipur/eci-team-visits-manipur-to-review-election-preparedness/article71795613.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 06:20 PM IST
-- **Summary:** "The visit forms part of the Election Commission’s engagement with the State to review poll preparedness and assess ongoing initiatives, including voter awareness and Systematic Voters’ Education and Electoral Participation (SVEEP) activities," says Manipur poll official
-
-### 6. [EWS quota from unreserved 50%, no double reservation for SC/ST/OBC: Supreme Court](https://www.indiatoday.in/india/law-news/story/ews-quota-supreme-court-bars-extension-to-sc-st-obc-communities-3057745-2026-12-09?utm_source=rss)
+### 1. [PM Modi lands in Prague on 1st ever visit by Indian Prime Minister to Czech Republic](https://www.indiatoday.in/india/story/pm-modi-reaches-prague-on-first-visit-by-indian-pm-to-czech-republic-to-hold-talks-with-czech-leadership-3058649-2026-12-10?utm_source=rss)
 
 - **Category:** Politics & Governance
 - **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 05:29 PM IST
-- **Summary:** EWS quota from unreserved no double reservation for SCSTOBC Supreme Court
+- **Published:** 10 Dec 2026, 08:24 PM IST
+- **Summary:** PM Modi lands in Prague on st ever visit by Indian Prime Minister to Czech Republic
 
-### 7. [Supreme Court to hear pleas challenging CAPF Act from January 11](https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 04:55 PM IST
-- **Summary:** "The matter may be listed in January so that arguments can be advanced on the vires of the Act. List this matter on January 11 at 2 p.m. The cadre review exercise shall continue and be brought to its logical conclusion," says Supreme Court Bench
-
-### 8. [Supreme Court assures Uroos permission to Thirupparankundram dargah, but says will consider ‘manner’ of conduct](https://www.thehindu.com/news/national/supreme-court-assures-uroos-permission-to-sikkandar-dargah-but-says-will-consider-manner-of-conduct/article71794712.ece)
+### 2. [ECI begins review of poll preparedness in Manipur](https://www.thehindu.com/news/national/manipur/manipur-political-parties-seek-single-phase-assembly-poll-by-march-2027/article71799223.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 04:38 PM IST
-- **Summary:** The Court was hearing an urgent application filed by dargah management that the Central Reserve Police Forces was making them run “pillar-to-pole” for permission to prepare for the Sandhana Koodu and Uroos festival, particularly the ceremonial flag-hoisting conducted from time immemorial
+- **Published:** 10 Dec 2026, 08:17 PM IST
+- **Summary:** All political parties appealed to the Election Commission of India to hold elections on time in Manipur, while some urged holding them in a single phase
 
-### 9. [IAS officer who emptied Delhi stadium to walk dog reinstated by Supreme Court](https://www.indiatoday.in/india/law-news/story/ias-officer-rinku-dhugga-reinstated-supreme-court-thyagaraj-stadium-dog-walking-case-3056950-2026-12-09?utm_source=rss)
+### 3. [‘Complete paralysis’: Supreme Court pulls up Rajasthan over Jojari river pollution, warns of environmental compensation](https://www.thehindu.com/news/national/complete-paralysis-supreme-court-pulls-up-rajasthan-over-jojari-river-pollution-warns-of-environmental-compensation/article71800044.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 10 Dec 2026, 08:14 PM IST
+- **Summary:** Supreme Court said the continued failure of Rajasthan to demonstrate any meaningful progress, despite repeated judicial intervention, is “completely unacceptable and deplorable”
+
+### 4. [From breaking Kairon family's stronghold to death in jail: Laljit Bhullar's story](https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss)
+
+- **Category:** India & General
+- **Source(s):** India Today
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 10 Dec 2026, 07:47 PM IST
+- **Summary:** From breaking Kairon familys stronghold to death in jail Laljit Bhullars story
+
+### 5. [Inhuman to deny welfare for deleted voters, Supreme Court told; Bengal govt denies](https://www.indiatoday.in/india/law-news/story/west-bengal-voter-deletions-supreme-court-welfare-benefits-3058496-2026-12-10?utm_source=rss)
 
 - **Category:** Politics & Governance
 - **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 09 Dec 2026, 12:35 PM IST
-- **Summary:** IAS officer who emptied Delhi stadium to walk dog reinstated by Supreme Court
+- **Published:** 10 Dec 2026, 05:31 PM IST
+- **Summary:** Inhuman to deny welfare for deleted voters Supreme Court told Bengal govt denies
 
 ## All collected stories
 
-- [India seeks Canada investment pledge in return for market access in trade deal, says envoy](https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court defers SIR petitions, including Rahul Gandhi’s plea, to January 2027](https://www.thehindu.com/news/national/sc-defers-sir-petitions-including-rahul-gandhis-plea-to-january-2027/article71795059.ece) — **Politics & Governance** · The Hindu
-- [Child born out of rape is also victim, entitled to independent compensation: Supreme Court](https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece) — **Politics & Governance** · The Hindu
-- [India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government](https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece) — **Politics & Governance** · The Hindu
-- [ECI team visits Manipur to review election preparedness](https://www.thehindu.com/news/national/manipur/eci-team-visits-manipur-to-review-election-preparedness/article71795613.ece) — **Politics & Governance** · The Hindu
-- [EWS quota from unreserved 50%, no double reservation for SC/ST/OBC: Supreme Court](https://www.indiatoday.in/india/law-news/story/ews-quota-supreme-court-bars-extension-to-sc-st-obc-communities-3057745-2026-12-09?utm_source=rss) — **Politics & Governance** · India Today
-- [Supreme Court to hear pleas challenging CAPF Act from January 11](https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court assures Uroos permission to Thirupparankundram dargah, but says will consider ‘manner’ of conduct](https://www.thehindu.com/news/national/supreme-court-assures-uroos-permission-to-sikkandar-dargah-but-says-will-consider-manner-of-conduct/article71794712.ece) — **Politics & Governance** · The Hindu
-- [IAS officer who emptied Delhi stadium to walk dog reinstated by Supreme Court](https://www.indiatoday.in/india/law-news/story/ias-officer-rinku-dhugga-reinstated-supreme-court-thyagaraj-stadium-dog-walking-case-3056950-2026-12-09?utm_source=rss) — **Politics & Governance** · India Today
-- [Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment](https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece) — **Politics & Governance** · The Hindu
-- [Tata Sons to give RBI six-month listing timeline after shareholders' nod: Report](https://www.indiatoday.in/business/story/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-reuters-3057804-2026-12-09?utm_source=rss) — **Business & Economy** · India Today
-- [One nation, one bumper inflation: Congress' dig at government](https://www.thehindu.com/news/national/one-nation-one-bumper-inflation-congress-dig-at-government/article71795209.ece) — **Politics & Governance** · The Hindu
-- [Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay](https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece) — **Politics & Governance** · The Hindu
-- [Sonia Gandhi should return as AICC president after Kharge’s term: Jagga Reddy](https://www.thehindu.com/news/national/telangana/sonia-gandhi-should-return-as-aicc-president-after-kharges-term-jagga-reddy/article71795072.ece) — **Politics & Governance** · The Hindu
-- [KTR questions Congress Govt’s water management in Telangana, expenditure on Musi project](https://www.thehindu.com/news/national/telangana/ktr-questions-congress-govts-water-management-in-telangana-expenditure-on-musi-project/article71794700.ece) — **Politics & Governance** · The Hindu
+- [PM Modi lands in Prague on 1st ever visit by Indian Prime Minister to Czech Republic](https://www.indiatoday.in/india/story/pm-modi-reaches-prague-on-first-visit-by-indian-pm-to-czech-republic-to-hold-talks-with-czech-leadership-3058649-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [ECI begins review of poll preparedness in Manipur](https://www.thehindu.com/news/national/manipur/manipur-political-parties-seek-single-phase-assembly-poll-by-march-2027/article71799223.ece) — **Politics & Governance** · The Hindu
+- [‘Complete paralysis’: Supreme Court pulls up Rajasthan over Jojari river pollution, warns of environmental compensation](https://www.thehindu.com/news/national/complete-paralysis-supreme-court-pulls-up-rajasthan-over-jojari-river-pollution-warns-of-environmental-compensation/article71800044.ece) — **Politics & Governance** · The Hindu
+- [From breaking Kairon family's stronghold to death in jail: Laljit Bhullar's story](https://www.indiatoday.in/elections/assembly/story/laljit-singh-bhullar-custody-death-punjab-aap-accountability-3058608-2026-12-10?utm_source=rss) — **India & General** · India Today
+- [Inhuman to deny welfare for deleted voters, Supreme Court told; Bengal govt denies](https://www.indiatoday.in/india/law-news/story/west-bengal-voter-deletions-supreme-court-welfare-benefits-3058496-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [Parliamentary panel asks RBI to revise Rs 4 lakh collateral-free education loan cap](https://www.indiatoday.in/education-today/news/story/rbi-education-loan-cap-review-collateral-free-parliamentary-panel-pm-vidyalaxmi-3058461-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [A.P. planning one more illegal project from NSP with TG govt. connivance: KTR](https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece) — **Politics & Governance** · The Hindu
+- [BJP Yuva Morcha district president booked for trespassing into Congress office](https://www.thehindu.com/news/national/karnataka/bjp-yuva-morcha-district-president-booked-for-trespassing-into-congress-office/article71800195.ece) — **Politics & Governance** · The Hindu
+- [Proposals for Bay Tech City in Vizag, licence in three days for MSMEs get A.P. Cabinet nod](https://www.thehindu.com/news/national/andhra-pradesh/proposals-for-bay-tech-city-in-vizag-licences-in-three-days-for-msmes-get-ap-cabinet-nod/article71799479.ece) — **Politics & Governance** · The Hindu
+- [Bow my head to Prabhakaran: Tamil MP's speech in Sri Lanka Parliament sparks row](https://www.indiatoday.in/world/story/sri-lanka-parliament-jaffna-mp-kowsalya-narenthiran-ltte-prabhakaran-itspc-3058601-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [Delimitation Commission To Be Formed This Month: Centre's Roadmap For New Electoral Map, Women's Quota By 2029](https://www.ndtv.com/india-news/delimitation-commission-this-month-presidents-assent-by-december-16-governments-roadmap-for-womens-quota-in-2029-12445667#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Vinesh Phogat reveals WFI accused her of threatening to kill its president](https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-wfi-suspension-death-threat-allegation-sanjay-singh-3058586-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [Delhi Police files FIR against AISA president after protest over delimitation, SIR](https://www.indiatoday.in/cities/delhi/story/neha-bora-aisa-president-fir-delhi-sir-delimitation-protest-3058546-2026-12-10?utm_source=rss) — **Politics & Governance** · India Today
+- [Anthropic CEO Dario Amodei named TIME's Person of the Year 2026](https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10?utm_source=rss) — **India & General** · India Today, NDTV
+- [Budget 2027: 7 Things Salaried Borrowers Must Do Before February 1](https://www.ndtv.com/business-news/budget-2027-7-things-salaried-borrowers-must-do-before-february-1-12442565#publisher=newsstand) — **Business & Economy** · NDTV
+- [iPhone 16 price drops below Rs 59,000: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 gets big price drop on Vijay Sales, details inside](https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss) — **India & General** · India Today
 - [Google Pixel 11 gets Rs 50,000 discount, details here](https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy 26 FE price drops below Rs 55,000, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026?utm_source=rss) — **India & General** · India Today
-- [WhatsApp SIM binding rule explained in 10 points](https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss) — **India & General** · India Today
-- [Google Pixel 10 gets a massive Rs 26,000 discount, check details](https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-11000-discount-details-here-copy-288159-08-12-2026?utm_source=rss) — **India & General** · India Today
-- [Samsung Galaxy S25 price drops below Rs 56,000, check deal here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-price-drops-below-rs-56000-check-deal-here-288154-08-12-2026?utm_source=rss) — **India & General** · India Today
-- ['अनमोल बिश्नोई पर पाकिस्तान से हमला हो सकता है', पिता के अंतिम संस्कार में शामिल होने के लिए कस्टडी पेरोल पर HC में सुनवाई](https://www.aajtak.in/india/news/story/anmol-bishnoi-parole-plea-nia-cites-attack-threat-near-pakistan-border-in-fazilka-ntc-dhrj-rpti-2718295-2026-12-09?utm_source=rss) — **India & General** · India Today
-- [पवार से अलायंस की चर्चाओं के बीच फडणवीस का दिल्ली दौरा, सुप्रिया सुले को महाराष्ट्र CM बनाने की चर्चा](https://www.aajtak.in/india/maharashtra/story/devendra-fadnavis-delhi-visit-ncp-bjp-alliance-speculation-supriya-sule-ntcppl-rpti-2718286-2026-12-09?utm_source=rss) — **India & General** · India Today
-- [IND vs SL: विराट कोहली को पसंद हैं ये 2 मैदान... पर रिकॉर्ड वाइजैग में तगड़ा, श्रीलंका की ODI सीरीज में लगेगी 'लंका'](https://www.aajtak.in/sports/cricket/story/virat-kohli-favourite-venues-bengaluru-mumbai-vizag-record-india-vs-sri-lanka-odi-tspok-dskc-2718276-2026-12-09?utm_source=rss) — **India & General** · India Today
-- [Centre Clears Rs 8,873-Crore Sagarmala 2.0 Scheme For Port Development](https://www.ndtv.com/india-news/centre-clears-rs-8-873-crore-sagarmala-2-0-scheme-for-port-development-12440311#publisher=newsstand) — **India & General** · NDTV
-- [DMK Opposes Foreign Funding Bill, But MP Cites A Delimitation-Like Clause](https://www.ndtv.com/india-news/include-amendments-will-support-foreign-funding-bill-dmks-a-raja-12440068#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Lawrence Bishnoi Gang Member Shot In Leg During Encounter In Gujarat](https://www.ndtv.com/india-news/lawrence-bishnoi-gang-member-shot-in-leg-during-encounter-in-gujarat-12440228#publisher=newsstand) — **India & General** · NDTV
-- [New Details Emerge After Rs 50,000-Clothes Stolen From Janhvi Kapoor's Home](https://www.ndtv.com/india-news/man-who-stole-janhvi-kapoors-clothes-is-mentally-distressed-says-mother-12439819#publisher=newsstand) — **India & General** · NDTV
-- [27-Year-Old Job Aspirant Collapses, Dies During Forest Department's Fitness Test In Andaman](https://www.ndtv.com/india-news/27-year-old-job-aspirant-collapses-dies-during-forest-departments-fitness-test-in-andaman-12439753#publisher=newsstand) — **India & General** · NDTV
-- [Days After Firing Incident, Live Cartridges Found Near Tiger Shroff's Home](https://www.ndtv.com/india-news/tiger-shroff-live-cartridges-found-in-mumbai-locality-home-to-several-bollywood-celebs-12439656#publisher=newsstand) — **India & General** · NDTV
-- [Kerala Influencers Pose As Ravana, Sita For Furniture Ad, Land In Trouble](https://www.ndtv.com/india-news/kerala-influencers-pose-as-ravana-sita-for-furniture-ad-land-in-trouble-12439650#publisher=newsstand) — **India & General** · NDTV
-- [Hong Kong Tech Glitch Triggers Flight Chaos In Japan, 14,000 Passengers Hit](https://www.ndtv.com/world-news/hong-kong-tech-glitch-triggers-flight-chaos-in-japan-14-000-passengers-hit-12439559#publisher=newsstand) — **Technology & Science** · NDTV
-- [Centre Hikes Copra MSP By Up To Rs 417 Per Quintal For 2027](https://www.ndtv.com/india-news/centre-hikes-copra-msp-by-up-to-rs-417-per-quintal-for-2027-12439531#publisher=newsstand) — **India & General** · NDTV
-- [Ex-Chinese Official Executed In $330 Million Corruption Case](https://www.ndtv.com/world-news/ex-chinese-official-yang-youlin-executed-in-330-million-corruption-case-12438982#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Akhilesh Yadav's 'Low On Order' Jab At BJP After Ayodhya Convoy Attack](https://www.ndtv.com/india-news/akhilesh-yadavs-low-on-order-jab-at-bjp-after-ayodhya-convoy-attack-12439280#publisher=newsstand) — **India & General** · NDTV
+- [Keralam govt. gives in-principle nod to ‘floor level’ in plan devolution](https://www.thehindu.com/news/national/kerala/keralam-govt-gives-in-principle-nod-to-floor-level-in-plan-devolution/article71800667.ece) — **Business & Economy** · The Hindu
+- [Nadakkavu overbridge inauguration turns controversial over Pisharody’s missing name](https://www.thehindu.com/news/national/kerala/nadakkavu-overbridge-inauguration-turns-controversial-over-pisharodys-missing-name/article71800751.ece) — **India & General** · The Hindu
+- [Karnataka High Court quashes KHB’s action of doubling site price seven years after collecting lower amount for allotment](https://www.thehindu.com/news/national/karnataka/karnataka-high-court-quashes-khbs-action-of-doubling-site-price-seven-years-after-collecting-lower-amount-for-allotment/article71800038.ece) — **Politics & Governance** · The Hindu
+- [Forest Department seeks to distance Climate Conclave from Jubilee Hills tree felling](https://www.thehindu.com/news/national/telangana/forest-department-seeks-to-distance-climate-conclave-from-jubilee-hills-tree-felling/article71800215.ece) — **Climate & Environment** · The Hindu
+- [Raja’s Seat: Entry restricted till December 20](https://www.thehindu.com/news/national/karnataka/rajas-seat-entry-restricted-till-december-20/article71800561.ece) — **India & General** · The Hindu
+- [Karnataka government transfers B.Ed. colleges to Higher Education Department](https://www.thehindu.com/news/national/karnataka/karnataka-government-transfers-bed-colleges-to-higher-education-department/article71800230.ece) — **Politics & Governance** · The Hindu
+- [Government moves to fill vacancies in urban local bodies](https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece) — **Politics & Governance** · The Hindu
+- [Gauri Khan's Mumbai Restaurant Torii Shut In Food Safety Crackdown](https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294#publisher=newsstand) — **India & General** · NDTV
+- ["Too Many MLAs", A New Delimitation Worry: Why Flat 50% Increase In Assembly Seats Is Troubling Some States](https://www.ndtv.com/india-news/too-many-mlas-a-new-delimitation-worry-why-a-flat-50-rise-in-assembly-seats-is-troubling-some-states-like-goa-assam-12446094#publisher=newsstand) — **India & General** · NDTV
+- [Zubeen Garg Chants Disrupt Singer Abhijeet Bhattacharya's Assam Show, 3 Arrested](https://www.ndtv.com/india-news/zubeen-garg-chants-disrupt-singer-abhijeet-bhattacharya-assam-show-3-arrested-12446145#publisher=newsstand) — **Education** · NDTV
+- [UP 2027 Polls: BJP May Keep 350 Of 403 Seats, Allies May Get The Rest](https://www.ndtv.com/india-news/up-2027-polls-bjp-may-keep-350-of-403-seats-allies-may-get-the-rest-12446195#publisher=newsstand) — **Politics & Governance** · NDTV
+- [10 Drones Hidden In Truck Seized Along India-Bangladesh Border, 1 Arrested](https://www.ndtv.com/india-news/10-drones-hidden-in-truck-seized-along-india-bangladesh-border-near-petrapole-check-post-in-west-bengals-north-24-parganas-1-arrested-12445911#publisher=newsstand) — **Security & Defence** · NDTV
+- [Lawrence Bishnoi's Bail Request To Attend Father's Funeral In Punjab Rejected](https://www.ndtv.com/india-news/lawrence-bishnois-bail-request-to-attend-fathers-funeral-in-punjab-rejected-12445703#publisher=newsstand) — **India & General** · NDTV
+- [Akhilesh Yadav vs UP Poll Officer Over WhatsApp Assurance, A Late Realisation](https://www.ndtv.com/india-news/he-whatsapped-me-akhilesh-yadav-vs-up-chief-poll-officer-over-pace-and-lists-of-voter-additions-12445274#publisher=newsstand) — **India & General** · NDTV
+- [Instagram, WhatsApp, Zangi: How 3 Men Used Social Media To Recruit For Jaish](https://www.ndtv.com/india-news/instagram-group-extremist-chats-how-3-men-used-social-media-to-recruit-for-jaish-e-mohammad-jem-gujarat-anti-terrorist-squad-12445424#publisher=newsstand) — **India & General** · NDTV
+- ['Take Away Detention Powers Under NSA From Top Noida Official': Court To UP](https://www.ndtv.com/india-news/take-away-detention-powers-under-nsa-from-noida-district-magistrate-medha-roopam-allahabad-high-court-to-up-12445528#publisher=newsstand) — **Politics & Governance** · NDTV
 
 ## Source health
 
