@@ -1,103 +1,109 @@
 # India Daily News Brief
 
-> Published: 14 December 2026, 09:40 PM IST  
+> Published: 16 December 2026, 02:15 AM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **5**
+- Major stories highlighted: **6**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **India & General:** 18
-- **Politics & Governance:** 8
-- **Business & Economy:** 3
-- **Climate & Environment:** 2
-- **Technology & Science:** 2
-- **Education:** 1
-- **Health:** 1
+- **Politics & Governance:** 16
+- **India & General:** 15
+- **Business & Economy:** 2
+- **Climate & Environment:** 1
+- **Sports:** 1
 
 ## Major stories
 
-### 1. [Supreme Court tells Karnataka SEC to complete Greater Bengaluru Authority polls in February](https://www.thehindu.com/news/national/karnataka/supreme-court-tells-karnataka-sec-to-complete-greater-bengaluru-authority-polls-in-february/article71814453.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 14 Dec 2026, 08:41 PM IST
-- **Summary:** ECI counsel tells the Bench that the revised voter list following the Special Intensive Revision had been forwarded to the State Election Commission
-
-### 2. [BSP’s decline in Uttar Pradesh brings bipolar polity worries for BJP](https://www.thehindu.com/elections/uttar-pradesh-assembly/bsps-decline-in-uttar-pradesh-brings-bipolar-polity-worries-for-bjp/article71814110.ece)
+### 1. [Ladakh’s election results expression of disappointment with Centre: LAB leaders](https://www.thehindu.com/news/national/ladakh/ladakhs-electionresults-expression-of-disappointment-with-centre-lab-leaders/article71819164.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 14 Dec 2026, 09:10 PM IST
-- **Summary:** If one looks at the numbers alone, the scattering of the BSP’s voter base appears to be directly connected to the BJP’s dropping numbers in the last Assembly and Lok Sabha elections in U.P.
+- **Published:** 16 Dec 2026, 12:14 AM IST
+- **Summary:** Scores of locals, including elected hill councillors, assembled at the NDS Memorial Park
 
-### 3. [20 lakh farmers in Chhattisgarh affected by crop loss due to cyclones: Congress](https://www.thehindu.com/news/national/chhattisgarh//article71813546.ece)
+### 2. [India, Australia, Canada agree on action plan for AI, chip design: PM Modi](https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 14 Dec 2026, 09:00 PM IST
-- **Summary:** Agriculture Minister Ramvichar Netam says the State government has taken adequate precautionary measures after receiving advance warnings about the three cyclones
+- **Published:** 15 Dec 2026, 11:15 PM IST
+- **Summary:** The Prime Minister chaired the first leaders’ summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit here
 
-### 4. [26/11 Mastermind Hafiz Saeed's Party To Contest Punjab Polls In Pakistan](https://www.ndtv.com/india-news/26-11-mumbai-attacks-mastermind-hafiz-saeeds-party-to-contest-punjab-polls-in-pakistan-12461577#publisher=newsstand)
+### 3. [Deal with U.S. to be beneficial for farmers, says Shivraj Singh Chouhan](https://www.thehindu.com/news/national/deal-with-us-to-be-beneficial-for-farmers-says-shivraj-singh-chouhan/article71819405.ece)
 
 - **Category:** Politics & Governance
-- **Source(s):** NDTV
+- **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 14 Dec 2026, 04:38 PM IST
-- **Summary:** The first phase of local government elections in Punjab province will cover 21 of the total 36 districts.
+- **Published:** 15 Dec 2026, 10:49 PM IST
+- **Summary:** Farmers’ organisations, however, expressed their concerns and urged Prime Minister Narendra Modi to reveal the deal’s details; they alleged that the Union Government surrendered the country’s interests to the United States
 
-### 5. [Relief for jailed Punjab top cop as Supreme Court orders fresh hearing on bail](https://www.indiatoday.in/india/law-news/story/supreme-court-relief-for-punjab-dig-harcharan-bhullar-as-his-bail-plea-sent-back-to-high-court-orders-fresh-hearing-ptag-3060790-2026-12-14?utm_source=rss)
+### 4. [Supreme Court tells judges to avoid sweeping comments on religion, communities](https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 15 Dec 2026, 10:34 PM IST
+- **Summary:** Three-judge Bench headed by CJI Surya Kant says it will invoke Article 142 to remove comments in a Madras High Court judgment hurtful to the Christian community
+
+### 5. [Not conducting ‘roving inquiry’ against T.N., says Supreme Court on Thirupparankundram row](https://www.thehindu.com/news/national/tamil-nadu/not-conducting-roving-inquiry-against-tn-says-supreme-court-on-thirupparankundram-row/article71819035.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 15 Dec 2026, 10:22 PM IST
+- **Summary:** A ‘profoundly disappointed’ court observes that the State officials facing contempt action are merely ‘passing the buck’; it questions the State’s ‘silence’ after the November 20 order was disobeyed
+
+### 6. [Prime Minister Modi speaks on India's growth and unveils key G20 initiatives](https://www.indiatoday.in/india/video/prime-minister-modi-highlights-indias-growth-and-key-g20-initiatives-at-summit-ytvd-3061340-2026-12-15?utm_source=rss)
 
 - **Category:** Politics & Governance
 - **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 14 Dec 2026, 01:40 PM IST
-- **Summary:** Relief for jailed Punjab top cop as Supreme Court orders fresh hearing on bail
+- **Published:** 15 Dec 2026, 12:09 AM IST
+- **Summary:** Prime Minister Modi speaks on Indias growth and unveils key G initiatives
 
 ## All collected stories
 
-- [Supreme Court tells Karnataka SEC to complete Greater Bengaluru Authority polls in February](https://www.thehindu.com/news/national/karnataka/supreme-court-tells-karnataka-sec-to-complete-greater-bengaluru-authority-polls-in-february/article71814453.ece) — **Politics & Governance** · The Hindu
-- [BSP’s decline in Uttar Pradesh brings bipolar polity worries for BJP](https://www.thehindu.com/elections/uttar-pradesh-assembly/bsps-decline-in-uttar-pradesh-brings-bipolar-polity-worries-for-bjp/article71814110.ece) — **Politics & Governance** · The Hindu
-- [20 lakh farmers in Chhattisgarh affected by crop loss due to cyclones: Congress](https://www.thehindu.com/news/national/chhattisgarh//article71813546.ece) — **Politics & Governance** · The Hindu
-- [26/11 Mastermind Hafiz Saeed's Party To Contest Punjab Polls In Pakistan](https://www.ndtv.com/india-news/26-11-mumbai-attacks-mastermind-hafiz-saeeds-party-to-contest-punjab-polls-in-pakistan-12461577#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Relief for jailed Punjab top cop as Supreme Court orders fresh hearing on bail](https://www.indiatoday.in/india/law-news/story/supreme-court-relief-for-punjab-dig-harcharan-bhullar-as-his-bail-plea-sent-back-to-high-court-orders-fresh-hearing-ptag-3060790-2026-12-14?utm_source=rss) — **Politics & Governance** · India Today
-- [President's Colour for Bihar police: From jungle raj to new law-order ambitions](https://www.indiatoday.in/india-today-insight/story/presidents-colour-for-bihar-police-from-jungle-raj-shadow-to-new-law-order-ambitions-3061208-2026-12-14?utm_source=rss) — **Politics & Governance** · India Today
-- [Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast](https://www.ndtv.com/world-news/satellite-images-show-houses-in-ruins-massive-damage-after-serbia-blast-12462348#publisher=newsstand) — **Business & Economy** · NDTV
-- [From classrooms to ISRO: 30 Odisha students win Young Astronomer Talent Search](https://www.indiatoday.in/education-today/news/story/30-odisha-students-to-meet-isro-scientists-after-winning-astronomy-talent-search-3061045-2026-12-14?utm_source=rss) — **Technology & Science** · India Today
-- [Retail Inflation Soars Farther Above RBI Red Line. Food Prices Rise 9%](https://www.ndtv.com/india-news/inflation-hits-6-17-per-cent-in-november-food-prices-go-up-over-9-per-cent-12461838#publisher=newsstand) — **Business & Economy** · NDTV
-- [Shani Nakshatra Gochar 2027: 117 दिन तक नहीं मिलेगी चैन की सांस, 8 फरवरी से 4 राशियों पर शनि की टेढ़ी नजर!](https://www.aajtak.in/religion/news/story/shani-nakshatra-parivartan-2027-february-4-rashiyon-par-rahega-prabhav-117-days-shani-revati-nakshatra-gochar-tviss-dskc-2721804-2026-12-14?utm_source=rss) — **India & General** · India Today
-- [Mercedes S 680 Guard: छूने से पहले भी लोग सौ बार सोचेंगे... गोली-बम भी बेअसर! भारत में बुलेट प्रूफ कार लॉन्च](https://www.aajtak.in/auto/news/photo/mercedes-s-680-guard-bullet-proof-car-launched-india-price-13-crore-auaw-2721800-2026-12-14?utm_source=rss) — **India & General** · India Today
-- [श्रीनगर एयरपोर्ट के रनवे पर आ गए डॉग, 13 मिनट तक हवा में चक्कर लगाता रहा विमान](https://www.aajtak.in/india/jammu-kashmir/story/srinagar-international-airport-air-india-express-flight-landing-abort-dogs-on-runway-ntc-vdot-rpti-2721799-2026-12-14?utm_source=rss) — **India & General** · India Today
-- [सर्बिया की डिफेंस फैक्ट्री में धमाके के बाद की तस्वीर, बर्बादी ही बर्बादी](https://www.aajtak.in/defence-news/story/serbia-baric-prva-iskra-defence-factory-explosion-14-dead-1700-injured-dskc-2721797-2026-12-14?utm_source=rss) — **India & General** · India Today
-- [अंडा थेरेपी के बाद अब टीएमसी विधायक के खिलाफ समोसा थेरेपी, कुणाल घोष के घर के बार BJYM ने लगाया पोस्टर](https://www.aajtak.in/india/news/story/tmc-mla-kunal-ghosh-samosa-poster-outside-residence-mamata-banerjee-ntc-acwi-rptc-2721796-2026-12-14?utm_source=rss) — **India & General** · India Today
-- [Lal Kitab Upay: कंगाली होगी दूर, चमकेगी किस्मत! लाल किताब के ये 7 नियम बदल सकते हैं आपके बुरे दिन](https://www.aajtak.in/religion/news/story/lal-kitab-ke-upay-karne-ke-niyam-aur-savdhaniyan-7-important-rules-for-lal-kitab-remedies-tviss-dskc-2721792-2026-12-14?utm_source=rss) — **India & General** · India Today
+- [Ladakh’s election results expression of disappointment with Centre: LAB leaders](https://www.thehindu.com/news/national/ladakh/ladakhs-electionresults-expression-of-disappointment-with-centre-lab-leaders/article71819164.ece) — **Politics & Governance** · The Hindu
+- [India, Australia, Canada agree on action plan for AI, chip design: PM Modi](https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece) — **Politics & Governance** · The Hindu
+- [Deal with U.S. to be beneficial for farmers, says Shivraj Singh Chouhan](https://www.thehindu.com/news/national/deal-with-us-to-be-beneficial-for-farmers-says-shivraj-singh-chouhan/article71819405.ece) — **Politics & Governance** · The Hindu
+- [Supreme Court tells judges to avoid sweeping comments on religion, communities](https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece) — **Politics & Governance** · The Hindu
+- [Not conducting ‘roving inquiry’ against T.N., says Supreme Court on Thirupparankundram row](https://www.thehindu.com/news/national/tamil-nadu/not-conducting-roving-inquiry-against-tn-says-supreme-court-on-thirupparankundram-row/article71819035.ece) — **Politics & Governance** · The Hindu
+- [Prime Minister Modi speaks on India's growth and unveils key G20 initiatives](https://www.indiatoday.in/india/video/prime-minister-modi-highlights-indias-growth-and-key-g20-initiatives-at-summit-ytvd-3061340-2026-12-15?utm_source=rss) — **Politics & Governance** · India Today
+- [J&K L-G Manoj Singa fills 5 nominated seats in Assembly, pushes seat strength to 95](https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece) — **Politics & Governance** · The Hindu
+- [TVK Functionary Makes Worker Lick His Feet, Assaults Him, Arrested](https://www.ndtv.com/india-news/tvk-functionary-held-for-making-worker-lick-his-feet-after-assaulting-him-12468834#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy](https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece) — **Politics & Governance** · The Hindu
+- [BJP using delimitation for political gains, alleges Congress MP](https://www.thehindu.com/news/national/andhra-pradesh/bjp-using-delimitation-for-political-gains-alleges-congress-mp/article71819242.ece) — **Politics & Governance** · The Hindu
+- [Congress MP, BJP ally protest against Lanka President as Republic Day chief guest](https://www.indiatoday.in/india/story/sri-lanka-president-anura-kumara-dissanayake-2027-republic-day-chief-guest-tamil-nadu-congress-mdmk-pmk-itspc-3061892-2026-12-15?utm_source=rss) — **Politics & Governance** · India Today
+- [iPhone 17 price drops below Rs 45,000, here how the deal works](https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss) — **India & General** · India Today
+- [Samsung Galaxy S25 gets Rs 47,000 discount, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S25 Ultra available under Rs 62,000, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 Pro price drops below Rs 76,000, check deal here](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 16 price drops below Rs 59,000: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss) — **India & General** · India Today
-- [Renvion Solutions, T-Works to collaborate for waste management solutions](https://www.thehindu.com/news/cities/Hyderabad/renvion-solutions-t-works-to-collaborate-for-waste-management-solutions/article71814828.ece) — **India & General** · The Hindu
-- [Naidu asks local body representatives to plan for next 100 days](https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-local-body-representatives-to-plan-for-next-100-days/article71814975.ece) — **Politics & Governance** · The Hindu
-- [Indian Railways rolls out special trains for passengers stranded amid Indigo flight cancellations](https://www.thehindu.com/news/national/indian-railways-rolls-out-special-trains-for-passengers-stranded-amid-indigo-flight-cancellations/article71815150.ece) — **Climate & Environment** · The Hindu
-- [Tummala urges NITI Aayog to advice Centre on linking farming to wage guarantee scheme](https://www.thehindu.com/news/national/telangana/agri-minister-urges-niti-aayog-to-advice-centre-on-linking-farming-to-wage-guarantee-scheme/article71815162.ece) — **India & General** · The Hindu
-- [No new Nipah cases in Telangana as all 56 samples test negative](https://www.thehindu.com/news/national/telangana/no-new-nipah-cases-in-telangana-as-all-56-samples-test-negative/article71815017.ece) — **India & General** · The Hindu
-- [Retired doctor rescued after months in captivity, two arrested in ₹9 crore extortion case](https://www.thehindu.com/news/national/telangana/retired-doctor-rescued-after-months-in-captivity-two-arrested-in-9-crore-extortion-case/article71814638.ece) — **Health** · The Hindu
-- [Bengal mine explosion LIVE \| Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari](https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece) — **India & General** · The Hindu
-- [Telangana seeks special financial package from the Centre to overcome problems due to severe drought](https://www.thehindu.com/news/national/telangana/telangana-seeks-special-financial-package-from-the-centre-to-overcome-problems-due-to-severe-drought/article71814981.ece) — **Politics & Governance** · The Hindu
-- [Student’s death triggers protest at National Sanskrit University in Tirupati](https://www.thehindu.com/news/national/andhra-pradesh/students-death-triggers-protest-at-national-sanskrit-university-in-tirupati/article71814881.ece) — **Education** · The Hindu
-- [Russia Announces Third Holiday Truce With Ukraine From December 24 To 26](https://www.ndtv.com/world-news/russia-announces-third-holiday-truce-with-ukraine-from-december-24-to-26-12462831#publisher=newsstand) — **Climate & Environment** · NDTV
-- ['Not Cyber Attack': Meta After Facebook, Instagram And WhatsApp Face Outage](https://www.ndtv.com/world-news/meta-says-global-outage-that-took-down-facebook-instagram-and-whatsapp-was-not-because-of-a-cyber-attack-12462591#publisher=newsstand) — **Technology & Science** · NDTV
-- [Analysis: How AAP Defections Can Reshape Punjab Mandate](https://www.ndtv.com/india-news/analysis-how-aap-defections-can-reshape-punjab-mandate-12462664#publisher=newsstand) — **India & General** · NDTV
-- [Man Offers Lift To Woman Waiting For Brother In Nagpur, Rapes Her](https://www.ndtv.com/india-news/man-offers-lift-to-woman-waiting-for-her-brother-in-nagpur-rapes-her-12462624#publisher=newsstand) — **India & General** · NDTV
-- [After Bengal Mine Blast, Families Of Workers Battle Uncertainity, Anxiety](https://www.ndtv.com/india-news/after-bengal-mine-blast-families-of-workers-battle-uncertainity-anxiety-12462501#publisher=newsstand) — **India & General** · NDTV
-- [Jinnah, 'Kathmulla' Find Mention In Amit Shah's Agra Broadside At Congress](https://www.ndtv.com/india-news/jinnah-kathmullah-find-mention-in-amit-shahs-agra-broadside-at-congress-12462134#publisher=newsstand) — **India & General** · NDTV
-- [Domestic Airfares Touch Rs 90,000 After Microsoft Azure Outage Triggers Last-Minute Bookings](https://www.ndtv.com/india-news/domestic-airfares-touch-rs-90-000-after-microsoft-azure-outage-triggers-last-minute-bookings-12462413#publisher=newsstand) — **Business & Economy** · NDTV
-- [Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines](https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929#publisher=newsstand) — **India & General** · NDTV
+- [iPhone 17 gets big price drop on Vijay Sales, details inside](https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss) — **India & General** · India Today
+- [दूसरी लीग के लिए IPL छोड़ना पड़ेगा भारी, खिलाड़ियों पर आजीवन बैन लगा सकता है BCCI](https://www.aajtak.in/sports/cricket/story/bcci-lifetime-ban-ipl-players-leaving-for-other-leagues-ntc-dhrj-dskc-2722739-2026-12-16?utm_source=rss) — **Sports** · India Today
+- [हर देश को अपनी जरूरत के हिसाब से ऊर्जा चुनने का हक, G20 के मंच से PM मोदी का साफ संदेश](https://www.aajtak.in/india/news/story/pm-modi-g20-energy-security-every-country-energy-choice-ntc-dhrj-rpti-2722735-2026-12-16?utm_source=rss) — **India & General** · India Today
+- [Kharmas 2026: खरमास में सुबह उठकर सबसे पहले करें ये 4 काम, पूरे महीने बरसेगी भगवान विष्णु की कृपा!](https://www.aajtak.in/religion/news/story/kharmas-2026-morning-rituals-4-things-to-do-for-lord-vishnu-blessings-tviss-dskc-2722697-2026-12-15?utm_source=rss) — **India & General** · India Today
+- [शिवपुरी में स्टाफ नर्स सुचेता भगत का घर में मर्डर, ड्यूटी खत्म कर लौटी मां ने देखा बेटी का खून से लथपथ शव](https://www.aajtak.in/madhya-pradesh/story/shivpuri-staff-nurse-sucheta-bhagat-murder-cctv-investigation-lcln-strc-2722694-2026-12-15?utm_source=rss) — **India & General** · India Today
+- [Workers, mining unions highlight lack of safety at the Chinakuri mine](https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece) — **India & General** · The Hindu
+- [Let children follow their interests, Minister tells parents](https://www.thehindu.com/news/national/kerala/let-children-follow-their-interests-minister-tells-parents/article71818865.ece) — **Politics & Governance** · The Hindu
+- [Chhattisgarh government blames Congress over vandalism inside Assembly](https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece) — **Politics & Governance** · The Hindu
+- [6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court](https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece) — **Politics & Governance** · The Hindu
+- [Trump To Sit For January Deposition In $10 Billion BBC Defamation Case](https://www.ndtv.com/world-news/donald-trump-to-sit-for-january-deposition-in-bbc-defamation-case-12469652#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Furniture, Microphones Damaged As Tribal Protesters Vandalise Chhattisgarh Assembly, Winter Session Adjourned](https://www.ndtv.com/india-news/tribal-protesters-vandalise-chhattisgarh-assembly-winter-session-adjourned-12469587#publisher=newsstand) — **India & General** · NDTV
+- [Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami](https://www.ndtv.com/india-news/energy-security-is-key-priority-pm-modi-at-g20-summit-in-miami-12469400#publisher=newsstand) — **Climate & Environment** · NDTV
+- [13.3 Kg Poppy Seeds Seized From Golden Temple Mail In Dahod](https://www.ndtv.com/india-news/13-3-kg-poppy-seeds-seized-from-golden-temple-mail-in-dahod-12469584#publisher=newsstand) — **Business & Economy** · NDTV
+- [Russian Foreign Minister Accuses Zelensky Of Leading Nazi Regime At G20 Talks](https://www.ndtv.com/world-news/russian-foreign-minister-accuses-zelensky-of-leading-nazi-regime-at-g20-talks-12469572#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Over 5 Kg Drugs Worth Rs 5 Crore Seized In Gandhinagar, 1 Arrested](https://www.ndtv.com/india-news/gujarat-police-seize-over-5-kg-drugs-worth-rs-5-crore-in-gandhinagar-1-held-12469445#publisher=newsstand) — **India & General** · NDTV
+- [Airfares Spiked 16x During IndiGo Chaos. Was It Due To Scarcity Or Smart Software?](https://www.ndtv.com/india-news/airfares-spiked-16x-during-indigo-chaos-was-it-due-to-scarcity-or-smart-software-12469523#publisher=newsstand) — **India & General** · NDTV
+- [NDTV Wins Best News Channel, Best Show And Best Anchor At ITA Awards](https://www.ndtv.com/india-news/ndtv-wins-best-news-channel-best-show-and-best-anchor-at-ita-awards-12469465#publisher=newsstand) — **India & General** · NDTV
+- [G20 Summit LIVE Updates: "India Aims To Achieve Target Of 100 GW Nuclear Energy Capacity By 2047": PM Modi](https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand) — **Business & Economy** · NDTV
+- ['Strong Bond Of Friendship': Giorgia Meloni Shares Selfie With PM Modi At G20 Summit](https://www.ndtv.com/world-news/italy-and-india-strong-bond-of-friendship-meloni-shares-selfie-with-pm-modi-from-g20-summit-12468151#publisher=newsstand) — **India & General** · NDTV
 
 ## Source health
 
