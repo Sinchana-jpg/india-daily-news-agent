@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-16T12:46:08.697115+00:00",
-  "generated_at_ist": "2026-12-16T18:16:08.697115+05:30",
+  "generated_at_utc": "2026-12-17T07:38:25.517598+00:00",
+  "generated_at_ist": "2026-12-17T13:08:25.517598+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 7 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 8 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,40 +14,17 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 14,
-    "India & General": 20,
-    "Business & Economy": 1
+    "Politics & Governance": 15,
+    "India & General": 16,
+    "Business & Economy": 2,
+    "Sports": 1,
+    "Culture & Society": 1
   },
   "stories": [
     {
-      "id": "e4c4a034f046f741",
-      "title": "Special educators exempt from additional TET requirement, rules Supreme Court",
-      "url": "https://www.indiatoday.in/education-today/news/story/supreme-court-tet-ruling-rci-qualified-special-educators-3062593-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/supreme-court-tet-ruling-rci-qualified-special-educators-3062593-2026-12-16?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/supreme-court-tet-ruling-rci-qualified-special-educators-3062593-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:32:03+00:00",
-      "published_at_ist": "2026-12-16T18:02:03+05:30",
-      "summary": "Special educators exempt from additional TET requirement rules Supreme Court",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "ca8ec9f8fe54d80d",
-      "title": "Kumaraswamy critiques Ksheera Sambhrama, wonders if Hassan was chosen to recognise contributions of Deve Gowda, Revanna",
-      "url": "https://www.thehindu.com/news/national/karnataka/kumaraswamy-critiques-ksheera-sambhrama-wonders-if-hassan-was-chosen-to-recognise-contributions-of-deve-gowda-revanna/article71822050.ece",
+      "id": "c7a1246cae6ed5dd",
+      "title": "How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? | Explained",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -55,20 +32,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/kumaraswamy-critiques-ksheera-sambhrama-wonders-if-hassan-was-chosen-to-recognise-contributions-of-deve-gowda-revanna/article71822050.ece"
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T11:49:45+00:00",
-      "published_at_ist": "2026-12-16T17:19:45+05:30",
-      "summary": "The Union Minister reminisced his brother H.D. Revanna’s role in taking charge of the Karnataka Milk Federation during their father Deve Gowda’s tenure as Prime Minister, and how they played a significant role in laying a firm foundation for the sector.",
+      "published_at_utc": "2026-12-17T03:48:39+00:00",
+      "published_at_ist": "2026-12-17T09:18:39+05:30",
+      "summary": "J&K Chief Minister Omar Abdullah pledged to take the fight to the Supreme Court, if need arises. He termed the L-G’s move as an attempt to distort the structure of the House and undermine the 2024 election verdict",
       "category": "Politics & Governance",
-      "importance_score": 4,
+      "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "e600eae222233238",
-      "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
-      "url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece",
+      "id": "ff18a94f7ef5df87",
+      "title": "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027",
+      "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -76,45 +53,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
+          "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T11:30:17+00:00",
-      "published_at_ist": "2026-12-16T17:00:17+05:30",
-      "summary": "The Supreme Court also expressed concern over visually impaired persons being required to physically visit banks or LPG agencies for completing KYC formalities when others could access such services digitally",
+      "published_at_utc": "2026-12-17T02:47:42+00:00",
+      "published_at_ist": "2026-12-17T08:17:42+05:30",
+      "summary": "A three-judge Bench headed by Chief Justice of India Surya Kant said the extension would be final one even as Solicitor General Tushar Mehta, for the Maharashtra government, initially proposed a “realistic” extension till June 2027",
       "category": "Politics & Governance",
-      "importance_score": 4,
+      "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "05a76ac5a5682dc7",
-      "title": "What if man rapes a man? Supreme Court flags legal gap, seeks Centre reply",
-      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-man-rapes-another-man-centre-response-criminal-law-gap-3062535-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-man-rapes-another-man-centre-response-criminal-law-gap-3062535-2026-12-16?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-man-rapes-another-man-centre-response-criminal-law-gap-3062535-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T11:25:01+00:00",
-      "published_at_ist": "2026-12-16T16:55:01+05:30",
-      "summary": "What if man rapes a man Supreme Court flags legal gap seeks Centre reply",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "10d7c82519b6bbd5",
-      "title": "Supreme Court asks why BNS does not cover male-on-male rape",
-      "url": "https://www.thehindu.com/news/national/supreme-court-asks-why-bns-does-not-cover-male-on-male-rape/article71822077.ece",
+      "id": "fc0f9449e60fb597",
+      "title": "Supreme Court records West Bengal govt. assurance to review threat perception against Abhishek Banerjee",
+      "url": "https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -122,33 +74,54 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-asks-why-bns-does-not-cover-male-on-male-rape/article71822077.ece"
+          "url": "https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T11:12:51+00:00",
-      "published_at_ist": "2026-12-16T16:42:51+05:30",
-      "summary": "Plea by senior advocate says Bharatiya Nyaya Sanhita provisions on sexual offences are not gender-neutral",
+      "published_at_utc": "2026-12-17T07:22:02+00:00",
+      "published_at_ist": "2026-12-17T12:52:02+05:30",
+      "summary": "Case revived in Calcutta High Court; Abhishek Banerjee’s apprehensions about his personal security became a “reality” after his vehicle convoy was ambushed and attacked by armed mobs twice on December 12",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "a9677afcf350cbc4",
-      "title": "Supreme Court To Hear Umar Khalid, Sharjeel Imam Bail Pleas On January 8",
-      "url": "https://www.ndtv.com/india-news/delhi-riots-2020-supreme-court-to-hear-umar-khalid-sharjeel-imam-bail-pleas-on-january-8-12472033#publisher=newsstand",
-      "source": "NDTV",
+      "id": "8793742482f7ee7d",
+      "title": "Bengal mine explosion LIVE: Death toll jumps to 33 as 15 more bodies located; Mine manager Rakesh Garai arrested",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/delhi-riots-2020-supreme-court-to-hear-umar-khalid-sharjeel-imam-bail-pleas-on-january-8-12472033#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T10:21:22+00:00",
-      "published_at_ist": "2026-12-16T15:51:22+05:30",
-      "summary": "The case relates to alleged conspiracy behind the 2020 northeast Delhi riots during CAA protests.",
+      "published_at_utc": "2026-12-17T07:16:42+00:00",
+      "published_at_ist": "2026-12-17T12:46:42+05:30",
+      "summary": "Prime Minister Narendra Modi announces ex-gratia of ₹2 lakh for kin of the deceased, ₹50,000 for the injured",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "78d79e63c5d3d1f8",
+      "title": "Will BJP pop the pill? Sanjay Nishad turns to SC quota stir for political survival",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:05:29+00:00",
+      "published_at_ist": "2026-12-17T12:35:29+05:30",
+      "summary": "Ahead of the Assembly elections, Sanjay Nishad demanded 37 seats, more than double the 16 contested in 2022; currently, the party has five MLAs, none from the Nishad community, which comprises around 20 sub-castes and accounts for around 8% to 9% of the State’s population",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
@@ -167,16 +140,37 @@
           "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T08:46:14+00:00",
-      "published_at_ist": "2026-12-16T14:16:14+05:30",
+      "published_at_utc": "2026-12-17T06:56:29+00:00",
+      "published_at_ist": "2026-12-17T12:26:29+05:30",
       "summary": "What worries the BJP is that the anger which spilled onto the streets of Nava Raipur on Tuesday (December 15, 2026) afternoon is concentrated in the belt where its gains were thinnest in the 2023 election",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "09e616014c3b76b0",
-      "title": "Punjab Congress leader shot dead in Chandigarh",
+      "id": "3a1e7a95e1c114ce",
+      "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief",
+      "url": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-17T04:33:51+00:00",
+      "published_at_ist": "2026-12-17T10:03:51+05:30",
+      "summary": "On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "93b129760adad351",
+      "title": "Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight",
       "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
       "source": "The Hindu",
       "sources": [
@@ -188,17 +182,17 @@
           "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T12:22:18+00:00",
-      "published_at_ist": "2026-12-16T17:52:18+05:30",
-      "summary": "The killing points to the ‘total collapse of law and order’ in the State, Congress general secretary K.C. Venugopal says, ‘We have lost our DCC president’",
+      "published_at_utc": "2026-12-17T04:17:56+00:00",
+      "published_at_ist": "2026-12-17T09:47:56+05:30",
+      "summary": "The ruling Aam Aadmi Party (AAP) government has already come under heavy fire from the Opposition parties over the poor law and order and gangsterism issues ahead of the Assembly election in Punjab, which is just a few months away",
       "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
+      "importance_score": 4,
+      "is_major": true
     },
     {
-      "id": "c07e37528c8b24b6",
-      "title": "DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay’s property",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-questions-noc-given-for-construction-on-tamil-nadu-cm-vijay-property/article71821798.ece",
+      "id": "dbc6423d1cf1bad6",
+      "title": "Nishad Party chief Sanjay Nishad, supporters stage protest in Lucknow",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -206,20 +200,41 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-questions-noc-given-for-construction-on-tamil-nadu-cm-vijay-property/article71821798.ece"
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T11:32:52+00:00",
-      "published_at_ist": "2026-12-16T17:02:52+05:30",
-      "summary": "Mr. Stalin questioned how the CMDA granted approval in 22 days of Mr. Vijay assuming office as the Chief Minister to an application that had been pending for years because of several irregularities.",
+      "published_at_utc": "2026-12-17T07:05:30+00:00",
+      "published_at_ist": "2026-12-17T12:35:30+05:30",
+      "summary": "Party workers attempted to break through police barricades as they marched towards the Assembly; Nishad Party president Sanjay Nishad was seen climbing a fire truck and mobilising supporters",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "4670dfa466c2b12e",
-      "title": "J&K L-G Manoj Sinha fills 5 nominated seats in Assembly, pushes seat strength to 95",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece",
+      "id": "fd57012f70626e18",
+      "title": "Mayawati's BSP Releases 2nd List Of 25 Candidates For UP Assembly Polls",
+      "url": "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:37:20+00:00",
+      "published_at_ist": "2026-12-17T12:07:20+05:30",
+      "summary": "BSP president Mayawati has announced that the party will contest the polls on its own.",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "04fe2d5a2aec2f81",
+      "title": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
+      "url": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -227,20 +242,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T10:49:19+00:00",
-      "published_at_ist": "2026-12-16T16:19:19+05:30",
-      "summary": "Issuing three separate notices through the Department of Law, Justice and Parliamentary Affairs, Manoj Sinha nominated five persons as members of the J&K Legislative Assembly",
+      "published_at_utc": "2026-12-17T06:29:36+00:00",
+      "published_at_ist": "2026-12-17T11:59:36+05:30",
+      "summary": "Searches underway at office of Reporter Broadcasting Company Private Limited in Kalamassery, ancestral house of Augustine brothers in Wayanad, residences of former Sports Minister Abdurahiman and former State Sports Council president U. Sharaf Ali, among other places",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "0437f9fd6ecc3bf3",
-      "title": "PM must answer for growing outrage among tribals in Chhattisgarh: Kharge",
-      "url": "https://www.thehindu.com/news/national/pm-must-answer-for-growing-outrage-among-tribals-in-chhattisgarh-kharge/article71821569.ece",
+      "id": "f408d61c97b5cd65",
+      "title": "US Trade Secretary Lutnick To Face Hostile Senate Seeking Answers On Nvidia",
+      "url": "https://www.ndtv.com/world-news/us-trade-secretary-lutnick-to-face-hostile-senate-seeking-answers-on-nvidia-12476381#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/us-trade-secretary-lutnick-to-face-hostile-senate-seeking-answers-on-nvidia-12476381#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T05:59:39+00:00",
+      "published_at_ist": "2026-12-17T11:29:39+05:30",
+      "summary": "Lutnick is a close ally of the president often seen by Trump's side.",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "02bb4d4d57ff1d77",
+      "title": "Tobacco, 'Paan Masala', Alcohol Ads To Face Nationwide Ban: Parliament Panel",
+      "url": "https://www.ndtv.com/india-news/tobacco-paan-masala-alcohol-ads-to-face-nationwide-ban-parliament-panel-12472580#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/tobacco-paan-masala-alcohol-ads-to-face-nationwide-ban-parliament-panel-12472580#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T05:35:46+00:00",
+      "published_at_ist": "2026-12-17T11:05:46+05:30",
+      "summary": "Parliamentary panel calls for nationwide ban on tobacco, paan masala, and alcohol advertisements.",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "47d762d04f1a6ca6",
+      "title": "BJP urges Karnataka government to implement Madhusudan Naik Commission report",
+      "url": "https://www.thehindu.com/news/national/karnataka/bjp-urges-karnataka-government-to-implement-commisison-report/article71824045.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -248,14 +305,56 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-must-answer-for-growing-outrage-among-tribals-in-chhattisgarh-kharge/article71821569.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/bjp-urges-karnataka-government-to-implement-commisison-report/article71824045.ece"
         }
       ],
-      "published_at_utc": "2026-12-16T09:03:29+00:00",
-      "published_at_ist": "2026-12-16T14:33:29+05:30",
-      "summary": "\"The rights of Adivasis are not some form of government charity; they are their fundamental entitlements, guaranteed by the Constitution,\" Congress president Mallikarjun Kharge said",
+      "published_at_utc": "2026-12-17T03:46:25+00:00",
+      "published_at_ist": "2026-12-17T09:16:25+05:30",
+      "summary": "BJP State president B.Y. Vijayendra accused the Congress of using the report to its political gain",
       "category": "Politics & Governance",
       "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "c18bb1f8b74deda3",
+      "title": "iPhone 16 is available below Rs 48,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
+      "summary": "iPhone is available below Rs check deal",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "bd34c718cf0da0c3",
+      "title": "iPhone 17 pro max is now available under Rs 86,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
+      "summary": "iPhone pro max is now available under Rs check deal",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
@@ -272,8 +371,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
       "summary": "Google Pixel available under Rs check details",
       "category": "India & General",
       "importance_score": 1,
@@ -293,8 +392,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
       "summary": "iPhone price drops below Rs here how the deal works",
       "category": "India & General",
       "importance_score": 1,
@@ -314,8 +413,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
       "summary": "Samsung Galaxy S gets Rs discount details here",
       "category": "India & General",
       "importance_score": 1,
@@ -335,17 +434,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
+      "published_at_utc": "2026-12-17T07:35:03+00:00",
+      "published_at_ist": "2026-12-17T13:05:03+05:30",
       "summary": "Samsung Galaxy S Ultra available under Rs details here",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "e42cfc1635dd5b8c",
-      "title": "iPhone 17 Pro price drops below Rs 76,000, check deal here",
-      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss",
+      "id": "918bd485f93e1e0f",
+      "title": "Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore",
+      "url": "https://www.indiatoday.in/technology/news/story/your-bank-has-new-rules-no-sms-alerts-for-upi-payments-under-rs-500-anymore-3063097-2026-12-17?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -353,398 +452,150 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
-      "summary": "iPhone Pro price drops below Rs check deal here",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "997b90cc4d500f8a",
-      "title": "iPhone 16 price drops below Rs 59,000: Check the deal",
-      "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
+          "url": "https://www.indiatoday.in/technology/news/story/your-bank-has-new-rules-no-sms-alerts-for-upi-payments-under-rs-500-anymore-3063097-2026-12-17?utm_source=rss"
+        },
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss"
+          "url": "https://www.indiatoday.in/technology/news/story/your-bank-has-new-rules-no-sms-alerts-for-upi-payments-under-rs-500-anymore-3063097-2026-12-17?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T12:45:06+00:00",
-      "published_at_ist": "2026-12-16T18:15:06+05:30",
-      "summary": "iPhone price drops below Rs Check the deal",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "6972f35f2d57c7b0",
-      "title": "These nine 'amputee' cows are finding their feet again with prosthetic legs",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/these-nine-amputee-cows-are-finding-their-feet-again-with-prosthetic-legs-3062618-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/newsmo/short-videos/these-nine-amputee-cows-are-finding-their-feet-again-with-prosthetic-legs-3062618-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:42:26+00:00",
-      "published_at_ist": "2026-12-16T18:12:26+05:30",
-      "summary": "These nine amputee cows are finding their feet again with prosthetic legs",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "efdbc1c2cbb4f191",
-      "title": "2 करोड़ की बेस प्राइस से सीधे 15 करोड़ का जैकपॉट! बांग्लादेशी खिलाड़ी ने रचा इतिहास, RR ने खोला खजाना",
-      "url": "https://www.aajtak.in/sports/cricket/story/ipl-auction-2027-bangladesh-nahid-rana-bought-by-rajasthan-for-rs-15-crore-aksp-dskc-2723382-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/sports/cricket/story/ipl-auction-2027-bangladesh-nahid-rana-bought-by-rajasthan-for-rs-15-crore-aksp-dskc-2723382-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:39:02+00:00",
-      "published_at_ist": "2026-12-16T18:09:02+05:30",
-      "summary": "RR",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "b31e7b3609e65ce0",
-      "title": "बांग्लादेश: 1971 में PAK का साथ दिया, माफी के सवाल पर जमात चीफ बोले- कब तक पीछे देखते रहेंगे",
-      "url": "https://www.aajtak.in/world/story/bangladesh-victory-day-jamaat-e-islam-no-apology-ntcppl-dskc-2723377-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/world/story/bangladesh-victory-day-jamaat-e-islam-no-apology-ntcppl-dskc-2723377-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:39:02+00:00",
-      "published_at_ist": "2026-12-16T18:09:02+05:30",
-      "summary": "PAK",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "e2dc565bb5a682e5",
-      "title": "CM कमल योजना: सर्वर डाउन फिर भी नहीं टूटा उत्साह, जानिए पैसे मिलने पर क्या करेंगी महिलाएं",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-chandauli-women-registration-server-down-lcln-strc-2723376-2026-12-16?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/uttar-pradesh/story/cm-kamal-yojana-chandauli-women-registration-server-down-lcln-strc-2723376-2026-12-16?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:39:02+00:00",
-      "published_at_ist": "2026-12-16T18:09:02+05:30",
-      "summary": "CM",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d3436e463f675e93",
-      "title": "Shivamogga BJP to protest new Bills, plans cattle-driven rally",
-      "url": "https://www.thehindu.com/news/national/karnataka/shivamogga-bjp-to-protest-new-bills-plans-cattle-driven-rally/article71822547.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/shivamogga-bjp-to-protest-new-bills-plans-cattle-driven-rally/article71822547.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:34:56+00:00",
-      "published_at_ist": "2026-12-16T18:04:56+05:30",
-      "summary": "",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "35d064e0834bcb21",
-      "title": "Former Karnataka CM Siddaramaiah demands implementation of caste census",
-      "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-cm-siddaramaiah-demands-implementation-of-caste-census/article71821860.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-cm-siddaramaiah-demands-implementation-of-caste-census/article71821860.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:34:52+00:00",
-      "published_at_ist": "2026-12-16T18:04:52+05:30",
-      "summary": "The former Chief Minister, during whose term Mr. Naik led -Commission was tasked to undertake the survey, said it has to be implemented because it is the commitment of the party and the government.",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "75b846736cc571a9",
-      "title": "Despite experiments by five Bengaluru city corporations, civic woes persist",
-      "url": "https://www.thehindu.com/news/cities/bangalore/despite-experiments-by-five-bengaluru-city-corporations-civic-woes-persist/article71810501.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/bangalore/despite-experiments-by-five-bengaluru-city-corporations-civic-woes-persist/article71810501.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:33:14+00:00",
-      "published_at_ist": "2026-12-16T18:03:14+05:30",
-      "summary": "Issues concerning footpaths and garbage black spots continue to pose challenges; this year has seen some strong public participation and activism on civic issues",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "9782112996c7ef7a",
-      "title": "Two leopards die of suspected canine distemper in MTR",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/two-leopards-die-of-suspected-canine-distemper-in-mtr/article71822542.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Coimbatore/two-leopards-die-of-suspected-canine-distemper-in-mtr/article71822542.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:32:28+00:00",
-      "published_at_ist": "2026-12-16T18:02:28+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "3944ad5ddbfe9433",
-      "title": "Who Was Kamal Kishore Sharma, Punjab Congress Leader Shot Dead In Chandigarh",
-      "url": "https://www.ndtv.com/india-news/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-in-chandigarh-12472952#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-in-chandigarh-12472952#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:16:05+00:00",
-      "published_at_ist": "2026-12-16T17:46:05+05:30",
-      "summary": "On Facebook, Khrar had shared a post just hours before his murder on Wednesday.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "82178efa45abf425",
-      "title": "Day Before Murder, Punjab Congress Leader Was Informed About Alto Tailing Him",
-      "url": "https://www.ndtv.com/india-news/punjab-congress-kamal-kishore-sharma-day-before-murder-congress-leader-was-informed-about-alto-bike-tailing-him-12472818#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/punjab-congress-kamal-kishore-sharma-day-before-murder-congress-leader-was-informed-about-alto-bike-tailing-him-12472818#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:15:00+00:00",
-      "published_at_ist": "2026-12-16T17:45:00+05:30",
-      "summary": "Kamal Kishore was in Toyota Fortuner when he was attacked.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "3b9061d9a8b3279a",
-      "title": "In Chandigarh's VIP Area, Second Murder By Gangsters Within A Kilometre Span In 6 Months",
-      "url": "https://www.ndtv.com/india-news/in-chandigarhs-high-profile-area-second-murder-by-gangsters-in-six-months-within-a-kilometre-span-12472932#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/in-chandigarhs-high-profile-area-second-murder-by-gangsters-in-six-months-within-a-kilometre-span-12472932#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:07:03+00:00",
-      "published_at_ist": "2026-12-16T17:37:03+05:30",
-      "summary": "In Chandigarh's Sectors 11 and 15, next to each other, two major murders have taken place in six months.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "700f215ba2c26c1d",
-      "title": "Mohali District Congress Chief Kamal Kishore Shot Dead In Chandigarh",
-      "url": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:06:22+00:00",
-      "published_at_ist": "2026-12-16T17:36:22+05:30",
-      "summary": "Spent cartridges and broken parts believed to be from the assailants' Alto car were found at the scene.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "9a8907fda3a40f8e",
-      "title": "Ravi Kishan Calls Himanta Sarma 'Tiger', Predicts Bigger BJP Win In 2027",
-      "url": "https://www.ndtv.com/india-news/ravi-kishan-calls-himanta-sarma-tiger-predicts-bigger-bjp-win-in-2027-12472750#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/ravi-kishan-calls-himanta-sarma-tiger-predicts-bigger-bjp-win-in-2027-12472750#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T12:04:32+00:00",
-      "published_at_ist": "2026-12-16T17:34:32+05:30",
-      "summary": "\"I pray to Maa Kamakhya that Himanta Sarma becomes Chief Minister again,\" Kishan said.",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "6506f627e5a05095",
-      "title": "Ex-JPMorgan Banker Says He Was Never Married After Claiming Boss Mocked Wife",
-      "url": "https://www.ndtv.com/world-news/ex-jpmorgan-banker-chirayu-rana-claimed-boss-mocked-his-fish-head-wife-now-admits-he-was-never-married-12472734#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/ex-jpmorgan-banker-chirayu-rana-claimed-boss-mocked-his-fish-head-wife-now-admits-he-was-never-married-12472734#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-16T11:58:14+00:00",
-      "published_at_ist": "2026-12-16T17:28:14+05:30",
-      "summary": "Rana filed a lawsuit against JPMorgan executive Lorna Hajdini in April",
+      "published_at_utc": "2026-12-17T07:32:52+00:00",
+      "published_at_ist": "2026-12-17T13:02:52+05:30",
+      "summary": "Your bank has new rules no SMS alerts for UPI payments under Rs anymore",
       "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "bc4cedf85bf01b95",
-      "title": "Updates: Congress Leader Murdered, Updates: Punjab Congress Leader Shot Dead In Chandigarh, 3 To 4 Rounds Fired",
-      "url": "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand",
-      "source": "NDTV",
+      "id": "c9d2c8ffebbd0a67",
+      "title": "'संजय जी संघर्ष करो हम तुम्हारे साथ हैं...', निषाद आरक्षण के आंदोलन पर बोले ओमप्रकाश राजभर",
+      "url": "https://www.aajtak.in/india/news/story/om-prakash-rajbhar-supports-sanjay-nishad-protest-demand-for-scheduled-caste-status-up-ntc-pvp-rpti-2723889-2026-12-17?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.aajtak.in/india/news/story/om-prakash-rajbhar-supports-sanjay-nishad-protest-demand-for-scheduled-caste-status-up-ntc-pvp-rpti-2723889-2026-12-17?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T11:35:33+00:00",
-      "published_at_ist": "2026-12-16T17:05:33+05:30",
-      "summary": "One bullet had struck Kamal Kishore Sharma in the stomach during the attack.",
+      "published_at_utc": "2026-12-17T07:30:05+00:00",
+      "published_at_ist": "2026-12-17T13:00:05+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "c1f026dfc77b54ab",
-      "title": "Claude Maker Now Has Eight AI Workers For Every Human Employee",
-      "url": "https://www.ndtv.com/artificial-intelligence/claude-maker-now-has-eight-ai-workers-for-every-human-employee-12472688#publisher=newsstand",
-      "source": "NDTV",
+      "id": "4e922831a80e71ac",
+      "title": "एक किलो नमक, साबुत चना और रिफाइंड तेल... यूपी के 15 करोड़ लोगों को फ्री राशन के साथ मिलेंगी ये चीजें",
+      "url": "https://www.aajtak.in/elections/assembly-chunav/story/uttar-pradesh-free-ration-oil-salt-chickpeas-free-ration-up-election-2027-ntc-mnrd-smsr-2723888-2026-12-17?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/artificial-intelligence/claude-maker-now-has-eight-ai-workers-for-every-human-employee-12472688#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.aajtak.in/elections/assembly-chunav/story/uttar-pradesh-free-ration-oil-salt-chickpeas-free-ration-up-election-2027-ntc-mnrd-smsr-2723888-2026-12-17?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T11:26:42+00:00",
-      "published_at_ist": "2026-12-16T16:56:42+05:30",
-      "summary": "Claude maker Anthropic says its AI agents now work in teams, talk mostly to each other, and got through as much work in one October afternoon as in all of March. One team also buried itself in paperwork.",
+      "published_at_utc": "2026-12-17T07:30:05+00:00",
+      "published_at_ist": "2026-12-17T13:00:05+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "1ab6e9f0bee85f78",
-      "title": "Man Killed After Elephant Goes Rogue In Arunachal Pradesh's Namsai District",
-      "url": "https://www.ndtv.com/india-news/man-killed-after-elephant-goes-rogue-in-arunachal-pradeshs-namsai-district-12472653#publisher=newsstand",
-      "source": "NDTV",
+      "id": "6877a9ec51b75eec",
+      "title": "IPL ऑक्शन में टैलेंट की कद्र नहीं! 537 रन, 23 विकेट लेने वाले रहे खाली हाथ, आर्यवीर सहवाग को भी लगी निराशा हाथ",
+      "url": "https://www.aajtak.in/sports/cricket/story/ipl-2027-mini-auction-domestic-stars-atharva-taide-satyanarayana-raju-aaryavir-sehwag-go-unsold-tspoa-dskc-2723882-2026-12-17?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/man-killed-after-elephant-goes-rogue-in-arunachal-pradeshs-namsai-district-12472653#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.aajtak.in/sports/cricket/story/ipl-2027-mini-auction-domestic-stars-atharva-taide-satyanarayana-raju-aaryavir-sehwag-go-unsold-tspoa-dskc-2723882-2026-12-17?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-16T11:18:47+00:00",
-      "published_at_ist": "2026-12-16T16:48:47+05:30",
-      "summary": "The incident happened near Golden Pagoda, a popular tourist attack",
+      "published_at_utc": "2026-12-17T07:30:05+00:00",
+      "published_at_ist": "2026-12-17T13:00:05+05:30",
+      "summary": "IPL",
+      "category": "Sports",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "cd6a56c52aac50e8",
+      "title": "पेट्रोल-डीजल में फुस, इलेक्ट्रिक में हिट, 746% बढ़ी Syros EV की बिक्री",
+      "url": "https://www.aajtak.in/auto/news/photo/kia-syros-ev-sales-november-2026-price-features-auam-2723851-2026-12-17?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/auto/news/photo/kia-syros-ev-sales-november-2026-price-features-auam-2723851-2026-12-17?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:30:05+00:00",
+      "published_at_ist": "2026-12-17T13:00:05+05:30",
+      "summary": "Syros EV",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "ba59524d023f19e9",
-      "title": "'Where Were You All These Years?' J&K's Nominated MLA Slams Omar Abdullah",
-      "url": "https://www.ndtv.com/india-news/where-were-you-all-these-years-j-ks-nominated-mla-girja-tikoo-slams-omar-abdullah-12472607#publisher=newsstand",
+      "id": "c2f2e8f831ff1d4d",
+      "title": "Premanand Maharaj: पढ़ाई-लिखाई में कैसे थे प्रेमानंद महाराज? बचपन में साथ पढ़े दोस्त ने बताया",
+      "url": "https://www.aajtak.in/religion/news/story/premanand-maharaj-education-his-childhood-friend-revealed-student-life-keli-kunj-ashram-tvisu-dskc-2723850-2026-12-17?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/religion/news/story/premanand-maharaj-education-his-childhood-friend-revealed-student-life-keli-kunj-ashram-tvisu-dskc-2723850-2026-12-17?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:30:05+00:00",
+      "published_at_ist": "2026-12-17T13:00:05+05:30",
+      "summary": "Premanand Maharaj",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f2487b069a7168fe",
+      "title": "Chennai motorists lost 132 hours in 2025 to traffic congestion, finds study",
+      "url": "https://www.thehindu.com/news/cities/chennai/chennai-motorists-lost-132-hours-in-2025-to-traffic-congestion-finds-study/article71824392.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/chennai/chennai-motorists-lost-132-hours-in-2025-to-traffic-congestion-finds-study/article71824392.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-17T07:26:24+00:00",
+      "published_at_ist": "2026-12-17T12:56:24+05:30",
+      "summary": "In 2025, it took motorists in the city 31 minutes and 15 seconds to drive 10 km on average, which was 1 minute and 6 seconds slower than in 2024",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "45de11acbe89ea12",
+      "title": "Shooter Arrested From Jaipur For Firing Outside Ekta Kapoor's Balaji Telefilms",
+      "url": "https://www.ndtv.com/india-news/shooter-arrested-in-jaipur-for-firing-outside-ekta-kapoors-balaji-telefilms-12476640#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -752,12 +603,159 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/where-were-you-all-these-years-j-ks-nominated-mla-girja-tikoo-slams-omar-abdullah-12472607#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/shooter-arrested-in-jaipur-for-firing-outside-ekta-kapoors-balaji-telefilms-12476640#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-16T11:12:26+00:00",
-      "published_at_ist": "2026-12-16T16:42:26+05:30",
-      "summary": "Rechata Tikoo was nominated to the Jammu and Kashmir assembly",
+      "published_at_utc": "2026-12-17T06:59:55+00:00",
+      "published_at_ist": "2026-12-17T12:29:55+05:30",
+      "summary": "Tushar was sitting on the pillion of the bike during the shooting.",
+      "category": "Culture & Society",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f0902bb055edcce0",
+      "title": "Trump Vetoes New Bill Requiring Release Of Epstein Files",
+      "url": "https://www.ndtv.com/world-news/trump-vetoes-new-bill-requiring-release-of-epstein-files-12476669#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/trump-vetoes-new-bill-requiring-release-of-epstein-files-12476669#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:56:38+00:00",
+      "published_at_ist": "2026-12-17T12:26:38+05:30",
+      "summary": "The DOJ has criticised the new legislation as deeply flawed",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "07ce679422307526",
+      "title": "John Ternus Almost Said No To Apple's Top Job, Then His Wife Stepped In",
+      "url": "https://www.ndtv.com/business-news/john-ternus-almost-said-no-to-apples-top-job-then-his-wife-stepped-in-12476644#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/john-ternus-almost-said-no-to-apples-top-job-then-his-wife-stepped-in-12476644#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:51:47+00:00",
+      "published_at_ist": "2026-12-17T12:21:47+05:30",
+      "summary": "Apple CEO John Ternus (left) with former CEO Tim Cook",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "c932dac439559202",
+      "title": "Fire At Building Housing Bengal Poll Body Chief's Office, Many Feared Trapped",
+      "url": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:48:39+00:00",
+      "published_at_ist": "2026-12-17T12:18:39+05:30",
+      "summary": "Rescue efforts were initially hampered as some of the available ladders were not tall enough",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "011d3a9f526cee38",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat, Bank Shares In Focus",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-17-december-india-eu-deal-oil-price-12475714#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-17-december-india-eu-deal-oil-price-12475714#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:48:21+00:00",
+      "published_at_ist": "2026-12-17T12:18:21+05:30",
+      "summary": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+      "category": "Business & Economy",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "493abfc62fe6a346",
+      "title": "Facebook, Instagram Roll Out Features To Limit Teen Usage",
+      "url": "https://www.ndtv.com/world-news/facebook-instagram-roll-out-features-to-limit-teen-usage-12476596#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/facebook-instagram-roll-out-features-to-limit-teen-usage-12476596#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:42:15+00:00",
+      "published_at_ist": "2026-12-17T12:12:15+05:30",
+      "summary": "The notifications will suggest taking a break.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9caca8c060e472a5",
+      "title": "Airport, Metro And Senior Living: How North India's Property Map Changed In 2026",
+      "url": "https://www.ndtv.com/business-news/airport-metro-and-senior-living-how-north-india-property-map-changed-in-2026-12476583#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/airport-metro-and-senior-living-how-north-india-property-map-changed-in-2026-12476583#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:40:37+00:00",
+      "published_at_ist": "2026-12-17T12:10:37+05:30",
+      "summary": "Housing sales across India's top seven cities rose 3 per cent year-on-year.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "2d1d59c21ad12102",
+      "title": "Punjab Cop Comes Home After Duty, Finds Wife With Friend. Shoots Both",
+      "url": "https://www.ndtv.com/ludhiana-news/punjab-cop-comes-home-after-duty-finds-wife-with-friend-shoots-both-12476042#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/ludhiana-news/punjab-cop-comes-home-after-duty-finds-wife-with-friend-shoots-both-12476042#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-17T06:38:00+00:00",
+      "published_at_ist": "2026-12-17T12:08:00+05:30",
+      "summary": "Police said a search is underway to arrest the accused.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
