@@ -1,125 +1,152 @@
 # India Daily News Brief
 
-> Published: 17 December 2026, 01:08 PM IST  
+> Published: 18 December 2026, 12:29 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **8**
+- Major stories highlighted: **11**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **India & General:** 16
-- **Politics & Governance:** 15
-- **Business & Economy:** 2
+- **India & General:** 14
+- **Politics & Governance:** 13
+- **Business & Economy:** 3
+- **Climate & Environment:** 1
 - **Culture & Society:** 1
-- **Sports:** 1
+- **Health:** 1
+- **Security & Defence:** 1
+- **Technology & Science:** 1
 
 ## Major stories
 
-### 1. [How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? \| Explained](https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 17 Dec 2026, 09:18 AM IST
-- **Summary:** J&K Chief Minister Omar Abdullah pledged to take the fight to the Supreme Court, if need arises. He termed the L-G’s move as an attempt to distort the structure of the House and undermine the 2024 election verdict
-
-### 2. [Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027](https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 17 Dec 2026, 08:17 AM IST
-- **Summary:** A three-judge Bench headed by Chief Justice of India Surya Kant said the extension would be final one even as Solicitor General Tushar Mehta, for the Maharashtra government, initially proposed a “realistic” extension till June 2027
-
-### 3. [Supreme Court records West Bengal govt. assurance to review threat perception against Abhishek Banerjee](https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece)
+### 1. [Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge](https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 12:52 PM IST
-- **Summary:** Case revived in Calcutta High Court; Abhishek Banerjee’s apprehensions about his personal security became a “reality” after his vehicle convoy was ambushed and attacked by armed mobs twice on December 12
+- **Published:** 18 Dec 2026, 12:06 PM IST
+- **Summary:** Judge Nataraj was appointed as ASG for the Supreme Court on January 14, 2019, he was reappointed in July 2023 and is serving a third successive term running through June 2029
 
-### 4. [Bengal mine explosion LIVE: Death toll jumps to 33 as 15 more bodies located; Mine manager Rakesh Garai arrested](https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 12:46 PM IST
-- **Summary:** Prime Minister Narendra Modi announces ex-gratia of ₹2 lakh for kin of the deceased, ₹50,000 for the injured
-
-### 5. [Will BJP pop the pill? Sanjay Nishad turns to SC quota stir for political survival](https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece)
+### 2. [Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute](https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 12:35 PM IST
-- **Summary:** Ahead of the Assembly elections, Sanjay Nishad demanded 37 seats, more than double the 16 contested in 2022; currently, the party has five MLAs, none from the Nishad community, which comprises around 20 sub-castes and accounts for around 8% to 9% of the State’s population
+- **Published:** 18 Dec 2026, 11:35 AM IST
+- **Summary:** The top court directed that the report of the Advocate Commissioner, who surveyed the mosque, shall be dealt with by the trial court in accordance with Order 26 Rule 10 of the Code of Civil Procedure (CPC) after giving an opportunity of hearing to all the parties to file objections
 
-### 6. [Tribal unrest in Chhattisgarh over State Govt.’s ‘indifference’ poses a growing challenge for BJP](https://www.thehindu.com/news/national/chhattisgarh/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 12:26 PM IST
-- **Summary:** What worries the BJP is that the anger which spilled onto the streets of Nava Raipur on Tuesday (December 15, 2026) afternoon is concentrated in the belt where its gains were thinnest in the 2023 election
-
-### 7. [Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief](https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece)
+### 3. [Supreme Court dismisses Pawan Khera’s plea against criminal proceedings over remarks on PM Modi](https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 10:03 AM IST
-- **Summary:** On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail
+- **Published:** 18 Dec 2026, 11:20 AM IST
+- **Summary:** A Bench of Justices P.S. Narasimha and Alok Aradhe, in a judgment, directed the jurisdictional court to take up the trial and decide it within a period of eight months
 
-### 8. [Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight](https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece)
+### 4. [Drought, deluge, and deepening debts for Andhra’s distressed farmers](https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece)
+
+- **Category:** Business & Economy
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 11:18 AM IST
+- **Summary:** A weak monsoon suppressed by a strong El Niño, followed by Cyclones Arnab and Murasu, have left Andhra Pradesh’s farmers distressed. Across Rayalaseema, severe rainfall deficit has parched standing crops and forced orchard owners to sink lakhs of rupees into borewells, which remained dry. Meanwhile, along the coast and
+
+### 5. [4.3 magnitude earthquake hits Ladakh](https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece)
+
+- **Category:** Climate & Environment
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 10:25 AM IST
+- **Summary:** Earthquake was recorded at a depth of 119 kilometres, with its epicentre located at latitude 36.043 degrees North and longitude 73.774 degrees East
+
+### 6. [Bengal coal mine explosion: PM Modi holds review meeting with top officials](https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 17 Dec 2026, 09:47 AM IST
-- **Summary:** The ruling Aam Aadmi Party (AAP) government has already come under heavy fire from the Opposition parties over the poor law and order and gangsterism issues ahead of the Assembly election in Punjab, which is just a few months away
+- **Published:** 18 Dec 2026, 10:19 AM IST
+- **Summary:** The Prime Minister also appreciated the prompt action taken by the State Government and the effective coordination among the agencies involved
+
+### 7. [Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir](https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 10:05 AM IST
+- **Summary:** Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia
+
+### 8. [Supreme Court asks Bar Council of India to consider menstrual leave policy for law students](https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 10:00 AM IST
+- **Summary:** The court made the observations while hearing an appeal by an LL.M. student who had been barred from her end-semester examination at Maharashtra National Law University for falling short of the minimum attendance requirement
+
+### 9. [Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? \| Explained](https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 09:44 AM IST
+- **Summary:** The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness
+
+### 10. [Opinion: Opinion: Three Mega Deals In One Week: The World Says Yes to India](https://www.ndtv.com/opinion/three-mega-deals-in-one-week-the-world-says-yes-to-india-12480997#publisher=newsstand)
+
+- **Category:** Politics & Governance
+- **Source(s):** NDTV
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 09:13 AM IST
+- **Summary:** The European agreement alone, as the Prime Minister put it, brings together two billion people and a quarter of the world's GDP.
+
+### 11. [Kirti Azad defends vote on delimitation-linked women’s Act, questions Mahua Moitra’s conduct](https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 18 Dec 2026, 07:40 AM IST
+- **Summary:** Mr. Azad also claimed that after the TMC was routed in the West Bengal elections, Ms. Moitra had questioned whether Mamata Banerjee has lost her mental balance when she appointed Kalyan Banerjee as chief whip
 
 ## All collected stories
 
-- [How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? \| Explained](https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027](https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court records West Bengal govt. assurance to review threat perception against Abhishek Banerjee](https://www.thehindu.com/news/national/supreme-court-records-west-bengal-govt-assurance-to-review-threat-perception-against-abhishek-banerjee/article71826065.ece) — **Politics & Governance** · The Hindu
-- [Bengal mine explosion LIVE: Death toll jumps to 33 as 15 more bodies located; Mine manager Rakesh Garai arrested](https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece) — **Politics & Governance** · The Hindu
-- [Will BJP pop the pill? Sanjay Nishad turns to SC quota stir for political survival](https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece) — **Politics & Governance** · The Hindu
-- [Tribal unrest in Chhattisgarh over State Govt.’s ‘indifference’ poses a growing challenge for BJP](https://www.thehindu.com/news/national/chhattisgarh/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11; declines interim relief](https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece) — **Politics & Governance** · The Hindu
-- [Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight](https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece) — **Politics & Governance** · The Hindu
-- [Nishad Party chief Sanjay Nishad, supporters stage protest in Lucknow](https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece) — **Politics & Governance** · The Hindu
-- [Mayawati's BSP Releases 2nd List Of 25 Candidates For UP Assembly Polls](https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Messi visit row: ED raids nine locations in Keralam in money-laundering case](https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece) — **Politics & Governance** · The Hindu
-- [US Trade Secretary Lutnick To Face Hostile Senate Seeking Answers On Nvidia](https://www.ndtv.com/world-news/us-trade-secretary-lutnick-to-face-hostile-senate-seeking-answers-on-nvidia-12476381#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Tobacco, 'Paan Masala', Alcohol Ads To Face Nationwide Ban: Parliament Panel](https://www.ndtv.com/india-news/tobacco-paan-masala-alcohol-ads-to-face-nationwide-ban-parliament-panel-12472580#publisher=newsstand) — **Politics & Governance** · NDTV
-- [BJP urges Karnataka government to implement Madhusudan Naik Commission report](https://www.thehindu.com/news/national/karnataka/bjp-urges-karnataka-government-to-implement-commisison-report/article71824045.ece) — **Politics & Governance** · The Hindu
+- [Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge](https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece) — **Politics & Governance** · The Hindu
+- [Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute](https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece) — **Politics & Governance** · The Hindu
+- [Supreme Court dismisses Pawan Khera’s plea against criminal proceedings over remarks on PM Modi](https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece) — **Politics & Governance** · The Hindu
+- [Drought, deluge, and deepening debts for Andhra’s distressed farmers](https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece) — **Business & Economy** · The Hindu
+- [4.3 magnitude earthquake hits Ladakh](https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece) — **Climate & Environment** · The Hindu
+- [Bengal coal mine explosion: PM Modi holds review meeting with top officials](https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece) — **Politics & Governance** · The Hindu
+- [Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir](https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece) — **Politics & Governance** · The Hindu
+- [Supreme Court asks Bar Council of India to consider menstrual leave policy for law students](https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece) — **Politics & Governance** · The Hindu
+- [Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? \| Explained](https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece) — **Politics & Governance** · The Hindu
+- [Opinion: Opinion: Three Mega Deals In One Week: The World Says Yes to India](https://www.ndtv.com/opinion/three-mega-deals-in-one-week-the-world-says-yes-to-india-12480997#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Kirti Azad defends vote on delimitation-linked women’s Act, questions Mahua Moitra’s conduct](https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece) — **Politics & Governance** · The Hindu
+- [Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law](https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece) — **Politics & Governance** · The Hindu
+- [President Droupadi Murmu arrives in Puducherry on two-day visit](https://www.thehindu.com/news/cities/puducherry/president-droupadi-murmu-arrives-in-puducherry-on-a-two-day-visit/article71827106.ece) — **Politics & Governance** · The Hindu
+- [President's Rule warning for Vijay govt over failure to clear Chennai encroachments](https://www.indiatoday.in/india/law-news/story/madras-high-court-questions-tamil-nadu-police-over-chennai-eviction-order-president-rule-3063652-2026-12-17?utm_source=rss) — **Politics & Governance** · India Today
+- [कनाडा से 5 और पंजाबी युवक डिपोर्ट, लॉरेंस बिश्नोई नेटवर्क से कथित कनेक्शन को लेकर जांच](https://www.aajtak.in/india/news/story/canada-deports-5-punjabi-youths-extortion-bishnoi-network-ntc-pvzs-rpti-2724686-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [रूस ने 18 हजार KM रेंज वाली परमाणु मिसाइल रेजिमेंट को कॉम्बैट ड्यूटी पर लगाया, क्या WWIII की तैयारी है?](https://www.aajtak.in/defence-news/story/russia-sarmat-missile-first-regiment-combat-duty-18000-km-range-dskc-2724669-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [खान-बच्चन परिवार का फेवरेट, एनुअल डे पर जुटा बॉलीवुड! जानें क्यों दुनिया की टॉप-10 ल‍िस्ट में शामिल है ये स्कूल](https://www.aajtak.in/education/news/story/dhirubhai-ambani-international-school-profile-annual-day-bollywood-edmm-dskc-2724666-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [Gold-Silver Cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट](https://www.aajtak.in/business/utility/story/silver-big-crash-gold-sharp-fall-18k-22k-and-24k-rates-update-tutd-dskc-2724664-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [SHOAIB AKHTAR'S SACHIN SECRET! सचिन तेंदुलकर को गाली देने की मनाही थी! शोएब अख्तर ने खोला पाकिस्तानी ड्रेसिंग रूम का राज](https://www.aajtak.in/sports/cricket/story/shoaib-akhtar-reveals-pakistan-dressing-room-secret-about-sachin-tendulkar-bmsp-dskc-2724656-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [CM Kamal Yojana: सास, बहू, ननद, बेटी... घर में 4 महिलाएं हैं तो क्या सभी को मिलेंगे 20-20 हजार रुपये?](https://www.aajtak.in/information/story/cm-kamal-yojana-saas-bahu-beti-nanad-20000-eligibility-one-family-one-rule-rttw-dskc-2724651-2026-12-18?utm_source=rss) — **India & General** · India Today
+- [Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 16 is available below Rs 48,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 pro max is now available under Rs 86,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss) — **India & General** · India Today
 - [Google Pixel 10 available under Rs 50,000, check details](https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 price drops below Rs 45,000, here how the deal works](https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss) — **India & General** · India Today
-- [Samsung Galaxy S25 gets Rs 47,000 discount, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss) — **India & General** · India Today
-- [Samsung Galaxy S25 Ultra available under Rs 62,000, details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss) — **India & General** · India Today
-- [Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore](https://www.indiatoday.in/technology/news/story/your-bank-has-new-rules-no-sms-alerts-for-upi-payments-under-rs-500-anymore-3063097-2026-12-17?utm_source=rss) — **Business & Economy** · India Today
-- ['संजय जी संघर्ष करो हम तुम्हारे साथ हैं...', निषाद आरक्षण के आंदोलन पर बोले ओमप्रकाश राजभर](https://www.aajtak.in/india/news/story/om-prakash-rajbhar-supports-sanjay-nishad-protest-demand-for-scheduled-caste-status-up-ntc-pvp-rpti-2723889-2026-12-17?utm_source=rss) — **India & General** · India Today
-- [एक किलो नमक, साबुत चना और रिफाइंड तेल... यूपी के 15 करोड़ लोगों को फ्री राशन के साथ मिलेंगी ये चीजें](https://www.aajtak.in/elections/assembly-chunav/story/uttar-pradesh-free-ration-oil-salt-chickpeas-free-ration-up-election-2027-ntc-mnrd-smsr-2723888-2026-12-17?utm_source=rss) — **India & General** · India Today
-- [IPL ऑक्शन में टैलेंट की कद्र नहीं! 537 रन, 23 विकेट लेने वाले रहे खाली हाथ, आर्यवीर सहवाग को भी लगी निराशा हाथ](https://www.aajtak.in/sports/cricket/story/ipl-2027-mini-auction-domestic-stars-atharva-taide-satyanarayana-raju-aaryavir-sehwag-go-unsold-tspoa-dskc-2723882-2026-12-17?utm_source=rss) — **Sports** · India Today
-- [पेट्रोल-डीजल में फुस, इलेक्ट्रिक में हिट, 746% बढ़ी Syros EV की बिक्री](https://www.aajtak.in/auto/news/photo/kia-syros-ev-sales-november-2026-price-features-auam-2723851-2026-12-17?utm_source=rss) — **India & General** · India Today
-- [Premanand Maharaj: पढ़ाई-लिखाई में कैसे थे प्रेमानंद महाराज? बचपन में साथ पढ़े दोस्त ने बताया](https://www.aajtak.in/religion/news/story/premanand-maharaj-education-his-childhood-friend-revealed-student-life-keli-kunj-ashram-tvisu-dskc-2723850-2026-12-17?utm_source=rss) — **India & General** · India Today
-- [Chennai motorists lost 132 hours in 2025 to traffic congestion, finds study](https://www.thehindu.com/news/cities/chennai/chennai-motorists-lost-132-hours-in-2025-to-traffic-congestion-finds-study/article71824392.ece) — **India & General** · The Hindu
-- [Shooter Arrested From Jaipur For Firing Outside Ekta Kapoor's Balaji Telefilms](https://www.ndtv.com/india-news/shooter-arrested-in-jaipur-for-firing-outside-ekta-kapoors-balaji-telefilms-12476640#publisher=newsstand) — **Culture & Society** · NDTV
-- [Trump Vetoes New Bill Requiring Release Of Epstein Files](https://www.ndtv.com/world-news/trump-vetoes-new-bill-requiring-release-of-epstein-files-12476669#publisher=newsstand) — **Politics & Governance** · NDTV
-- [John Ternus Almost Said No To Apple's Top Job, Then His Wife Stepped In](https://www.ndtv.com/business-news/john-ternus-almost-said-no-to-apples-top-job-then-his-wife-stepped-in-12476644#publisher=newsstand) — **India & General** · NDTV
-- [Fire At Building Housing Bengal Poll Body Chief's Office, Many Feared Trapped](https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand) — **India & General** · NDTV
-- [Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat, Bank Shares In Focus](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-17-december-india-eu-deal-oil-price-12475714#publisher=newsstand) — **Business & Economy** · NDTV
-- [Facebook, Instagram Roll Out Features To Limit Teen Usage](https://www.ndtv.com/world-news/facebook-instagram-roll-out-features-to-limit-teen-usage-12476596#publisher=newsstand) — **India & General** · NDTV
-- [Airport, Metro And Senior Living: How North India's Property Map Changed In 2026](https://www.ndtv.com/business-news/airport-metro-and-senior-living-how-north-india-property-map-changed-in-2026-12476583#publisher=newsstand) — **India & General** · NDTV
-- [Punjab Cop Comes Home After Duty, Finds Wife With Friend. Shoots Both](https://www.ndtv.com/ludhiana-news/punjab-cop-comes-home-after-duty-finds-wife-with-friend-shoots-both-12476042#publisher=newsstand) — **India & General** · NDTV
+- [India mine blast toll rises to 36 as search for missing workers continues](https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss) — **India & General** · BBC News India
+- [2026 Was Tough For Stocks, But These 5 Shares Delivered Up To 175% Returns](https://www.ndtv.com/business-news/share-market-today-2026-was-tough-for-stocks-but-these-5-shares-delivered-up-to-175-returns-12481496#publisher=newsstand) — **Business & Economy** · NDTV
+- [Chinese Researcher Cracks Encryption With AI, But Says "Genuinely Worried"](https://www.ndtv.com/world-news/chinese-researcher-cracks-encryption-with-ai-backs-banking-bitcoin-genuinely-worried-12481480#publisher=newsstand) — **Technology & Science** · NDTV
+- [Bengal Coal Mine Tragedy Death Count Rises To 42, Many Workers Still Trapped](https://www.ndtv.com/india-news/bengal-coal-mine-blast-tragedy-death-count-in-bengals-asansol-mine-blast-rises-to-42-many-workers-still-trapped-12481325#publisher=newsstand) — **India & General** · NDTV
+- [Woman Who Wanted To Turn Gaza Into Soccer Field Is Israel's New Defence Pick](https://www.ndtv.com/world-news/who-is-ayelet-shaked-woman-overseeing-israels-trillion-shekel-defence-budget-12481231#publisher=newsstand) — **Security & Defence** · NDTV
+- [Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat As Traders Assess High Energy Prices](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-18-december-oil-prices-12480792#publisher=newsstand) — **Business & Economy** · NDTV
+- [Telangana Gynaecologist Dies After Injecting Herself At Home](https://www.ndtv.com/telangana-news/telangana-gynaecologist-dies-after-injecting-herself-at-home-12481373#publisher=newsstand) — **Health** · NDTV
+- [6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On](https://www.ndtv.com/india-news/guru-randhawa-6-bullets-fired-at-singers-ancestral-home-in-punjabs-gurdaspur-probe-on-12481226#publisher=newsstand) — **Culture & Society** · NDTV
+- [SIR Forms With Pics, Phone Numbers Turned Into Disposable Plates, Bowls In UP](https://www.ndtv.com/india-news/sir-forms-with-pics-phone-numbers-turned-into-disposable-plates-bowls-in-uttar-pradeshs-varanasi-12481261#publisher=newsstand) — **India & General** · NDTV
+- [The AI Boom Has A New Billionaire Queen, And She's Just 39](https://www.ndtv.com/business-news/daniela-amodei-anthropic-richest-women-ai-boom-new-billionaire-queen-12481142#publisher=newsstand) — **Politics & Governance** · NDTV
 
 ## Source health
 
