@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-18T06:59:52.664389+00:00",
-  "generated_at_ist": "2026-12-18T12:29:52.664389+05:30",
+  "generated_at_utc": "2026-12-19T06:47:35.505578+00:00",
+  "generated_at_ist": "2026-12-19T12:17:35.505578+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 11 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 5 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,20 +14,18 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 13,
-    "Business & Economy": 3,
-    "Climate & Environment": 1,
-    "India & General": 14,
-    "Technology & Science": 1,
+    "Politics & Governance": 10,
+    "Business & Economy": 4,
+    "India & General": 17,
+    "Health": 2,
     "Security & Defence": 1,
-    "Health": 1,
-    "Culture & Society": 1
+    "Education": 1
   },
   "stories": [
     {
-      "id": "82c7ae8cad235404",
-      "title": "Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge",
-      "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece",
+      "id": "6c65ff205f6a870e",
+      "title": "CLAT 2027 candidates demand re-test after allegations of answer key errors",
+      "url": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -35,20 +33,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece"
+          "url": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T06:36:17+00:00",
-      "published_at_ist": "2026-12-18T12:06:17+05:30",
-      "summary": "Judge Nataraj was appointed as ASG for the Supreme Court on January 14, 2019, he was reappointed in July 2023 and is serving a third successive term running through June 2029",
+      "published_at_utc": "2026-12-19T05:27:25+00:00",
+      "published_at_ist": "2026-12-19T10:57:25+05:30",
+      "summary": "A grievance committee headed by former Supreme Court judge Justice M.R. Shah is reviewing candidate complaints regarding marks calculation and exam centre irregularities; grievance redressal portal open till December 24",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "33d650bd88d8264f",
-      "title": "Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute",
-      "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
+      "id": "1fe6779874a1452a",
+      "title": "With new lists, SP signals broader caste outreach in election-bound U.P.",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/with-new-lists-sp-signal-broader-caste-outreach-in-election-bound-up/article71832292.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -56,20 +54,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece"
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/with-new-lists-sp-signal-broader-caste-outreach-in-election-bound-up/article71832292.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T06:05:44+00:00",
-      "published_at_ist": "2026-12-18T11:35:44+05:30",
-      "summary": "The top court directed that the report of the Advocate Commissioner, who surveyed the mosque, shall be dealt with by the trial court in accordance with Order 26 Rule 10 of the Code of Civil Procedure (CPC) after giving an opportunity of hearing to all the parties to file objections",
+      "published_at_utc": "2026-12-19T04:54:28+00:00",
+      "published_at_ist": "2026-12-19T10:24:28+05:30",
+      "summary": "Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "23d683a191ba1bd2",
-      "title": "Supreme Court dismisses Pawan Khera’s plea against criminal proceedings over remarks on PM Modi",
-      "url": "https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece",
+      "id": "4dd5d6f970696ac2",
+      "title": "AIADMK will rely on its traditional strength in Perundurai, Ambasamudram to meet adversaries’ challenge",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -77,146 +75,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece"
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T05:50:48+00:00",
-      "published_at_ist": "2026-12-18T11:20:48+05:30",
-      "summary": "A Bench of Justices P.S. Narasimha and Alok Aradhe, in a judgment, directed the jurisdictional court to take up the trial and decide it within a period of eight months",
+      "published_at_utc": "2026-12-19T04:33:51+00:00",
+      "published_at_ist": "2026-12-19T10:03:51+05:30",
+      "summary": "The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "f634235d81120140",
-      "title": "Drought, deluge, and deepening debts for Andhra’s distressed farmers",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:48:39+00:00",
-      "published_at_ist": "2026-12-18T11:18:39+05:30",
-      "summary": "A weak monsoon suppressed by a strong El Niño, followed by Cyclones Arnab and Murasu, have left Andhra Pradesh’s farmers distressed. Across Rayalaseema, severe rainfall deficit has parched standing crops and forced orchard owners to sink lakhs of rupees into borewells, which remained dry. Meanwhile, along the coast and in rain-fed districts, storm-flattened paddy fields and unplanted plots have left endowment-land tenants trapped under rigid, upf",
-      "category": "Business & Economy",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "7665a61094a1bb5b",
-      "title": "4.3 magnitude earthquake hits Ladakh",
-      "url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:55:01+00:00",
-      "published_at_ist": "2026-12-18T10:25:01+05:30",
-      "summary": "Earthquake was recorded at a depth of 119 kilometres, with its epicentre located at latitude 36.043 degrees North and longitude 73.774 degrees East",
-      "category": "Climate & Environment",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "7b5a480eb26bc6e2",
-      "title": "Bengal coal mine explosion: PM Modi holds review meeting with top officials",
-      "url": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:49:17+00:00",
-      "published_at_ist": "2026-12-18T10:19:17+05:30",
-      "summary": "The Prime Minister also appreciated the prompt action taken by the State Government and the effective coordination among the agencies involved",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "f1bbd7d776851b5a",
-      "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
-      "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:35:40+00:00",
-      "published_at_ist": "2026-12-18T10:05:40+05:30",
-      "summary": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "be747d76f950a1c1",
-      "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
-      "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:30:31+00:00",
-      "published_at_ist": "2026-12-18T10:00:31+05:30",
-      "summary": "The court made the observations while hearing an appeal by an LL.M. student who had been barred from her end-semester examination at Maharashtra National Law University for falling short of the minimum attendance requirement",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "f85c73c89fcae2e9",
-      "title": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
-      "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:14:20+00:00",
-      "published_at_ist": "2026-12-18T09:44:20+05:30",
-      "summary": "The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "b84fd8f88d004b36",
-      "title": "Opinion: Opinion: Three Mega Deals In One Week: The World Says Yes to India",
-      "url": "https://www.ndtv.com/opinion/three-mega-deals-in-one-week-the-world-says-yes-to-india-12480997#publisher=newsstand",
+      "id": "7018a16e867a5130",
+      "title": "'Toll Cannot Be Taken On Broken Or Unfinished Highways': Supreme Court",
+      "url": "https://www.ndtv.com/india-news/toll-cannot-be-taken-on-broken-or-unfinished-highways-supreme-court-12485570#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -224,41 +96,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/opinion/three-mega-deals-in-one-week-the-world-says-yes-to-india-12480997#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/toll-cannot-be-taken-on-broken-or-unfinished-highways-supreme-court-12485570#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-18T03:43:04+00:00",
-      "published_at_ist": "2026-12-18T09:13:04+05:30",
-      "summary": "The European agreement alone, as the Prime Minister put it, brings together two billion people and a quarter of the world's GDP.",
+      "published_at_utc": "2026-12-19T03:28:21+00:00",
+      "published_at_ist": "2026-12-19T08:58:21+05:30",
+      "summary": "The Supreme Court bench held that NHAI is a public authority",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "916f0175e3cd3301",
-      "title": "Kirti Azad defends vote on delimitation-linked women’s Act, questions Mahua Moitra’s conduct",
-      "url": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece",
-      "source": "The Hindu",
+      "id": "01b13946c249f1be",
+      "title": "Supreme Court overturns life terms in 2000 murder case over procedural lapses",
+      "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-overturns-2000-murder-convictions-section-313-lapses-ptag-3064381-2026-12-19?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india/law-news/story/supreme-court-overturns-2000-murder-convictions-section-313-lapses-ptag-3064381-2026-12-19?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T02:10:13+00:00",
-      "published_at_ist": "2026-12-18T07:40:13+05:30",
-      "summary": "Mr. Azad also claimed that after the TMC was routed in the West Bengal elections, Ms. Moitra had questioned whether Mamata Banerjee has lost her mental balance when she appointed Kalyan Banerjee as chief whip",
+      "published_at_utc": "2026-12-18T21:05:03+00:00",
+      "published_at_ist": "2026-12-19T02:35:03+05:30",
+      "summary": "Supreme Court overturns life terms in murder case over procedural lapses",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "dc07b9667c2f15d3",
-      "title": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
-      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece",
+      "id": "2adeb9342e6a05fd",
+      "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -266,20 +138,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece"
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T05:02:44+00:00",
-      "published_at_ist": "2026-12-18T10:32:44+05:30",
-      "summary": "The Banking Corporate Governance Reforms Bill, 2026, to amend the Banking Companies Acts and the State Bank of India Act to align public sector bank governance with modern global standards has also been listed in the business",
+      "published_at_utc": "2026-12-19T06:17:18+00:00",
+      "published_at_ist": "2026-12-19T11:47:18+05:30",
+      "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
       "category": "Politics & Governance",
-      "importance_score": 2,
+      "importance_score": 3,
       "is_major": false
     },
     {
-      "id": "55491b4d3daf162d",
-      "title": "President Droupadi Murmu arrives in Puducherry on two-day visit",
-      "url": "https://www.thehindu.com/news/cities/puducherry/president-droupadi-murmu-arrives-in-puducherry-on-a-two-day-visit/article71827106.ece",
+      "id": "b2354ba4834695cd",
+      "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+      "url": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -287,161 +159,77 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/puducherry/president-droupadi-murmu-arrives-in-puducherry-on-a-two-day-visit/article71827106.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T03:40:33+00:00",
-      "published_at_ist": "2026-12-18T09:10:33+05:30",
-      "summary": "The President will inaugurate the 53rd National-level Science Exhibition (Rashtriya Bal Vaigyanik Pardarshini) 2026 at the Old Port Ground",
+      "published_at_utc": "2026-12-19T06:07:34+00:00",
+      "published_at_ist": "2026-12-19T11:37:34+05:30",
+      "summary": "Beef prices have remained high at ₹400-₹500 a kg across the State, while mutton costs around ₹1,000 a kg in central Keralam. Traders anticipate a possible rise in chicken prices owing to a demand-supply gap during the festive season",
+      "category": "Business & Economy",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "ed56d2ec7b2fee56",
+      "title": "Resolutions on trade deals, women’s reservation to be tabled at BJP national executive meet",
+      "url": "https://www.thehindu.com/news/national/resolutions-on-trade-deals-womens-reservation-to-be-tabled-at-bjp-national-executive-meet/article71831589.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/resolutions-on-trade-deals-womens-reservation-to-be-tabled-at-bjp-national-executive-meet/article71831589.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-19T04:38:03+00:00",
+      "published_at_ist": "2026-12-19T10:08:03+05:30",
+      "summary": "About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "0d3bd13ef767b144",
-      "title": "President's Rule warning for Vijay govt over failure to clear Chennai encroachments",
-      "url": "https://www.indiatoday.in/india/law-news/story/madras-high-court-questions-tamil-nadu-police-over-chennai-eviction-order-president-rule-3063652-2026-12-17?utm_source=rss",
-      "source": "India Today",
+      "id": "0387bfb9a01ef85b",
+      "title": "Nagaland expects Centre’s response on RIIN by mid-January: Minister Kenye",
+      "url": "https://www.thehindu.com/news/national/nagaland/nagaland-expects-centres-response-on-riin-by-mid-january-minister-kenye/article71833949.ece",
+      "source": "The Hindu",
       "sources": [
-        "India Today"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/madras-high-court-questions-tamil-nadu-police-over-chennai-eviction-order-president-rule-3063652-2026-12-17?utm_source=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/nagaland/nagaland-expects-centres-response-on-riin-by-mid-january-minister-kenye/article71833949.ece"
         }
       ],
-      "published_at_utc": "2026-12-17T17:33:38+00:00",
-      "published_at_ist": "2026-12-17T23:03:38+05:30",
-      "summary": "Presidents Rule warning for Vijay govt over failure to clear Chennai encroachments",
+      "published_at_utc": "2026-12-19T02:50:07+00:00",
+      "published_at_ist": "2026-12-19T08:20:07+05:30",
+      "summary": "The Minister also reiterated the State’s demand for increasing its representation in Parliament, saying the State would strongly press the Centre for additional seats",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "7c38f49a7d3f2e2a",
-      "title": "कनाडा से 5 और पंजाबी युवक डिपोर्ट, लॉरेंस बिश्नोई नेटवर्क से कथित कनेक्शन को लेकर जांच",
-      "url": "https://www.aajtak.in/india/news/story/canada-deports-5-punjabi-youths-extortion-bishnoi-network-ntc-pvzs-rpti-2724686-2026-12-18?utm_source=rss",
-      "source": "India Today",
+      "id": "7bd8d0c75bb02095",
+      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+      "source": "The Hindu",
       "sources": [
-        "India Today"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/india/news/story/canada-deports-5-punjabi-youths-extortion-bishnoi-network-ntc-pvzs-rpti-2724686-2026-12-18?utm_source=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "ff05c9e501cf39ce",
-      "title": "रूस ने 18 हजार KM रेंज वाली परमाणु मिसाइल रेजिमेंट को कॉम्बैट ड्यूटी पर लगाया, क्या WWIII की तैयारी है?",
-      "url": "https://www.aajtak.in/defence-news/story/russia-sarmat-missile-first-regiment-combat-duty-18000-km-range-dskc-2724669-2026-12-18?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/defence-news/story/russia-sarmat-missile-first-regiment-combat-duty-18000-km-range-dskc-2724669-2026-12-18?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "KM WWIII",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "5a1389556372feb3",
-      "title": "खान-बच्चन परिवार का फेवरेट, एनुअल डे पर जुटा बॉलीवुड! जानें क्यों दुनिया की टॉप-10 ल‍िस्ट में शामिल है ये स्कूल",
-      "url": "https://www.aajtak.in/education/news/story/dhirubhai-ambani-international-school-profile-annual-day-bollywood-edmm-dskc-2724666-2026-12-18?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/education/news/story/dhirubhai-ambani-international-school-profile-annual-day-bollywood-edmm-dskc-2724666-2026-12-18?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "b806c9930c6fe1de",
-      "title": "Gold-Silver Cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट",
-      "url": "https://www.aajtak.in/business/utility/story/silver-big-crash-gold-sharp-fall-18k-22k-and-24k-rates-update-tutd-dskc-2724664-2026-12-18?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/business/utility/story/silver-big-crash-gold-sharp-fall-18k-22k-and-24k-rates-update-tutd-dskc-2724664-2026-12-18?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "GoldSilver Cheaper k k k",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "db1f3820a980e57e",
-      "title": "SHOAIB AKHTAR'S SACHIN SECRET! सचिन तेंदुलकर को गाली देने की मनाही थी! शोएब अख्तर ने खोला पाकिस्तानी ड्रेसिंग रूम का राज",
-      "url": "https://www.aajtak.in/sports/cricket/story/shoaib-akhtar-reveals-pakistan-dressing-room-secret-about-sachin-tendulkar-bmsp-dskc-2724656-2026-12-18?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/sports/cricket/story/shoaib-akhtar-reveals-pakistan-dressing-room-secret-about-sachin-tendulkar-bmsp-dskc-2724656-2026-12-18?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "SHOAIB AKHTARS SACHIN SECRET",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "4e4ec59c66a2ca30",
-      "title": "CM Kamal Yojana: सास, बहू, ननद, बेटी... घर में 4 महिलाएं हैं तो क्या सभी को मिलेंगे 20-20 हजार रुपये?",
-      "url": "https://www.aajtak.in/information/story/cm-kamal-yojana-saas-bahu-beti-nanad-20000-eligibility-one-family-one-rule-rttw-dskc-2724651-2026-12-18?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/information/story/cm-kamal-yojana-saas-bahu-beti-nanad-20000-eligibility-one-family-one-rule-rttw-dskc-2724651-2026-12-18?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-18T06:57:01+00:00",
-      "published_at_ist": "2026-12-18T12:27:01+05:30",
-      "summary": "CM Kamal Yojana",
-      "category": "India & General",
-      "importance_score": 1,
+      "published_at_utc": "2026-12-19T01:13:55+00:00",
+      "published_at_ist": "2026-12-19T06:43:55+05:30",
+      "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+      "category": "Business & Economy",
+      "importance_score": 2,
       "is_major": false
     },
     {
@@ -458,8 +246,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T06:55:03+00:00",
-      "published_at_ist": "2026-12-18T12:25:03+05:30",
+      "published_at_utc": "2026-12-19T06:45:04+00:00",
+      "published_at_ist": "2026-12-19T12:15:04+05:30",
       "summary": "Samsung Galaxy S Ultra gets a massive Rs discount check deal",
       "category": "India & General",
       "importance_score": 1,
@@ -479,8 +267,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T06:55:03+00:00",
-      "published_at_ist": "2026-12-18T12:25:03+05:30",
+      "published_at_utc": "2026-12-19T06:45:04+00:00",
+      "published_at_ist": "2026-12-19T12:15:04+05:30",
       "summary": "iPhone is available below Rs check deal",
       "category": "India & General",
       "importance_score": 1,
@@ -500,8 +288,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T06:55:03+00:00",
-      "published_at_ist": "2026-12-18T12:25:03+05:30",
+      "published_at_utc": "2026-12-19T06:45:04+00:00",
+      "published_at_ist": "2026-12-19T12:15:04+05:30",
       "summary": "iPhone pro max is now available under Rs check deal",
       "category": "India & General",
       "importance_score": 1,
@@ -521,8 +309,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T06:55:03+00:00",
-      "published_at_ist": "2026-12-18T12:25:03+05:30",
+      "published_at_utc": "2026-12-19T06:45:04+00:00",
+      "published_at_ist": "2026-12-19T12:15:04+05:30",
       "summary": "Google Pixel available under Rs check details",
       "category": "India & General",
       "importance_score": 1,
@@ -542,206 +330,231 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T06:55:03+00:00",
-      "published_at_ist": "2026-12-18T12:25:03+05:30",
+      "published_at_utc": "2026-12-19T06:45:04+00:00",
+      "published_at_ist": "2026-12-19T12:15:04+05:30",
       "summary": "iPhone price drops below Rs here how the deal works",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "c32937967107ac34",
-      "title": "India mine blast toll rises to 36 as search for missing workers continues",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News India",
+      "id": "996f4f3763e56891",
+      "title": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
+      "url": "https://www.thehindu.com/news/national/telangana/archers-battle-for-medal-berths-on-day-two-of-kiyg-2026-archery-competitions-in-khammam/article71832131.ece",
+      "source": "The Hindu",
       "sources": [
-        "BBC News India"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "BBC News India",
-          "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/archers-battle-for-medal-berths-on-day-two-of-kiyg-2026-archery-competitions-in-khammam/article71832131.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T06:13:25+00:00",
-      "published_at_ist": "2026-12-18T11:43:25+05:30",
-      "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+      "published_at_utc": "2026-12-19T06:43:41+00:00",
+      "published_at_ist": "2026-12-19T12:13:41+05:30",
+      "summary": "",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "64c4049efaef12f5",
-      "title": "2026 Was Tough For Stocks, But These 5 Shares Delivered Up To 175% Returns",
-      "url": "https://www.ndtv.com/business-news/share-market-today-2026-was-tough-for-stocks-but-these-5-shares-delivered-up-to-175-returns-12481496#publisher=newsstand",
-      "source": "NDTV",
+      "id": "500b9f8a912f56d9",
+      "title": "Rohit Pawar hospitalised in Pune with fever, weakness after Nagpur protests",
+      "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalised-in-pune-with-fever-weakness-after-nagpur-protests/article71834285.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/share-market-today-2026-was-tough-for-stocks-but-these-5-shares-delivered-up-to-175-returns-12481496#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalised-in-pune-with-fever-weakness-after-nagpur-protests/article71834285.ece"
         }
       ],
-      "published_at_utc": "2026-12-18T05:51:34+00:00",
-      "published_at_ist": "2026-12-18T11:21:34+05:30",
-      "summary": "CA Anuj Jain, co-founder of Green Portfolio, picks five stocks that stood out in 2026.",
-      "category": "Business & Economy",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "2631e29df7505b53",
-      "title": "Chinese Researcher Cracks Encryption With AI, But Says \"Genuinely Worried\"",
-      "url": "https://www.ndtv.com/world-news/chinese-researcher-cracks-encryption-with-ai-backs-banking-bitcoin-genuinely-worried-12481480#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/chinese-researcher-cracks-encryption-with-ai-backs-banking-bitcoin-genuinely-worried-12481480#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:48:06+00:00",
-      "published_at_ist": "2026-12-18T11:18:06+05:30",
-      "summary": "Bitcoin has shed around 30 percent of its value as fears grow that AI could break encryption.",
-      "category": "Technology & Science",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "5f99c2a3f48b8ec8",
-      "title": "Bengal Coal Mine Tragedy Death Count Rises To 42, Many Workers Still Trapped",
-      "url": "https://www.ndtv.com/india-news/bengal-coal-mine-blast-tragedy-death-count-in-bengals-asansol-mine-blast-rises-to-42-many-workers-still-trapped-12481325#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/bengal-coal-mine-blast-tragedy-death-count-in-bengals-asansol-mine-blast-rises-to-42-many-workers-still-trapped-12481325#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:39:30+00:00",
-      "published_at_ist": "2026-12-18T11:09:30+05:30",
-      "summary": "The site of the coal mine tragedy in West Bengal",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "4ddb2fec8bb68b04",
-      "title": "Woman Who Wanted To Turn Gaza Into Soccer Field Is Israel's New Defence Pick",
-      "url": "https://www.ndtv.com/world-news/who-is-ayelet-shaked-woman-overseeing-israels-trillion-shekel-defence-budget-12481231#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/who-is-ayelet-shaked-woman-overseeing-israels-trillion-shekel-defence-budget-12481231#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:37:32+00:00",
-      "published_at_ist": "2026-12-18T11:07:32+05:30",
-      "summary": "In November 2024, Shaked was denied a visa by Australia",
-      "category": "Security & Defence",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "728b3f25c7bc18e7",
-      "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat As Traders Assess High Energy Prices",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-18-december-oil-prices-12480792#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-18-december-oil-prices-12480792#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:33:10+00:00",
-      "published_at_ist": "2026-12-18T11:03:10+05:30",
-      "summary": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
-      "category": "Business & Economy",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "72ec4e954e8fd4fe",
-      "title": "Telangana Gynaecologist Dies After Injecting Herself At Home",
-      "url": "https://www.ndtv.com/telangana-news/telangana-gynaecologist-dies-after-injecting-herself-at-home-12481373#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/telangana-news/telangana-gynaecologist-dies-after-injecting-herself-at-home-12481373#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T05:22:23+00:00",
-      "published_at_ist": "2026-12-18T10:52:23+05:30",
-      "summary": "The doctor had reportedly been experiencing depression for about a year.",
+      "published_at_utc": "2026-12-19T06:41:18+00:00",
+      "published_at_ist": "2026-12-19T12:11:18+05:30",
+      "summary": "Rohit Pawar arrived at Pune airport from Nagpur after an overnight protest around 3 a.m., and was shifted for treatment, a close aide said",
       "category": "Health",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "e890c62c44318f16",
-      "title": "6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On",
-      "url": "https://www.ndtv.com/india-news/guru-randhawa-6-bullets-fired-at-singers-ancestral-home-in-punjabs-gurdaspur-probe-on-12481226#publisher=newsstand",
-      "source": "NDTV",
+      "id": "e3febbb05d98ad6a",
+      "title": "iPhone 17 gets big price drop on Vijay Sales, details inside",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/guru-randhawa-6-bullets-fired-at-singers-ancestral-home-in-punjabs-gurdaspur-probe-on-12481226#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-18T04:57:30+00:00",
-      "published_at_ist": "2026-12-18T10:27:30+05:30",
-      "summary": "The actor-singer has been receiving threats from gangsters.",
-      "category": "Culture & Society",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "48f0bdb54f27287c",
-      "title": "SIR Forms With Pics, Phone Numbers Turned Into Disposable Plates, Bowls In UP",
-      "url": "https://www.ndtv.com/india-news/sir-forms-with-pics-phone-numbers-turned-into-disposable-plates-bowls-in-uttar-pradeshs-varanasi-12481261#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/sir-forms-with-pics-phone-numbers-turned-into-disposable-plates-bowls-in-uttar-pradeshs-varanasi-12481261#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-18T04:55:54+00:00",
-      "published_at_ist": "2026-12-18T10:25:54+05:30",
-      "summary": "The Samajwadi Party's media cell posted the video on X",
+      "published_at_utc": "2026-12-19T06:40:03+00:00",
+      "published_at_ist": "2026-12-19T12:10:03+05:30",
+      "summary": "iPhone gets big price drop on Vijay Sales details inside",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "84c23adfecadf597",
-      "title": "The AI Boom Has A New Billionaire Queen, And She's Just 39",
-      "url": "https://www.ndtv.com/business-news/daniela-amodei-anthropic-richest-women-ai-boom-new-billionaire-queen-12481142#publisher=newsstand",
+      "id": "68b3abd0aff449f5",
+      "title": "West Bengal mine blast: Rescuers reach areas where 20 workers may be trapped; 34 of 42 bodies recovered",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:15+00:00",
+      "published_at_ist": "2026-12-19T12:09:15+05:30",
+      "summary": "11 more bodies were brought to the surface during overnight operations, taking the total number of bodies recovered to 34, officials said",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "aa6d6ef7b00af2c1",
+      "title": "तमिलनाडु: जिम में ट्रेडमिल पर वर्कआउट के दौरान गिरे 44 वर्षीय डॉक्टर, अस्पताल में मृत घोषित",
+      "url": "https://www.aajtak.in/india/news/story/tamil-nadu-trichy-44-year-old-govt-vet-doctor-prasanna-collapses-on-treadmill-dies-in-gym-ntc-apdy-rptc-2725609-2026-12-19?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/india/news/story/tamil-nadu-trichy-44-year-old-govt-vet-doctor-prasanna-collapses-on-treadmill-dies-in-gym-ntc-apdy-rptc-2725609-2026-12-19?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:02+00:00",
+      "published_at_ist": "2026-12-19T12:09:02+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "eba3b354e08ef6ae",
+      "title": "31 दिसंबर तक बिजली बिल पर 20% छूट... जानिए किस तरह इसका फायदा मिलेगा",
+      "url": "https://www.aajtak.in/information/story/maharashtra-electricity-bill-20-percent-discount-abhay-yojana-december-31-rttw-dskc-2725606-2026-12-19?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/information/story/maharashtra-electricity-bill-20-percent-discount-abhay-yojana-december-31-rttw-dskc-2725606-2026-12-19?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:02+00:00",
+      "published_at_ist": "2026-12-19T12:09:02+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "d3aac714c645f4c1",
+      "title": "Team India Playing 11 Today: श्रेयस-ऋतुराज को मिलेगा मौका या ईशान पर बरकरार रहेगा भरोसा? सिराज पर सस्पेंस, अहमदाबाद में कौन अंदर, कौन बाहर",
+      "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-3rd-odi-india-playing-xi-ahmedabad-shreyas-rururaj-siraj-ishan-tspok-dskc-2725604-2026-12-19?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-3rd-odi-india-playing-xi-ahmedabad-shreyas-rururaj-siraj-ishan-tspok-dskc-2725604-2026-12-19?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:02+00:00",
+      "published_at_ist": "2026-12-19T12:09:02+05:30",
+      "summary": "Team India Playing Today",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "fca4bcfb0f709a84",
+      "title": "3 लाख से ज्यादा हो रही है कमाई! करती है ये काम लेकिन पैसे से नहीं है खुश, अब बता वजह",
+      "url": "https://www.aajtak.in/education/career/story/jyotika-singh-financial-goals-mental-pressure-monthly-income-ngix-dskc-2725603-2026-12-19?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/education/career/story/jyotika-singh-financial-goals-mental-pressure-monthly-income-ngix-dskc-2725603-2026-12-19?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/bihar/story/hajipur-triple-murder-gang-war-in-vaishali-40-empty-cartridges-recovered-lcly-strc-2725602-2026-12-19?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:02+00:00",
+      "published_at_ist": "2026-12-19T12:09:02+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "14813a9c90501309",
+      "title": "Gold Silver Price: सोने का भाव गिरा... चांदी भी हुई सस्ती, जानें 18, 22, 24 कैरेट गोल्ड का लेटेस्ट रेट",
+      "url": "https://www.aajtak.in/business/utility/photo/gold-silver-price-today-19-december-2026-mcx-rates-precious-metal-ibj-latest-prices-dpmx-2725550-2026-12-19?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/business/utility/photo/gold-silver-price-today-19-december-2026-mcx-rates-precious-metal-ibj-latest-prices-dpmx-2725550-2026-12-19?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:39:02+00:00",
+      "published_at_ist": "2026-12-19T12:09:02+05:30",
+      "summary": "Gold Silver Price",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "5f1c63330f86db27",
+      "title": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:36:39+00:00",
+      "published_at_ist": "2026-12-19T12:06:39+05:30",
+      "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
+      "category": "Business & Economy",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "063d39fbce6da245",
+      "title": "Uttar Pradesh Builders Face New Hurdle Over Unpaid Homebuyer Dues",
+      "url": "https://www.ndtv.com/business-news/no-new-projects-if-dues-not-cleared-ups-new-rules-for-defaulting-builders-12485853#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -749,13 +562,202 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/daniela-amodei-anthropic-richest-women-ai-boom-new-billionaire-queen-12481142#publisher=newsstand"
+          "url": "https://www.ndtv.com/business-news/no-new-projects-if-dues-not-cleared-ups-new-rules-for-defaulting-builders-12485853#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-18T04:22:11+00:00",
-      "published_at_ist": "2026-12-18T09:52:11+05:30",
-      "summary": "Daniela is one of Anthropic's seven co-founders alongside her brother Dario Amodei.",
+      "published_at_utc": "2026-12-19T06:06:31+00:00",
+      "published_at_ist": "2026-12-19T11:36:31+05:30",
+      "summary": "UP-RERA has outlined several ways developers can settle their liabilities.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "3329d0091ab02fd5",
+      "title": "Minor Shooter Among 3 Caught For Killing Punjab Congress Leader Kamal Kishore Sharma",
+      "url": "https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:04:04+00:00",
+      "published_at_ist": "2026-12-19T11:34:04+05:30",
+      "summary": "Chandigarh police made the breakthrough three days after Kamal Kishore Sharma, the Mohali district chief of the Congress, was shot dead in the city on Wednesday.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "069aa992acf74ad6",
+      "title": "US Company Launches 'Firing Service', CEO's Party Emoji Sparks Backlash",
+      "url": "https://www.ndtv.com/business-news/us-company-launches-firing-service-ceos-party-emoji-sparks-backlash-12486133#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/us-company-launches-firing-service-ceos-party-emoji-sparks-backlash-12486133#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T06:03:55+00:00",
+      "published_at_ist": "2026-12-19T11:33:55+05:30",
+      "summary": "As criticism mounted, Bouaziz acknowledged that the emoji was poorly chosen.",
+      "category": "Business & Economy",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f0d204d1b8533d02",
+      "title": "Terror Module Busted Near LoC In J&K, 1 Arrested, Pistol, 2 Grenades Seized",
+      "url": "https://www.ndtv.com/india-news/terror-module-busted-near-loc-in-jammu-and-kashmir-rajouri-1-arrested-pistol-2-grenades-seized-12486113#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/terror-module-busted-near-loc-in-jammu-and-kashmir-rajouri-1-arrested-pistol-2-grenades-seized-12486113#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T05:57:37+00:00",
+      "published_at_ist": "2026-12-19T11:27:37+05:30",
+      "summary": "The arrested accused was identified as Rahid Ali",
+      "category": "Security & Defence",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "a2f1d4688705dc28",
+      "title": "Babies Swapped At Birth, Bengal Mothers Discover Truth After 3 Years",
+      "url": "https://www.ndtv.com/india-news/babies-swapped-at-birth-bengal-mothers-discover-truth-after-3-years-12486060#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/babies-swapped-at-birth-bengal-mothers-discover-truth-after-3-years-12486060#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T05:40:38+00:00",
+      "published_at_ist": "2026-12-19T11:10:38+05:30",
+      "summary": "The report was submitted to the court by the West Bengal government.",
       "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "8bb578dd37c62927",
+      "title": "Woman With Mental Health Issues Slaps Cop, Creates Ruckus In Bengaluru",
+      "url": "https://www.ndtv.com/india-news/woman-with-mental-health-issues-slaps-cop-creates-ruckus-in-bengaluru-hsr-layout-12486047#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/woman-with-mental-health-issues-slaps-cop-creates-ruckus-in-bengaluru-hsr-layout-12486047#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T05:37:22+00:00",
+      "published_at_ist": "2026-12-19T11:07:22+05:30",
+      "summary": "The woman was allegedly behaving aggressively and picking fights with people on the road.",
+      "category": "Health",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9ae37120fd51eeb5",
+      "title": "Nvidia Row Divides Team Trump, He Says Differences \"Straightened Out\"",
+      "url": "https://www.ndtv.com/world-news/nvidia-row-divides-team-trump-he-says-differences-straightened-out-12485444#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/nvidia-row-divides-team-trump-he-says-differences-straightened-out-12485444#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T05:20:01+00:00",
+      "published_at_ist": "2026-12-19T10:50:01+05:30",
+      "summary": "Trump said Bessent and Lutnick were \"very different types\".",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "dccee04a3e8df69c",
+      "title": "Gujarat MLAs Have Rs 3,024 Crore In Assets, 7th Highest In India: Report",
+      "url": "https://www.ndtv.com/india-news/gujarat-mlas-have-rs-3-024-crore-in-assets-7th-highest-in-india-report-12485937#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/gujarat-mlas-have-rs-3-024-crore-in-assets-7th-highest-in-india-report-12485937#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T04:54:27+00:00",
+      "published_at_ist": "2026-12-19T10:24:27+05:30",
+      "summary": "File photo",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f707de15952e3a15",
+      "title": "Bihar Judge Defies Top Court Bail Order, Told To Pay Rs 1 Lakh From Salary",
+      "url": "https://www.ndtv.com/india-news/bihar-judge-defies-top-court-bail-order-told-to-pay-rs-1-lakh-from-salary-12485921#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/bihar-judge-defies-top-court-bail-order-told-to-pay-rs-1-lakh-from-salary-12485921#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T04:54:18+00:00",
+      "published_at_ist": "2026-12-19T10:24:18+05:30",
+      "summary": "The judicial officer had tendered an unconditional apology",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "743c1c182d7e7b2c",
+      "title": "5 Minor BTS Fans Flee Delhi To Earn Money For S Korea Trip, Found In Indore",
+      "url": "https://www.ndtv.com/india-news/5-minor-bts-fans-flee-delhi-to-earn-money-for-s-korea-trip-found-in-indore-12485600#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/5-minor-bts-fans-flee-delhi-to-earn-money-for-s-korea-trip-found-in-indore-12485600#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-19T04:52:21+00:00",
+      "published_at_ist": "2026-12-19T10:22:21+05:30",
+      "summary": "During the probe, police teams examined CCTV footage from over 150 cameras to track the girls' movements",
+      "category": "Education",
       "importance_score": 1,
       "is_major": false
     }
