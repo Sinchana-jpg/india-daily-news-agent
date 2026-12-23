@@ -1,127 +1,86 @@
 # India Daily News Brief
 
-> Published: 22 December 2026, 01:19 PM IST  
+> Published: 23 December 2026, 01:11 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **8**
+- Major stories highlighted: **3**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **India & General:** 14
+- **India & General:** 15
 - **Politics & Governance:** 12
-- **Climate & Environment:** 3
-- **Health:** 3
-- **Business & Economy:** 1
-- **Culture & Society:** 1
-- **Technology & Science:** 1
+- **Business & Economy:** 3
+- **Culture & Society:** 3
+- **Education:** 1
+- **Security & Defence:** 1
 
 ## Major stories
 
-### 1. [Supreme Court gets two new judges, reaches full sanctioned strength of 38](https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece)
+### 1. [Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll](https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 12:58 PM IST
-- **Summary:** Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India
+- **Importance score:** 5/10 (heuristic)
+- **Published:** 23 Dec 2026, 09:54 AM IST
+- **Summary:** The Opposition party also said Prime Minister Narendra Modi and Home Minister Amit Shah owe Congress Parliamentary Party chairperson Sonia Gandhi and the nation an apology
 
-### 2. [Raghav Chadha is right: I found breaking up easier than leaving an OTT app](https://www.indiatoday.in/entertainment/ott/story/ott-subscription-trap-raghav-chadha-right-standpoint-autopay-cancel-3066531-2026-12-22?utm_source=rss)
-
-- **Category:** India & General
-- **Source(s):** India Today
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 12:41 PM IST
-- **Summary:** Raghav Chadha is right I found breaking up easier than leaving an OTT app
-
-### 3. [Toxic Gases, Flooding, Blast Risk: Why Bengal Mine Rescue Is Delayed](https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-toxic-gases-flooding-blast-risk-why-bengal-mine-rescue-is-delayed-12497844#publisher=newsstand)
-
-- **Category:** Climate & Environment
-- **Source(s):** NDTV
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 12:29 PM IST
-- **Summary:** As rescue teams moved deeper into the mine, waterlogging emerged as another major obstacle.
-
-### 4. [Vijay urges Modi to withdraw National Board for Wildlife’s recommendation for Mekedatu project](https://www.thehindu.com/news/national/tamil-nadu/vijay-urges-modi-to-withdraw-national-board-for-wildlifes-recommendation-for-mekedatu-project/article71841956.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 12:10 PM IST
-- **Summary:** In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs
-
-### 5. [INCOIS identifies better ocean models for predicting cyclone intensification](https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece)
-
-- **Category:** Climate & Environment
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 12:05 PM IST
-- **Summary:** The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)
-
-### 6. [Ahead of polls, U.P. CEO gives info on ECINET that integrates 40 election-related apps](https://www.thehindu.com/news/national/uttar-pradesh/ahead-of-polls-up-ceo-gives-info-on-ecinet-that-integrates-40-election-related-apps/article71843882.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 22 Dec 2026, 10:43 AM IST
-- **Summary:** The app integrates over 40 election-related apps, which allows users to get information on poll candidates, check turnout and results, the U.P. CEO said in a statement December 21 night
-
-### 7. [Supreme Court denies 32-week abortion plea over 99% live birth chance](https://www.indiatoday.in/india/law-news/story/supreme-court-denies-32-week-abortion-plea-over-foetal-survival-chance-ptag-3066023-2026-12-21?utm_source=rss)
+### 2. [Unfazed by selection calls, Axar Patel remains India's quietly effective asset](https://www.indiatoday.in/sports/cricket/story/axar-patel-rajkot-t20i-india-vs-sri-lanka-3067104-2026-12-23?utm_source=rss)
 
 - **Category:** Politics & Governance
 - **Source(s):** India Today
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 21 Dec 2026, 08:56 PM IST
-- **Summary:** Supreme Court denies week abortion plea over live birth chance
+- **Published:** 23 Dec 2026, 07:32 AM IST
+- **Summary:** Unfazed by selection calls Axar Patel remains Indias quietly effective asset
 
-### 8. [Few incumbents survived Punjab's 2022 elections. Will 2027 be any different?](https://www.indiatoday.in/diu/story/punjab-assembly-elections-2027-aap-defections-incumbents-2022-results-3066027-2026-12-21?utm_source=rss)
+### 3. [India-Bangladesh tensions simmer as Hasina signals bid to return](https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss)
 
 - **Category:** Politics & Governance
-- **Source(s):** India Today
+- **Source(s):** BBC News India
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 21 Dec 2026, 06:29 PM IST
-- **Summary:** Few incumbents survived Punjabs elections Will be any different
+- **Published:** 23 Dec 2026, 06:48 AM IST
+- **Summary:** The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 
 ## All collected stories
 
-- [Supreme Court gets two new judges, reaches full sanctioned strength of 38](https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece) — **Politics & Governance** · The Hindu
-- [Raghav Chadha is right: I found breaking up easier than leaving an OTT app](https://www.indiatoday.in/entertainment/ott/story/ott-subscription-trap-raghav-chadha-right-standpoint-autopay-cancel-3066531-2026-12-22?utm_source=rss) — **India & General** · India Today
-- [Toxic Gases, Flooding, Blast Risk: Why Bengal Mine Rescue Is Delayed](https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-toxic-gases-flooding-blast-risk-why-bengal-mine-rescue-is-delayed-12497844#publisher=newsstand) — **Climate & Environment** · NDTV
-- [Vijay urges Modi to withdraw National Board for Wildlife’s recommendation for Mekedatu project](https://www.thehindu.com/news/national/tamil-nadu/vijay-urges-modi-to-withdraw-national-board-for-wildlifes-recommendation-for-mekedatu-project/article71841956.ece) — **Politics & Governance** · The Hindu
-- [INCOIS identifies better ocean models for predicting cyclone intensification](https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece) — **Climate & Environment** · The Hindu
-- [Ahead of polls, U.P. CEO gives info on ECINET that integrates 40 election-related apps](https://www.thehindu.com/news/national/uttar-pradesh/ahead-of-polls-up-ceo-gives-info-on-ecinet-that-integrates-40-election-related-apps/article71843882.ece) — **Politics & Governance** · The Hindu
-- [Supreme Court denies 32-week abortion plea over 99% live birth chance](https://www.indiatoday.in/india/law-news/story/supreme-court-denies-32-week-abortion-plea-over-foetal-survival-chance-ptag-3066023-2026-12-21?utm_source=rss) — **Politics & Governance** · India Today
-- [Few incumbents survived Punjab's 2022 elections. Will 2027 be any different?](https://www.indiatoday.in/diu/story/punjab-assembly-elections-2027-aap-defections-incumbents-2022-results-3066027-2026-12-21?utm_source=rss) — **Politics & Governance** · India Today
-- [Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues](https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece) — **Politics & Governance** · The Hindu
-- [Kharge, Rahul write to Modi seeking debate on tribal rights, SIR in Winter Session](https://www.thehindu.com/news/national/kharge-rahul-write-to-modi-seek-debate-in-parliament-on-tribal-unrest-sir/article71834378.ece) — **Politics & Governance** · The Hindu
-- [Stalin seeks action against those who ‘pressured’ IAS officer to settle harassment complaint against TVK MLA](https://www.thehindu.com/news/national/tamil-nadu/stalin-seeks-action-against-those-who-pressured-ias-officer-to-settle-harassment-complaint-against-tvk-mla/article71750977.ece) — **Politics & Governance** · The Hindu
-- [Parliament Winter Session 2026 LIVE Updates: Lok Sabha Adjourned Amid Opposition Protests Over Tribal Rights Issues](https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’](https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece) — **Politics & Governance** · The Hindu
-- [Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Session](https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece) — **Politics & Governance** · The Hindu
-- [IISc graduate and ISRO scientist from Bihar secures 4th rank in UPSC ESE](https://www.indiatoday.in/education-today/news/story/upsc-ese-2026-isro-scientist-annu-niraj-fourth-rank-electronics-engineering-3065988-2026-12-21?utm_source=rss) — **Technology & Science** · India Today
-- [लक्षद्वीप में हंगामा क्यों है बरपा? राशन रोकने के कांग्रेस के आरोपों से प्रशासन का इनकार](https://www.aajtak.in/india/news/story/lakshadweep-cargo-restrictions-congress-ration-supply-administration-ntc-mnrd-smsr-2727976-2026-12-22?utm_source=rss) — **India & General** · India Today
-- [Strait of Hormuz Attack: होर्मुज में LPG टैंकर पर हमला, जहाज पर सवार पांच भारतीय सुरक्षित](https://www.aajtak.in/defence-news/story/strait-of-hormuz-projectile-attack-lpg-tanker-five-indians-safe-dskc-2727975-2026-12-22?utm_source=rss) — **India & General** · India Today
-- [8th Pay Commission: कर्मचारियों की बढ़ेगी बंपर सैलरी, 1.83 या 3.83... कितना होगा फिटमेंट फैक्‍टर?](https://www.aajtak.in/business/news/story/8th-pay-commission-fitment-factor-hike-how-much-salary-increase-tutd-dskc-2727973-2026-12-22?utm_source=rss) — **India & General** · India Today
-- [TVS XL का दुश्मन ला रही HERO, लॉन्च कर सकती है दो मोपेड, पेटेंट हुआ फाइल](https://www.aajtak.in/auto/news/story/hero-mopeds-patented-india-bajaj-yulu-tvs-xl-rivals-auam-dskc-2727962-2026-12-22?utm_source=rss) — **India & General** · India Today
+- [Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll](https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece) — **Politics & Governance** · The Hindu
+- [Unfazed by selection calls, Axar Patel remains India's quietly effective asset](https://www.indiatoday.in/sports/cricket/story/axar-patel-rajkot-t20i-india-vs-sri-lanka-3067104-2026-12-23?utm_source=rss) — **Politics & Governance** · India Today
+- [India-Bangladesh tensions simmer as Hasina signals bid to return](https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss) — **Politics & Governance** · BBC News India
+- [Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session](https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece) — **Politics & Governance** · The Hindu
+- [Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM](https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece) — **Politics & Governance** · The Hindu
+- [Kiren Rijiju says Banking Reforms Bill to be referred to Standing Committee after Opposition’s demand](https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece) — **Politics & Governance** · The Hindu
+- [Parliament Winter Session 2026 LIVE Updates: Lok Sabha Question Hour Runs Smoothly For First Time In Winter Session](https://www.ndtv.com/india-news/parliament-winter-session-live-gst-bills-corporate-laws-bill-lok-sabha-rajya-sabha-lok-sabha-to-take-up-3-gst-amendment-bills-delhi-laws-bill-today-12502115#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Rs 1 To Rs 15: Raghav Chadha Flags 'Hidden Fees' By Food Delivery Apps](https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand) — **Business & Economy** · NDTV
+- [Government agrees to debate on tribal protests in Parliament](https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece) — **Politics & Governance** · The Hindu
+- [Jensen Huang Promises Reforms To Keep Track Of Nvidia AI Chips](https://www.ndtv.com/world-news/jensen-huang-promises-reforms-to-keep-track-of-nvidia-ai-chips-12501094#publisher=newsstand) — **Security & Defence** · NDTV
+- [Assam CM Himanta has broken all records of fiscal irregularities: Congress](https://www.thehindu.com/news/national/assam/assam-cm-himanta-has-broken-all-records-of-fiscal-irregularities-congress/article71845938.ece) — **Politics & Governance** · The Hindu
+- [Investment in sports is an effort towards nation-building: President Murmu](https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece) — **Politics & Governance** · The Hindu
+- [Kalyan Banerjee, Yusuf Pathan share light-hearted moment in parliament](https://www.indiatoday.in/newsmo/short-videos/kalyan-banerjee-yusuf-pathan-share-light-hearted-moment-in-parliament-3067015-2026-12-22?utm_source=rss) — **Politics & Governance** · India Today
 - [iPhone Air gets Rs 59,910 discount: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss) — **India & General** · India Today
 - [Google Pixel 11 gets a big price cut: Check the deal](https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss) — **India & General** · India Today
-- [NHRC Full Commission sets aside order on children’s participation in Christmas celebrations](https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece) — **India & General** · The Hindu
-- [Jawan killed, another injured in avalanche near LoC in J&K](https://www.thehindu.com/news/national/jammu-and-kashmir/jawan-killed-another-injured-in-avalanche-near-loc-in-jk/article71844093.ece) — **India & General** · The Hindu
-- [Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court](https://www.thehindu.com/news/national/sonia-gandhi-voter-list-case-delhi-police-submit-fir-copy-compliance-report-to-rouse-avenue-court/article71844014.ece) — **Politics & Governance** · The Hindu
-- [OpenAI Offers Select Partners Advanced AI Models Not Available To Public](https://www.ndtv.com/world-news/openai-offers-select-partners-advanced-ai-models-voyager-not-available-to-public-12497925#publisher=newsstand) — **Business & Economy** · NDTV
-- [PM Modi Inaugurates 100-Bed Eye Hospital In Varanasi](https://www.ndtv.com/india-news/pm-modi-inaugurates-100-bed-eye-hospital-in-varanasi-12497672#publisher=newsstand) — **Health** · NDTV
-- [Delhi Records 'Very Poor' Air Quality As Winter Conditions Intensify](https://www.ndtv.com/delhi-news/delhi-weather-delhi-air-pollution-delhi-records-very-poor-air-quality-as-winter-conditions-intensify-12497065#publisher=newsstand) — **Climate & Environment** · NDTV
-- [85-Year-Old Woman Donates Kidney To Son, Gives Him New Lease Of Life](https://www.ndtv.com/india-news/85-year-old-woman-donates-kidney-to-son-gives-him-new-lease-of-life-12497792#publisher=newsstand) — **Health** · NDTV
-- [Akasa Air Eyes 2030 IPO As It Prepares To Take On Aviation Giants](https://www.ndtv.com/business-news/akasa-air-eyes-2030-ipo-as-it-prepares-to-take-on-aviation-giants-12497679#publisher=newsstand) — **India & General** · NDTV
-- [Health Insurance Companies Want Your Premiums, But Will They Pay When You Need Them?](https://www.ndtv.com/business-news/health-insurance-companies-want-your-premiums-but-will-they-pay-when-you-need-them-12497650#publisher=newsstand) — **Health** · NDTV
-- [Main Accused In Firing Outside Ekta Kapoor's Office In Mumbai Arrested](https://www.ndtv.com/india-news/main-accused-in-firing-outside-ekta-kapoors-office-in-mumbai-arrested-12497677#publisher=newsstand) — **Culture & Society** · NDTV
-- [How China Can Hit Back At US Over New AI Chip Restrictions](https://www.ndtv.com/world-news/how-china-can-hit-back-at-us-over-new-ai-chip-restrictions-12497644#publisher=newsstand) — **India & General** · NDTV
-- [Hyderabad Engineer, 23, Kills Mother With Pliers Over Argument](https://www.ndtv.com/hyderabad-news/hyderabad-engineer-23-kills-mother-with-cutting-pliers-over-argument-12497592#publisher=newsstand) — **India & General** · NDTV
+- [iPhone 16 is available below Rs 48,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss) — **India & General** · India Today
+- [France Protests: फ्रांस में महंगाई के खिलाफ प्रदर्शन हिंसक, 660 से ज्यादा गिरफ्तार; क्रिसमस बाजार भी प्रभावित](https://www.aajtak.in/defence-news/photo/france-cost-of-living-protests-clashes-660-arrests-christmas-shopping-2728685-2026-12-23?utm_source=rss) — **India & General** · India Today
+- [अजमेर कोर्ट शूटआउट के शूटर्स का एनकाउंटर, पुलिस टीम पर गोली चलाकर भाग रहे थे](https://www.aajtak.in/rajasthan/story/ajmer-court-shootout-shooters-encountered-by-police-sustained-gunshot-wounds-to-leg-arrested-lcly-rpti-2728677-2026-12-23?utm_source=rss) — **India & General** · India Today
+- [मुस्लिम बहुल सीटों पर BJP का 'स्वार-टांडा' प्रयोग, शमी की RLD में एंट्री इसी रणनीति का हिस्सा?](https://www.aajtak.in/elections/assembly-chunav/story/bjp-suar-tanda-model-muslim-seats-mohammed-shami-rld-amroha-up-election-2027-ntcpkb-dskc-2728673-2026-12-23?utm_source=rss) — **India & General** · India Today
+- [प्रेमानंद महाराज के लिए भारत रत्न की मांग, फलाहारी महाराज ने PM मोदी को लिखी चिट्ठी](https://www.aajtak.in/religion/news/story/premanand-maharaj-bharat-ratna-pm-modi-dinesh-falahari-maharaj-vrindavan-keli-kunj-ashram-tvisu-dskc-2728661-2026-12-23?utm_source=rss) — **India & General** · India Today
+- [जनरेटर के धुएं में दम घुटने से 9 मजदूरों की मौत, ओडिशा में बड़ा हादसा](https://www.aajtak.in/india/news/story/odisha-kandhamal-9-workers-found-dead-generator-smoke-suffocation-cm-aid-ntc-apdy-rptc-2728649-2026-12-23?utm_source=rss) — **India & General** · India Today
+- [Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, hooch deaths](https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece) — **Politics & Governance** · The Hindu
+- [Kerala HC quashes case against Rahul Easwar over ‘offensive remarks’ on Sabarimala women entry](https://www.thehindu.com/news/national/kerala/kerala-hc-quashes-case-against-rahul-easwar-over-offensive-remarks-on-sabarimala-women-entry/article71846387.ece) — **Culture & Society** · The Hindu
+- [Three, including two minors, killed as truck collides with school bus; 16 students injured](https://www.thehindu.com/news/national/west-bengal/several-killed-truck-collides-with-school-bus-kaliganj-areain-nadia-district/article71847873.ece) — **Education** · The Hindu
+- [The long and unsavoury TANSI cases that haunted Jayalalithaa](https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece) — **India & General** · The Hindu
+- [Ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists](https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece) — **India & General** · The Hindu
+- [Former Bhutan PM Lotay Tshering Meets S Jaishankar To Discuss Bilateral Cooperation](https://www.ndtv.com/world-news/former-bhutan-pm-lotay-tshering-meets-s-jaishankar-to-discuss-bilateral-cooperation-12499686#publisher=newsstand) — **India & General** · NDTV
+- [Stock Market LIVE Updates, Sensex Today: Sensex Drops 200 Points Lower, Oil Prices Slide Marginally](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-23-december-rbi-oil-prices-12501793#publisher=newsstand) — **Business & Economy** · NDTV
+- [Delhi-NCR's 5 Most Expensive Residential Property Deals In 2026: Who Paid How Much](https://www.ndtv.com/business-news/delhi-ncr-5-most-expensive-residential-luxury-property-deals-in-2026-who-paid-how-much-12502607#publisher=newsstand) — **Culture & Society** · NDTV
+- [9 Workers Suffocate To Death After Generator Smoke Fills Odisha House](https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand) — **India & General** · NDTV
+- [Punjabi Singer-Actor Gippy Grewal's Home Being Searched By Probe Agency ED](https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand) — **Culture & Society** · NDTV
+- [Thane Police Recover Lost Bag With Saudi Riyals Worth Rs 13 Lakh](https://www.ndtv.com/cities/thane-police-recover-lost-bag-with-saudi-riyals-worth-rs-13-lakh-12502469#publisher=newsstand) — **India & General** · NDTV
+- [Australian National Wanted In Rs 239-Crore Bank Fraud Case Extradited From Philippines](https://www.ndtv.com/india-news/australian-national-rishi-levi-wanted-in-rs-239-crore-bank-fraud-case-extradited-from-philippines-12502468#publisher=newsstand) — **Business & Economy** · NDTV
 
 ## Source health
 
