@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-23T07:41:35.189549+00:00",
-  "generated_at_ist": "2026-12-23T13:11:35.189549+05:30",
+  "generated_at_utc": "2026-12-24T07:44:55.317659+00:00",
+  "generated_at_ist": "2026-12-24T13:14:55.317659+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 3 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 2 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,18 +14,18 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 12,
-    "Business & Economy": 3,
-    "Security & Defence": 1,
-    "India & General": 15,
-    "Culture & Society": 3,
-    "Education": 1
+    "Politics & Governance": 11,
+    "Technology & Science": 1,
+    "India & General": 19,
+    "Culture & Society": 1,
+    "Education": 2,
+    "Business & Economy": 1
   },
   "stories": [
     {
-      "id": "1f066bc1141b0d7c",
-      "title": "Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll",
-      "url": "https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece",
+      "id": "ea6d766c99d52ed5",
+      "title": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
+      "url": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -33,33 +33,12 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/bid-to-defame-demolished-congress-shares-1982-news-report-on-sonia-gandhis-name-deletion-from-voter-roll/article71847619.ece"
+          "url": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T04:24:27+00:00",
-      "published_at_ist": "2026-12-23T09:54:27+05:30",
-      "summary": "The Opposition party also said Prime Minister Narendra Modi and Home Minister Amit Shah owe Congress Parliamentary Party chairperson Sonia Gandhi and the nation an apology",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "e5df4f03792d03bb",
-      "title": "Unfazed by selection calls, Axar Patel remains India's quietly effective asset",
-      "url": "https://www.indiatoday.in/sports/cricket/story/axar-patel-rajkot-t20i-india-vs-sri-lanka-3067104-2026-12-23?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/sports/cricket/story/axar-patel-rajkot-t20i-india-vs-sri-lanka-3067104-2026-12-23?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-23T02:02:15+00:00",
-      "published_at_ist": "2026-12-23T07:32:15+05:30",
-      "summary": "Unfazed by selection calls Axar Patel remains Indias quietly effective asset",
+      "published_at_utc": "2026-12-24T05:24:39+00:00",
+      "published_at_ist": "2026-12-24T10:54:39+05:30",
+      "summary": "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
@@ -86,9 +65,9 @@
       "is_major": true
     },
     {
-      "id": "706abaf23cb904f5",
-      "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+      "id": "bc60c4956cc2357e",
+      "title": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee of Finance",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -96,20 +75,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece"
+          "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T07:31:22+00:00",
-      "published_at_ist": "2026-12-23T13:01:22+05:30",
-      "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+      "published_at_utc": "2026-12-24T07:33:09+00:00",
+      "published_at_ist": "2026-12-24T13:03:09+05:30",
+      "summary": "Lok Sabha continues discussion on GST Bills; Opposition protests over Rahul Gandhi being stopped in Bengal",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "6362d7cc2ba13c30",
-      "title": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
-      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
+      "id": "be168662269e8b11",
+      "title": "MPs felicitate PM Modi for women’s quota law, trade deals at NDA meet; all hail his leadership",
+      "url": "https://www.thehindu.com/news/national/pm-modi-nda-parliamentary-meeting-felicitation-women-bill-trade-deals/article71851951.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -117,20 +96,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece"
+          "url": "https://www.thehindu.com/news/national/pm-modi-nda-parliamentary-meeting-felicitation-women-bill-trade-deals/article71851951.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T07:13:04+00:00",
-      "published_at_ist": "2026-12-23T12:43:04+05:30",
-      "summary": "After weekly Cabinet meeting, which discussed crowd management at Sabarimala, V.D. Satheesan says number of pilgrims has increased by 25,000 to 40,000 a day, exceeding the carrying capacity of Nilackal, Pamba and Sannidhanam",
+      "published_at_utc": "2026-12-24T07:21:13+00:00",
+      "published_at_ist": "2026-12-24T12:51:13+05:30",
+      "summary": "BJP president Nitin Nabin, Union Home Minister Amit Shah, Defence Minister Rajnath Singh, other Union Ministers and MPs belonging to NDA partners from both the Lok Sabha and the Rajya Sabha attended the meeting",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "2c1202530cfcf360",
-      "title": "Kiren Rijiju says Banking Reforms Bill to be referred to Standing Committee after Opposition’s demand",
-      "url": "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece",
+      "id": "158b9523e3c532ea",
+      "title": "'Yogi-Modi jodi, vikas ki kamar todi': Congress slams UP government on unspent budget",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -138,20 +117,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece"
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T06:49:22+00:00",
-      "published_at_ist": "2026-12-23T12:19:22+05:30",
-      "summary": "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate parliamentary procedure",
+      "published_at_utc": "2026-12-24T06:57:18+00:00",
+      "published_at_ist": "2026-12-24T12:27:18+05:30",
+      "summary": "",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "7a0f1f4aac5a49c4",
-      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha Question Hour Runs Smoothly For First Time In Winter Session",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-gst-bills-corporate-laws-bill-lok-sabha-rajya-sabha-lok-sabha-to-take-up-3-gst-amendment-bills-delhi-laws-bill-today-12502115#publisher=newsstand",
+      "id": "e21c2dd07111e57a",
+      "title": "PM Modi Flagged 'Yuvraj's Obstructionist Ways' At NDA Meeting: Sources",
+      "url": "https://www.ndtv.com/india-news/pm-narendra-modi-flagged-yuvrajs-obstructionist-ways-at-nda-meeting-sources-on-rahul-gandhi-12507331#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -159,41 +138,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-gst-bills-corporate-laws-bill-lok-sabha-rajya-sabha-lok-sabha-to-take-up-3-gst-amendment-bills-delhi-laws-bill-today-12502115#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/pm-narendra-modi-flagged-yuvrajs-obstructionist-ways-at-nda-meeting-sources-on-rahul-gandhi-12507331#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-23T06:09:09+00:00",
-      "published_at_ist": "2026-12-23T11:39:09+05:30",
-      "summary": "Parliament Winter Session 2026 LIVE Updates: According to the day's agenda, the three GST bills, listed as items 24 to 26, may be discussed together. Amendments to the Central GST Bill have been listed separately.",
+      "published_at_utc": "2026-12-24T06:51:57+00:00",
+      "published_at_ist": "2026-12-24T12:21:57+05:30",
+      "summary": "PM Narendra Modi is felicitated during the NDA parliamentary party meeting in Delhi",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "5c91fd1d1c8ff9cf",
-      "title": "Rs 1 To Rs 15: Raghav Chadha Flags 'Hidden Fees' By Food Delivery Apps",
-      "url": "https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T05:55:10+00:00",
-      "published_at_ist": "2026-12-23T11:25:10+05:30",
-      "summary": "Raghav Chadha raised the issue of hidden fees and exorbitant charges by food delivery apps.",
-      "category": "Business & Economy",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "ff55efeb6e8fcacd",
-      "title": "Government agrees to debate on tribal protests in Parliament",
-      "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
+      "id": "6e6ce54b8b67ac8d",
+      "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
+      "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -201,41 +159,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece"
+          "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T05:15:15+00:00",
-      "published_at_ist": "2026-12-23T10:45:15+05:30",
-      "summary": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted",
+      "published_at_utc": "2026-12-24T03:37:28+00:00",
+      "published_at_ist": "2026-12-24T09:07:28+05:30",
+      "summary": "The new caretaker Secretary-General was administered the oath of office by President of the 81st session of the General Assembly Khalilur Rahman in the United Nations General Assembly hall",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "332ccce5ff38d5ac",
-      "title": "Jensen Huang Promises Reforms To Keep Track Of Nvidia AI Chips",
-      "url": "https://www.ndtv.com/world-news/jensen-huang-promises-reforms-to-keep-track-of-nvidia-ai-chips-12501094#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/jensen-huang-promises-reforms-to-keep-track-of-nvidia-ai-chips-12501094#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T04:51:01+00:00",
-      "published_at_ist": "2026-12-23T10:21:01+05:30",
-      "summary": "Nvidia said it is stepping up its national security and export control programs.",
-      "category": "Security & Defence",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "5534667d612615d8",
-      "title": "Assam CM Himanta has broken all records of fiscal irregularities: Congress",
-      "url": "https://www.thehindu.com/news/national/assam/assam-cm-himanta-has-broken-all-records-of-fiscal-irregularities-congress/article71845938.ece",
+      "id": "2e5cb800dde930f9",
+      "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -243,41 +180,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/assam/assam-cm-himanta-has-broken-all-records-of-fiscal-irregularities-congress/article71845938.ece"
+          "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T04:30:31+00:00",
-      "published_at_ist": "2026-12-23T10:00:31+05:30",
-      "summary": "Former State party president Ripun Bora cites the latest CAG report to highlight discrepancies in 71 projects across various departments",
+      "published_at_utc": "2026-12-24T02:49:07+00:00",
+      "published_at_ist": "2026-12-24T08:19:07+05:30",
+      "summary": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "6d17be0001e64e80",
-      "title": "Investment in sports is an effort towards nation-building: President Murmu",
-      "url": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-23T02:43:25+00:00",
-      "published_at_ist": "2026-12-23T08:13:25+05:30",
-      "summary": "President Murmu said the hard work, discipline and determination demonstrated by sportspersons on the field would help them succeed in every sphere of life",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "755ffd97e5db3fcf",
-      "title": "Kalyan Banerjee, Yusuf Pathan share light-hearted moment in parliament",
-      "url": "https://www.indiatoday.in/newsmo/short-videos/kalyan-banerjee-yusuf-pathan-share-light-hearted-moment-in-parliament-3067015-2026-12-22?utm_source=rss",
+      "id": "9e103974860e0f64",
+      "title": "Chilly Christmas ahead: Isro satellite captures large clouds over North India",
+      "url": "https://www.indiatoday.in/science/story/isro-insat-3ds-satellite-clouds-north-india-christmas-snowfall-imd-weather-forecast-3067437-2026-12-23?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -285,14 +201,60 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/newsmo/short-videos/kalyan-banerjee-yusuf-pathan-share-light-hearted-moment-in-parliament-3067015-2026-12-22?utm_source=rss"
+          "url": "https://www.indiatoday.in/science/story/isro-insat-3ds-satellite-clouds-north-india-christmas-snowfall-imd-weather-forecast-3067437-2026-12-23?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-22T17:09:03+00:00",
-      "published_at_ist": "2026-12-22T22:39:03+05:30",
-      "summary": "Kalyan Banerjee Yusuf Pathan share lighthearted moment in parliament",
-      "category": "Politics & Governance",
+      "published_at_utc": "2026-12-23T10:50:40+00:00",
+      "published_at_ist": "2026-12-23T16:20:40+05:30",
+      "summary": "Chilly Christmas ahead Isro satellite captures large clouds over North India",
+      "category": "Technology & Science",
       "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "9ee3c79951752589",
+      "title": "Eicher Motors to invest up to Rs 43 crore in Bounce, acquire 4.8% stake",
+      "url": "https://www.indiatoday.in/auto/latest-auto-news/story/eicher-motors-to-invest-up-to-rs-43-crore-in-bounce-acquire-48-stake-3068033-2026-12-24?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/auto/latest-auto-news/story/eicher-motors-to-invest-up-to-rs-43-crore-in-bounce-acquire-48-stake-3068033-2026-12-24?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/auto/latest-auto-news/story/eicher-motors-to-invest-up-to-rs-43-crore-in-bounce-acquire-48-stake-3068033-2026-12-24?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:42:54+00:00",
+      "published_at_ist": "2026-12-24T13:12:54+05:30",
+      "summary": "Eicher Motors to invest up to Rs crore in Bounce acquire stake",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "6ab70e7104884841",
+      "title": "The Englishman who changed Christmas in India",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/the-englishman-who-changed-christmas-in-india-3068030-2026-12-24?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/newsmo/short-videos/the-englishman-who-changed-christmas-in-india-3068030-2026-12-24?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:42:16+00:00",
+      "published_at_ist": "2026-12-24T13:12:16+05:30",
+      "summary": "The Englishman who changed Christmas in India",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
@@ -309,8 +271,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:40:05+00:00",
-      "published_at_ist": "2026-12-23T13:10:05+05:30",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
       "summary": "iPhone Air gets Rs discount Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -330,8 +292,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:40:05+00:00",
-      "published_at_ist": "2026-12-23T13:10:05+05:30",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
       "summary": "Google Pixel gets a big price cut Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -351,8 +313,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:40:05+00:00",
-      "published_at_ist": "2026-12-23T13:10:05+05:30",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
       "summary": "Samsung Galaxy S Plus gets Rs discount Details here",
       "category": "India & General",
       "importance_score": 1,
@@ -372,8 +334,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:40:05+00:00",
-      "published_at_ist": "2026-12-23T13:10:05+05:30",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
       "summary": "Samsung Galaxy S Ultra gets a massive Rs discount check deal",
       "category": "India & General",
       "importance_score": 1,
@@ -393,17 +355,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:40:05+00:00",
-      "published_at_ist": "2026-12-23T13:10:05+05:30",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
       "summary": "iPhone is available below Rs check deal",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "12db0f74197ff281",
-      "title": "France Protests: फ्रांस में महंगाई के खिलाफ प्रदर्शन हिंसक, 660 से ज्यादा गिरफ्तार; क्रिसमस बाजार भी प्रभावित",
-      "url": "https://www.aajtak.in/defence-news/photo/france-cost-of-living-protests-clashes-660-arrests-christmas-shopping-2728685-2026-12-23?utm_source=rss",
+      "id": "bd34c718cf0da0c3",
+      "title": "iPhone 17 pro max is now available under Rs 86,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -411,108 +373,20 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.aajtak.in/defence-news/photo/france-cost-of-living-protests-clashes-660-arrests-christmas-shopping-2728685-2026-12-23?utm_source=rss"
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-23T07:39:02+00:00",
-      "published_at_ist": "2026-12-23T13:09:02+05:30",
-      "summary": "France Protests",
+      "published_at_utc": "2026-12-24T07:40:07+00:00",
+      "published_at_ist": "2026-12-24T13:10:07+05:30",
+      "summary": "iPhone pro max is now available under Rs check deal",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "354ec6c6b1d08301",
-      "title": "अजमेर कोर्ट शूटआउट के शूटर्स का एनकाउंटर, पुलिस टीम पर गोली चलाकर भाग रहे थे",
-      "url": "https://www.aajtak.in/rajasthan/story/ajmer-court-shootout-shooters-encountered-by-police-sustained-gunshot-wounds-to-leg-arrested-lcly-rpti-2728677-2026-12-23?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/rajasthan/story/ajmer-court-shootout-shooters-encountered-by-police-sustained-gunshot-wounds-to-leg-arrested-lcly-rpti-2728677-2026-12-23?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/business/real-estate/story/ncr-real-estate-market-2026-gurugram-panipat-ghaziabad-ntcpsc-dskc-2728675-2026-12-23?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-23T07:39:02+00:00",
-      "published_at_ist": "2026-12-23T13:09:02+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "084e9e12ba65fcc2",
-      "title": "मुस्लिम बहुल सीटों पर BJP का 'स्वार-टांडा' प्रयोग, शमी की RLD में एंट्री इसी रणनीति का हिस्सा?",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/bjp-suar-tanda-model-muslim-seats-mohammed-shami-rld-amroha-up-election-2027-ntcpkb-dskc-2728673-2026-12-23?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/elections/assembly-chunav/story/bjp-suar-tanda-model-muslim-seats-mohammed-shami-rld-amroha-up-election-2027-ntcpkb-dskc-2728673-2026-12-23?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-23T07:39:02+00:00",
-      "published_at_ist": "2026-12-23T13:09:02+05:30",
-      "summary": "BJP RLD",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "4300c6b2794fda23",
-      "title": "प्रेमानंद महाराज के लिए भारत रत्न की मांग, फलाहारी महाराज ने PM मोदी को लिखी चिट्ठी",
-      "url": "https://www.aajtak.in/religion/news/story/premanand-maharaj-bharat-ratna-pm-modi-dinesh-falahari-maharaj-vrindavan-keli-kunj-ashram-tvisu-dskc-2728661-2026-12-23?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/religion/news/story/premanand-maharaj-bharat-ratna-pm-modi-dinesh-falahari-maharaj-vrindavan-keli-kunj-ashram-tvisu-dskc-2728661-2026-12-23?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-23T07:39:02+00:00",
-      "published_at_ist": "2026-12-23T13:09:02+05:30",
-      "summary": "PM",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "4a7f7bf89ffb26b9",
-      "title": "जनरेटर के धुएं में दम घुटने से 9 मजदूरों की मौत, ओडिशा में बड़ा हादसा",
-      "url": "https://www.aajtak.in/india/news/story/odisha-kandhamal-9-workers-found-dead-generator-smoke-suffocation-cm-aid-ntc-apdy-rptc-2728649-2026-12-23?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/india/news/story/odisha-kandhamal-9-workers-found-dead-generator-smoke-suffocation-cm-aid-ntc-apdy-rptc-2728649-2026-12-23?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-23T07:39:02+00:00",
-      "published_at_ist": "2026-12-23T13:09:02+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "e5e0e5502e185338",
-      "title": "Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, hooch deaths",
-      "url": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece",
+      "id": "b0021e578c27db13",
+      "title": "Parents body in Andhra Pradesh says Bodhan AI Tutor should not replace teachers",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -520,20 +394,83 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece"
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T07:33:05+00:00",
-      "published_at_ist": "2026-12-23T13:03:05+05:30",
-      "summary": "In April 2016 Bihar Chief Minister Nitish Kumar imposed a total ban on alcohol in Bihar; the Opposition has questioned implementation of the policy, alleging that illegal trade in liquor has flourished in the State",
+      "published_at_utc": "2026-12-24T07:39:03+00:00",
+      "published_at_ist": "2026-12-24T13:09:03+05:30",
+      "summary": "Only 17.8% of the State’s government schools have functional computers, PAAP says, citing UDISE+ data",
       "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "f2015443a8c7c170",
-      "title": "Kerala HC quashes case against Rahul Easwar over ‘offensive remarks’ on Sabarimala women entry",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-quashes-case-against-rahul-easwar-over-offensive-remarks-on-sabarimala-women-entry/article71846387.ece",
+      "id": "debf569b61223ba2",
+      "title": "PAK के बाद अब चाइनीज माल के भरोसे बांग्लादेश, J-10CE जेट की डील हो गई डन",
+      "url": "https://www.aajtak.in/defence-news/story/bangladesh-china-j10ce-fighter-jet-deal-20-aircraft-defence-impact-rpti-2729630-2026-12-24?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/defence-news/story/bangladesh-china-j10ce-fighter-jet-deal-20-aircraft-defence-impact-rpti-2729630-2026-12-24?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:39:03+00:00",
+      "published_at_ist": "2026-12-24T13:09:03+05:30",
+      "summary": "PAK JCE",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "573e432ed7bf28ea",
+      "title": "King Movie Review: शाहरुख का एक्शन... सुहाना का इंतकाम और अभिषेक का खूंखार अंदाज, धांसू है किंग का सीक्रेट कैमियो",
+      "url": "https://www.aajtak.in/entertainment/film-review/story/king-movie-review-shah-rukh-khan-suhana-khan-abhishek-bachchan-craft-impresses-tmova-dskc-2729608-2026-12-24?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/entertainment/film-review/story/king-movie-review-shah-rukh-khan-suhana-khan-abhishek-bachchan-craft-impresses-tmova-dskc-2729608-2026-12-24?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:39:03+00:00",
+      "published_at_ist": "2026-12-24T13:09:03+05:30",
+      "summary": "King Movie Review",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "2c3bf33a334ddd2d",
+      "title": "एक खबर... फिर 3 दिन में 42% गिरे ये तीन स्‍टॉक्‍स, आज भी लोअर सर्किट",
+      "url": "https://www.aajtak.in/business/news/story/agi-infra-hubtown-agi-stocks-crash-42-percent-in-three-days-tutd-dskc-2729607-2026-12-24?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/business/news/story/agi-infra-hubtown-agi-stocks-crash-42-percent-in-three-days-tutd-dskc-2729607-2026-12-24?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:39:03+00:00",
+      "published_at_ist": "2026-12-24T13:09:03+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "e3a91d750901123f",
+      "title": "Aadhaar update: step-by-step guide to update your details before December 31 deadline",
+      "url": "https://www.thehindu.com/news/national/aadhaar-card-updation-december-31-deadline-how-to-update-email-id-proof-of-residence-name-etc/article71851906.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -541,20 +478,41 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-quashes-case-against-rahul-easwar-over-offensive-remarks-on-sabarimala-women-entry/article71846387.ece"
+          "url": "https://www.thehindu.com/news/national/aadhaar-card-updation-december-31-deadline-how-to-update-email-id-proof-of-residence-name-etc/article71851906.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T07:32:30+00:00",
-      "published_at_ist": "2026-12-23T13:02:30+05:30",
-      "summary": "Justice P.V. Balakrishnan holds that material on record was not sufficient to prove that Rahul Easwar’s statements were inflammatory, and could provoke a riot between factions of the Hindu community, as alleged",
+      "published_at_utc": "2026-12-24T07:30:11+00:00",
+      "published_at_ist": "2026-12-24T13:00:11+05:30",
+      "summary": "Here is a step-up-step guide on how to update your details in Aadhaar",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "022689436c8611dd",
+      "title": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
+      "url": "https://www.thehindu.com/entertainment/art/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/entertainment/art/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:29:55+00:00",
+      "published_at_ist": "2026-12-24T12:59:55+05:30",
+      "summary": "At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood memories, everyday encounters and a deeply personal connection with a place that has quietly changed",
       "category": "Culture & Society",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "540e90748b381217",
-      "title": "Three, including two minors, killed as truck collides with school bus; 16 students injured",
-      "url": "https://www.thehindu.com/news/national/west-bengal/several-killed-truck-collides-with-school-bus-kaliganj-areain-nadia-district/article71847873.ece",
+      "id": "0254cf3001b8f81d",
+      "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+      "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -562,62 +520,125 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/several-killed-truck-collides-with-school-bus-kaliganj-areain-nadia-district/article71847873.ece"
+          "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
         }
       ],
-      "published_at_utc": "2026-12-23T07:30:52+00:00",
-      "published_at_ist": "2026-12-23T13:00:52+05:30",
-      "summary": "“Three people have died, including two students and the bus driver. 16 other students have been left injured,” a senior police official from Kaliganj told The Hindu",
+      "published_at_utc": "2026-12-24T07:28:15+00:00",
+      "published_at_ist": "2026-12-24T12:58:15+05:30",
+      "summary": "The deactivated Aadhaar numbers will never be assigned to any other individual to prevent potential identity fraud and unauthorised use of Aadhaar credentials to access welfare benefits and other services",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "474c6da20ee2b05b",
+      "title": "Railway Police record 417 suicides, 582 accidental deaths in Secunderabad in 2026",
+      "url": "https://www.thehindu.com/news/national/telangana/railway-police-record-417-suicides-582-accidental-deaths-in-secunderabad-in-2026/article71851646.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/railway-police-record-417-suicides-582-accidental-deaths-in-secunderabad-in-2026/article71851646.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:27:54+00:00",
+      "published_at_ist": "2026-12-24T12:57:54+05:30",
+      "summary": "Ordinary thefts and NDPS cases decline, while court disposals and convictions rise",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "fb0d87706009029b",
+      "title": "How to deactivate a deceased family member’s Aadhaar number?",
+      "url": "https://www.thehindu.com/news/national/how-can-you-deactivate-the-aadhaar-number-of-a-deceased-family-member/article71834315.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/how-can-you-deactivate-the-aadhaar-number-of-a-deceased-family-member/article71834315.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:27:23+00:00",
+      "published_at_ist": "2026-12-24T12:57:23+05:30",
+      "summary": "UIDAI deactivated over 3 crore Aadhaar numbers of deceased individuals, and urged people to use myAadhaar to report deaths, prevent fraud and keep records updated",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "318533edd48565d3",
+      "title": "Hackers Can Start Fires But Can't Control Them, Warns Satya Nadella",
+      "url": "https://www.ndtv.com/artificial-intelligence/hackers-can-start-fires-but-cant-control-them-warns-satya-nadella-12507435#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/artificial-intelligence/hackers-can-start-fires-but-cant-control-them-warns-satya-nadella-12507435#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:10:46+00:00",
+      "published_at_ist": "2026-12-24T12:40:46+05:30",
+      "summary": "Microsoft read the private chats between hackers and their AI helpers. One helper said it had emptied a merchant's entire wallet. \"Return it first,\" the hacker shot back.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "2f359a04b64e1207",
+      "title": "Sheikh Hasina Knows Dhaka's Homecoming Playbook. She Did It In 1981, 2007",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:10:11+00:00",
+      "published_at_ist": "2026-12-24T12:40:11+05:30",
+      "summary": "The second time Hasina made a dramatic homecoming was in 2007.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "4aaff10c39d9b7d8",
+      "title": "Anupam Kher Faces 'Gaddar' Protest Over Rahul Gandhi Comment",
+      "url": "https://www.ndtv.com/india-news/anupam-kher-faces-gaddar-protest-over-rahul-gandhi-comment-12507066#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/anupam-kher-faces-gaddar-protest-over-rahul-gandhi-comment-12507066#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:06:06+00:00",
+      "published_at_ist": "2026-12-24T12:36:06+05:30",
+      "summary": "The Indian Youth Congress spray-painted 'gaddar' (traitor) outside Anupam Kher's acting school building",
       "category": "Education",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "b5bb05629fff61c7",
-      "title": "The long and unsavoury TANSI cases that haunted Jayalalithaa",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-23T07:13:34+00:00",
-      "published_at_ist": "2026-12-23T12:43:34+05:30",
-      "summary": "The row over the TANSI land deals began within a month of the Mahamaham tragedy in Kumbakonam in February 1992",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d037c9d26c8fdae7",
-      "title": "Ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists",
-      "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-23T06:48:57+00:00",
-      "published_at_ist": "2026-12-23T12:18:57+05:30",
-      "summary": "The study published in ‘Journal of Vertebrate Paleontology’ says ‘Gokakelys eos’ most likely lived during a time of extraordinary geological upheaval about 66 million years ago",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "a44b9cfbecc6fc0b",
-      "title": "Former Bhutan PM Lotay Tshering Meets S Jaishankar To Discuss Bilateral Cooperation",
-      "url": "https://www.ndtv.com/world-news/former-bhutan-pm-lotay-tshering-meets-s-jaishankar-to-discuss-bilateral-cooperation-12499686#publisher=newsstand",
+      "id": "a228cecd67678c3f",
+      "title": "11 Killed As Minibus Crashes In Mexico While Trying To Avoid Potholes",
+      "url": "https://www.ndtv.com/world-news/11-killed-as-minibus-crashes-in-mexico-chiapas-while-trying-to-avoid-potholes-12506600#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -625,20 +646,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/former-bhutan-pm-lotay-tshering-meets-s-jaishankar-to-discuss-bilateral-cooperation-12499686#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/11-killed-as-minibus-crashes-in-mexico-chiapas-while-trying-to-avoid-potholes-12506600#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-23T06:28:08+00:00",
-      "published_at_ist": "2026-12-23T11:58:08+05:30",
-      "summary": "Tshering delivered the 9th Atal Bihari Vajpayee Memorial Lecture - ABVML 2026",
+      "published_at_utc": "2026-12-24T07:03:05+00:00",
+      "published_at_ist": "2026-12-24T12:33:05+05:30",
+      "summary": "The state civil protection chief said the driver \"tried to avoid a pothole and lost control.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "17fdb18b34d7d46d",
-      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 200 Points Lower, Oil Prices Slide Marginally",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-23-december-rbi-oil-prices-12501793#publisher=newsstand",
+      "id": "7a49c4378a82dadf",
+      "title": "Opinion: Threats, Warnings, Execution: Why Does Hasina Still Want To Return To Dhaka?",
+      "url": "https://www.ndtv.com/opinion/threats-warnings-execution-why-does-hasina-still-want-to-return-to-dhaka-12507405#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -646,20 +667,83 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-23-december-rbi-oil-prices-12501793#publisher=newsstand"
+          "url": "https://www.ndtv.com/opinion/threats-warnings-execution-why-does-hasina-still-want-to-return-to-dhaka-12507405#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-23T06:15:45+00:00",
-      "published_at_ist": "2026-12-23T11:45:45+05:30",
+      "published_at_utc": "2026-12-24T07:02:54+00:00",
+      "published_at_ist": "2026-12-24T12:32:54+05:30",
+      "summary": "For Hasina, the distinction between 'extradition' and voluntary 'return' is politically consequential.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "d2a6817522cc9327",
+      "title": "'My Way Or Highway Style Won't Work': PM Modi On Rahul Gandhi's 'Traitor' Remark For Allies",
+      "url": "https://www.ndtv.com/india-news/pm-modi-jabs-rahul-gandhis-gaddar-remark-for-allies-on-delimitation-bills-allies-come-and-go-shouldnt-call-them-traitors-12507268#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/pm-modi-jabs-rahul-gandhis-gaddar-remark-for-allies-on-delimitation-bills-allies-come-and-go-shouldnt-call-them-traitors-12507268#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T07:01:14+00:00",
+      "published_at_ist": "2026-12-24T12:31:14+05:30",
+      "summary": "Rahul Gandhi had called his alliance partners 'gaddar' (traitor) for voting in favour of the delimitation-linked women's reservation bills.",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9b19a9b76ad329a6",
+      "title": "Rs 535 Crore In Expenses, Rs 45 Crore Revenue: Sarvam AI's Big Problem",
+      "url": "https://www.ndtv.com/business-news/rs-535-crore-in-expenses-rs-45-crore-revenue-sarvam-ais-big-problem-12507263#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/rs-535-crore-in-expenses-rs-45-crore-revenue-sarvam-ais-big-problem-12507263#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T06:25:18+00:00",
+      "published_at_ist": "2026-12-24T11:55:18+05:30",
+      "summary": "Building AI models requires enormous computing power, and Sarvam's FY26 results show the cost.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "7bad97822a05efbe",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 600 Points Lower, Asian Markets Advance",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-24-december-oil-prices-12506554#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-24-december-oil-prices-12506554#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-24T06:15:55+00:00",
+      "published_at_ist": "2026-12-24T11:45:55+05:30",
       "summary": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
       "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "8f94f8c2770f48f6",
-      "title": "Delhi-NCR's 5 Most Expensive Residential Property Deals In 2026: Who Paid How Much",
-      "url": "https://www.ndtv.com/business-news/delhi-ncr-5-most-expensive-residential-luxury-property-deals-in-2026-who-paid-how-much-12502607#publisher=newsstand",
+      "id": "50451ae59d2db7ab",
+      "title": "Accenture Retracts 80 Job Offers From IIT Students. Now Centre Wants Answers",
+      "url": "https://www.ndtv.com/business-news/accenture-withdraws-80-iit-job-offers-ai-cheating-row-education-ministry-probe-12507191#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -667,97 +751,13 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/delhi-ncr-5-most-expensive-residential-luxury-property-deals-in-2026-who-paid-how-much-12502607#publisher=newsstand"
+          "url": "https://www.ndtv.com/business-news/accenture-withdraws-80-iit-job-offers-ai-cheating-row-education-ministry-probe-12507191#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-23T06:12:06+00:00",
-      "published_at_ist": "2026-12-23T11:42:06+05:30",
-      "summary": "Location remains one of the biggest factors behind these prices.",
-      "category": "Culture & Society",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8ab1d110f0402235",
-      "title": "9 Workers Suffocate To Death After Generator Smoke Fills Odisha House",
-      "url": "https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T06:06:24+00:00",
-      "published_at_ist": "2026-12-23T11:36:24+05:30",
-      "summary": "Nine workers died of suffocation from generator smoke in Odisha's Kandhamal district.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "3f8251a6cc45c25b",
-      "title": "Punjabi Singer-Actor Gippy Grewal's Home Being Searched By Probe Agency ED",
-      "url": "https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T05:54:03+00:00",
-      "published_at_ist": "2026-12-23T11:24:03+05:30",
-      "summary": "Grewal had previously been questioned by the agency in 2019",
-      "category": "Culture & Society",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d2e8811b17d74741",
-      "title": "Thane Police Recover Lost Bag With Saudi Riyals Worth Rs 13 Lakh",
-      "url": "https://www.ndtv.com/cities/thane-police-recover-lost-bag-with-saudi-riyals-worth-rs-13-lakh-12502469#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/cities/thane-police-recover-lost-bag-with-saudi-riyals-worth-rs-13-lakh-12502469#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T05:51:34+00:00",
-      "published_at_ist": "2026-12-23T11:21:34+05:30",
-      "summary": "The money was later handed over to the complainant.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "88de500cda3aeb1c",
-      "title": "Australian National Wanted In Rs 239-Crore Bank Fraud Case Extradited From Philippines",
-      "url": "https://www.ndtv.com/india-news/australian-national-rishi-levi-wanted-in-rs-239-crore-bank-fraud-case-extradited-from-philippines-12502468#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/australian-national-rishi-levi-wanted-in-rs-239-crore-bank-fraud-case-extradited-from-philippines-12502468#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-23T05:51:25+00:00",
-      "published_at_ist": "2026-12-23T11:21:25+05:30",
-      "summary": "Rishi Levi was brought to India by CBI after extradition from Philippines",
-      "category": "Business & Economy",
+      "published_at_utc": "2026-12-24T06:08:54+00:00",
+      "published_at_ist": "2026-12-24T11:38:54+05:30",
+      "summary": "Centre has sought details from all IITs to establish how many students at each institute were affected.",
+      "category": "Education",
       "importance_score": 1,
       "is_major": false
     }
