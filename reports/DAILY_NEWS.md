@@ -1,85 +1,77 @@
 # India Daily News Brief
 
-> Published: 25 December 2026, 01:26 PM IST  
+> Published: 26 December 2026, 01:10 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **3**
+- Major stories highlighted: **2**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
 - **India & General:** 21
-- **Politics & Governance:** 8
-- **Business & Economy:** 3
+- **Politics & Governance:** 10
 - **Climate & Environment:** 2
-- **Sports:** 1
+- **Education:** 1
+- **Technology & Science:** 1
 
 ## Major stories
 
-### 1. [From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026](https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece)
+### 1. [India, Nepal committed to taking ties to new heights: Modi](https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 25 Dec 2026, 10:23 AM IST
-- **Summary:** Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...
+- **Published:** 26 Dec 2026, 02:16 AM IST
+- **Summary:** The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah
 
-### 2. [4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported](https://www.thehindu.com/news/national/himachal-pradesh/himachal-kangra-earthquake-no-casualties-reported/article71855478.ece)
+### 2. [Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru](https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece)
 
-- **Category:** Climate & Environment
+- **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 25 Dec 2026, 08:14 AM IST
-- **Summary:** Tremors lasting around 10 to 15 seconds were felt in several areas of Palampur, Dharamshala; Chandigarh and parts of Punjab and Haryana, too, experienced tremors.
-
-### 3. [Magnitude 4.8 earthquake hits Himachal's Kangra](https://www.indiatoday.in/newsmo/short-videos/magnitude-48-earthquake-hits-himachals-kangra-3068507-2026-12-24?utm_source=rss)
-
-- **Category:** Climate & Environment
-- **Source(s):** India Today
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 24 Dec 2026, 11:12 PM IST
-- **Summary:** Magnitude earthquake hits Himachals Kangra
+- **Published:** 26 Dec 2026, 12:40 AM IST
+- **Summary:** The veteran leader had written several poems inside the prison, he noted.
 
 ## All collected stories
 
-- [From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026](https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece) — **Politics & Governance** · The Hindu
-- [4.8 magnitude earthquake hits Himachal's Kangra district; no casualties reported](https://www.thehindu.com/news/national/himachal-pradesh/himachal-kangra-earthquake-no-casualties-reported/article71855478.ece) — **Climate & Environment** · The Hindu
-- [Magnitude 4.8 earthquake hits Himachal's Kangra](https://www.indiatoday.in/newsmo/short-videos/magnitude-48-earthquake-hits-himachals-kangra-3068507-2026-12-24?utm_source=rss) — **Climate & Environment** · India Today
-- [Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? \| Explained](https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece) — **Politics & Governance** · The Hindu
-- [Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling](https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece) — **Politics & Governance** · The Hindu
-- [Anganwadi workers warn of shutdown in Karnataka if demands are not met](https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece) — **Business & Economy** · The Hindu
-- [Mahadev app betting case: CBI brings back key accused Anil Agrawal from Dubai](https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece) — **India & General** · The Hindu, NDTV
-- [President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary](https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece) — **Politics & Governance** · The Hindu
-- [Cabinet Okays 2 Projects Worth Rs 11,220 Crore For New Odisha Railway Lines](https://www.ndtv.com/india-news/cabinet-okays-2-projects-worth-rs-11-220-crore-for-new-odisha-railway-lines-12510989#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken](https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece) — **Politics & Governance** · The Hindu
-- [Stalin questions CM Vijay’s ‘silence’ on issues concerning rights of Tamil Nadu](https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece) — **Politics & Governance** · The Hindu
-- [Odisha govt. hails Union Cabinet’s approval of two key railway projects](https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece) — **Politics & Governance** · The Hindu
+- [India, Nepal committed to taking ties to new heights: Modi](https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece) — **Politics & Governance** · The Hindu
+- [Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru](https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece) — **Politics & Governance** · The Hindu
+- [President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children](https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece) — **Politics & Governance** · The Hindu
+- [How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? \| Explained](https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece) — **Politics & Governance** · The Hindu
+- [Congress takes organisation beyond block level in Haryana for the first time](https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece) — **Politics & Governance** · The Hindu
+- [Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz](https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece) — **Politics & Governance** · The Hindu
+- [Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan](https://www.thehindu.com/news/national/karnataka/entrepreneurs-innovators-key-to-indias-transformation-says-vice-president-cp-radhakrishnan/article71856819.ece) — **Politics & Governance** · The Hindu
+- [Pak campus protests against Asim Munir; BJP MP's decolonisation push in Parliament](https://www.indiatoday.in/programme/india-first/video/pak-campus-protests-against-asim-munir-bjp-mps-decolonisation-push-in-parliament-3068923-2026-12-25?utm_source=rss) — **Politics & Governance** · India Today
+- [Winter Wonderland: बर्फ की सफेद चादर में लिपटा श्रीनगर का दाचीगाम नेशनल पार्क, धुंध-बर्फ से जन्नत बना जंगल](https://www.aajtak.in/science/story/dachigam-national-park-srinagar-fresh-snowfall-winter-wonderland-kashmir-rpti-2731481-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [नोएडा: सुपरनोवा टावर के फ्लैट में बैठ अमेरिका के लोगों से करते थे ठगी, पुलिस भी रह गई दंग](https://www.aajtak.in/uttar-pradesh/story/noida-cyber-fraud-racket-targeting-foreign-nationals-busted-in-supernova-building-3-arrested-lcly-strc-2731479-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [उत्तराखंड में जन आशीर्वाद यात्रा की कमान अब नड्डा को, BJP कुमाऊं में भरेगी अब हुंकार, 6 जिलों का प्लान](https://www.aajtak.in/elections/assembly-chunav/story/uttarakhand-bjp-jan-ashirwad-yatra-kumaon-jp-nadda-cm-dhami-ntc-amkr-rptc-2731472-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [Earth's Seasons Out of Sync: 160 किलोमीटर दूर दो शहरों के मौसम में इतना अंतर क्यों? अंतरिक्ष से हुई नई खोज ने चौंकाया](https://www.aajtak.in/science/story/earth-seasons-out-of-sync-satellite-study-climate-change-ecosystems-dskc-2731471-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [King Maa Durga Fight Scene Controversy: हाथ में त्रिशूल, मां दुर्गा के रूप में लड़ती महिलाएं, विवादित सीन पर शाहरुख खान की 'किंग' को नोटिस, 7 दिन में देना होगा जवाब](https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-maa-durga-fight-scene-trouble-legal-notice-issued-hurts-religious-sentiments-movie-review-box-office-tmovf-dskc-2731470-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [Hyundai की सबसे सस्ती EV, टेस्टिंग में दिखी Ioniq P, बिगड़ेगा टाटा का खेल](https://www.aajtak.in/auto/news/story/hyundai-ioniq-p-electric-suv-spied-testing-tata-punch-ev-rival-auam-dskc-2731448-2026-12-26?utm_source=rss) — **India & General** · India Today
+- [Satellite captures massive river of wind invading India with rain and snow](https://www.indiatoday.in/science/story/satellite-captures-massive-river-of-wind-invading-india-with-heavy-rain-and-snow-3069031-2026-12-26?utm_source=rss) — **Climate & Environment** · India Today
 - [iPhone Air gets Rs 59,910 discount: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss) — **India & General** · India Today
 - [Google Pixel 11 gets a big price cut: Check the deal](https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 16 is available below Rs 48,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 17 pro max is now available under Rs 86,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss) — **India & General** · India Today
-- [Farmers protest private lenders over evictions amid debt crisis](https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece) — **Business & Economy** · The Hindu
-- [QR, इंटरनेट, मोबाइल बैंकिंग... BOI की कौन-कौन सी सर्विस ठप और कौन सी चालू?](https://www.aajtak.in/business/news/story/bank-of-india-cyber-attack-qr-code-fund-mobile-banking-service-stop-tutd-dskc-2730569-2026-12-25?utm_source=rss) — **India & General** · India Today
-- [राहुल गांधी के 'आई डोंट केयर' वाले बयान पर अखिलेश यादव का जवाब, बोले- मित्र वही जो कमी बता दे](https://www.aajtak.in/elections/assembly-chunav/story/akhilesh-yadav-rahul-gandhi-i-dont-care-gaddar-samajwadi-party-congress-ntc-amkr-dskc-2730560-2026-12-25?utm_source=rss) — **India & General** · India Today
-- [Pakistan Afghanistan Conflict: कैसे पाकिस्तानी आर्मी के लिए डूरंड लाइन 'अफगान जलेबी' साबित हो रहा है?](https://www.aajtak.in/defence-news/story/pakistan-afghanistan-conflict-durand-line-taliban-border-clashes-khawaja-asif-open-war-2026-dskc-2730550-2026-12-25?utm_source=rss) — **India & General** · India Today
-- [IND vs SL 3rd T20I: ईशान किशन पुणे टी20 से होंगे बाहर? प्रभस‍िमरन का होगा डेब्यू! BCCI ने दिया अपडेट](https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-3rd-t20i-ishan-kishan-injury-update-prabhsimran-singh-debut-tspok-dskc-2730548-2026-12-25?utm_source=rss) — **India & General** · India Today
-- [Mahira Khan-Ranbir Kapoor Photo LEAK: रणबीर संग होटल के बाहर दिखी-LEAK हुई फोटो, PAK एक्ट्रेस को मिली बदनामी, बोली- रोती रहती थी](https://www.aajtak.in/entertainment/bollywood-news/story/pak-actress-mahira-khan-devastated-when-photos-with-ranbir-kapoor-leaked-spotted-outside-hotel-tmova-dskc-2730547-2026-12-25?utm_source=rss) — **India & General** · India Today
-- [Here are the big stories from Karnataka today](https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71855758.ece) — **India & General** · The Hindu
-- [Beyond The Smartphones: How India's Electronics Exports Are Rising](https://www.ndtv.com/india-news/beyond-the-smartphones-how-indias-electronics-exports-are-rising-12511375#publisher=newsstand) — **India & General** · NDTV
-- [Samajwadi, Congress Face-Off Over 'Mohabbat Ki Dukaan' On UP Seat-Sharing](https://www.ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360#publisher=newsstand) — **India & General** · NDTV
-- [Air India Employee Who Killed Wife With Hammer Wanted Son, Dowry](https://www.ndtv.com/india-news/air-india-employee-nitin-agarwal-who-killed-wife-with-hammer-wanted-son-dowry-12511365#publisher=newsstand) — **India & General** · NDTV
-- [US Travellers' Christmas Ruined As 400 Flights Cancelled, 10,000 Delayed](https://www.ndtv.com/world-news/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads-12510744#publisher=newsstand) — **India & General** · NDTV
-- [Sheikh Hasina Has A Backup Plan If Sunday Homecoming Fails: What We Know](https://www.ndtv.com/world-news/sheikh-hasina-has-a-backup-plan-if-sunday-homecoming-fails-what-we-know-12511208#publisher=newsstand) — **Sports** · NDTV
-- [Opinion: 'King' Size: On Female Gaze And The Many Charms Of A Shirtless SRK](https://www.ndtv.com/opinion/king-size-on-the-charms-of-a-shirtless-srk-male-objectification-and-the-female-gaze-12511233#publisher=newsstand) — **India & General** · NDTV
-- [No QR Payments Or Mobile Banking: What's Happening At Bank Of India, SBI Life](https://www.ndtv.com/business-news/no-qr-payments-or-mobile-banking-whats-happening-at-bank-of-india-sbi-life-12511239#publisher=newsstand) — **Business & Economy** · NDTV
-- [Video: All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall](https://www.ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144#publisher=newsstand) — **India & General** · NDTV
-- [Video: Massive Fire At Srinagar's Dal Lake, Several Houseboats Destroyed](https://www.ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199#publisher=newsstand) — **India & General** · NDTV
-- [Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted](https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169#publisher=newsstand) — **India & General** · NDTV
+- [Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi](https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece) — **Politics & Governance** · The Hindu
+- [Racing horses, galloping migration \| From Jodhpur to Japan](https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece) — **Climate & Environment** · The Hindu
+- [Chandigarh Municipal poll results: BJP wins 12 wards, Congress bags eight; AAP wins one](https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece) — **India & General** · The Hindu
+- [Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi](https://www.thehindu.com/news/national/tamil-nadu/four-coimbatore-youth-drown-in-bhavani-river-near-keralams-attappadi/article71858564.ece) — **India & General** · The Hindu
+- [J.P. Nadda visits Kalighat temple ahead of Bengal BJP executive meet](https://www.thehindu.com/news/national/west-bengal/jp-nadda-visits-kalighat-temple-ahead-of-bengal-bjp-executive-meet/article71858573.ece) — **Politics & Governance** · The Hindu
+- ['Cable Theft' Leaves Delhi's New Barapullah Stretch Streetlights Non-Functional](https://www.ndtv.com/delhi-news/cable-theft-leaves-new-barapullah-stretch-in-delhi-streetlights-non-functional-12514145#publisher=newsstand) — **India & General** · NDTV
+- ['No Central Forces Soldier Killed In 2026, A First In 40 Years': Amit Shah](https://www.ndtv.com/india-news/no-central-forces-soldier-killed-in-2026-a-first-in-40-years-union-home-minister-amit-shah-12513973#publisher=newsstand) — **India & General** · NDTV
+- [Women's AI-Morphed Pics Found On Hyderabad Student's Devices, Case Filed](https://www.ndtv.com/india-news/womens-ai-morphed-pics-found-on-hyderabad-mbbs-students-devices-case-filed-12514119#publisher=newsstand) — **Education** · NDTV
+- ["Political Bluff": Bangladesh PM's Aide On Sheikh Hasina's New Return Date](https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-pm-tarique-rahmans-aide-on-awami-league-chiefs-new-return-date-political-bluff-12514077#publisher=newsstand) — **India & General** · NDTV
+- [Rajasthan Farmer Leader With 25-Paisa Bounty Arrested After 50 Days On Run](https://www.ndtv.com/india-news/rajasthan-farmer-leader-naresh-meena-with-25-paisa-bounty-arrested-after-50-days-on-run-12514067#publisher=newsstand) — **India & General** · NDTV
+- [Moving Bus Catches Fire In Rajasthan, Passengers Jump Out To Save Lives](https://www.ndtv.com/india-news/moving-bus-catches-fire-in-rajasthan-jaipur-passengers-jump-out-to-save-lives-12514048#publisher=newsstand) — **India & General** · NDTV
+- [One New Voter Every Week: PM Modi's 2029 Poll Plan For BJP Workers](https://www.ndtv.com/india-news/one-new-voter-every-week-pm-narendra-modis-2029-poll-plan-for-bjp-workers-12514013#publisher=newsstand) — **India & General** · NDTV
+- [Amit Shah Unveils Ahom Commander Lachit Borphukan's Statue In Madhya Pradesh. Why It Is Significant](https://www.ndtv.com/india-news/amit-shah-unveils-ahom-commander-lachit-borphukans-statue-at-crpr-in-madhya-pradeshs-neemuch-why-it-is-significant-12513972#publisher=newsstand) — **India & General** · NDTV
+- [Explained: Why Sheikh Hasina's Planned Return To Bangladesh Is Contentious](https://www.ndtv.com/world-news/explained-why-sheikh-hasinas-planned-return-to-bangladesh-is-contentious-12511604#publisher=newsstand) — **India & General** · NDTV
+- [Aerospace To Defence: Andhra Pradesh's Big Quantum Computing Bet](https://www.ndtv.com/business-news/aerospace-to-defence-andhra-pradeshs-big-quantum-computing-bet-12513959#publisher=newsstand) — **Technology & Science** · NDTV
+- [Chandigarh Civic Poll Results Today, All Eyes On AAP-BJP-Congress 3-Way Fight](https://www.ndtv.com/chandigarh-news/chandigarh-civic-poll-results-today-all-eyes-on-aap-bjp-congress-3-way-fight-12513867#publisher=newsstand) — **India & General** · NDTV
 
 ## Source health
 
