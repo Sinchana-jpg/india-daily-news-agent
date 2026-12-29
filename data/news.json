@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T08:40:29.963725+00:00",
-  "generated_at_ist": "2026-12-28T14:10:29.963725+05:30",
+  "generated_at_utc": "2026-12-29T08:43:13.986290+00:00",
+  "generated_at_ist": "2026-12-29T14:13:13.986290+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 7 highlighted as major.",
+  "summary": "35 stories collected from 4 sources; 2 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "NDTV",
@@ -14,122 +14,39 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 15,
-    "Climate & Environment": 1,
-    "Business & Economy": 3,
-    "India & General": 13,
-    "Security & Defence": 3
+    "Politics & Governance": 8,
+    "Technology & Science": 2,
+    "Business & Economy": 4,
+    "India & General": 18,
+    "Health": 2,
+    "Education": 1
   },
   "stories": [
     {
-      "id": "8e8bfd2f21ddec4d",
-      "title": "Bahujan Samaj Party Releases 5th List For UP Assembly Elections",
-      "url": "https://www.ndtv.com/india-news/bahujan-samaj-party-releases-5th-list-for-up-assembly-elections-12519921#publisher=newsstand",
-      "source": "NDTV",
+      "id": "503caf7ca50fbe74",
+      "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+      "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+      "source": "The Hindu",
       "sources": [
-        "NDTV"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/bahujan-samaj-party-releases-5th-list-for-up-assembly-elections-12519921#publisher=newsstand"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece"
         }
       ],
-      "published_at_utc": "2026-12-28T06:13:21+00:00",
-      "published_at_ist": "2026-12-28T11:43:21+05:30",
-      "summary": "BSP president Mayawati has announced that the party will contest the Assembly elections on its own.",
+      "published_at_utc": "2026-12-29T07:23:54+00:00",
+      "published_at_ist": "2026-12-29T12:53:54+05:30",
+      "summary": "Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament",
       "category": "Politics & Governance",
       "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "817c41d1e71a1bcb",
-      "title": "Karnataka CM seeks PM Modi’s appointment for all-party delegation on drought, invites LoP Ashok",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:10:48+00:00",
-      "published_at_ist": "2026-12-28T13:40:48+05:30",
-      "summary": "D.K. Shivakumar also drew the Prime Minister’s attention to his four earlier letters on the severe drought, written on July 14, September 10, September 23 and November 4.",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "2cb93ac8cdcffec6",
-      "title": "Sheikh Hasina denied entry into Bangladesh as she attempts to return two years after fleeing to India",
-      "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:44:39+00:00",
-      "published_at_ist": "2026-12-28T13:14:39+05:30",
-      "summary": "The former Prime Minister said she would return to New Delhi and announce a new date of return",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "0b8e5d5b5346e742",
-      "title": "Supreme Court in 2026: On finding finality in questions of urgency",
-      "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:24:35+00:00",
-      "published_at_ist": "2026-12-28T12:54:35+05:30",
-      "summary": "Disputes evoking the right to vote, be heard, transparency, and peaceful protest remain to be answered authoritatively, though the court briskly handled matters involving compliance with its orders and institutional authority",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "a9aecbf80d02b8ea",
-      "title": "Back-to-back earthquakes hit parts of Assam and Arunachal Pradesh",
-      "url": "https://www.thehindu.com/news/national/back-to-back-earthquakes-hit-parts-of-assam-and-arunachal-pradesh/article71864306.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/back-to-back-earthquakes-hit-parts-of-assam-and-arunachal-pradesh/article71864306.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:18:38+00:00",
-      "published_at_ist": "2026-12-28T12:48:38+05:30",
-      "summary": "Two tremors measuring 4.0 and 3.3 on the Richter scale recorded within 10 minutes; no immediate reports of casualties or damage",
-      "category": "Climate & Environment",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "1677527f9bd237a0",
-      "title": "What Will Sheikh Hasina Do If Stopped From Crossing Border? Her Response",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-what-will-hasina-do-if-stopped-from-crossing-border-her-response-12520296#publisher=newsstand",
+      "id": "f503bee0fb550f3e",
+      "title": "BJP's Mayor Bid Faces Congress, 2 Rebels, AAP's Challenge In Chandigarh",
+      "url": "https://www.ndtv.com/india-news/chandigarh-civic-polls-bjps-mayor-bid-faces-congress-2-rebels-aaps-challenge-in-chandigarh-12525195#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -137,20 +54,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-what-will-hasina-do-if-stopped-from-crossing-border-her-response-12520296#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/chandigarh-civic-polls-bjps-mayor-bid-faces-congress-2-rebels-aaps-challenge-in-chandigarh-12525195#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T06:54:05+00:00",
-      "published_at_ist": "2026-12-28T12:24:05+05:30",
-      "summary": "Bangladesh ex-prime minister Sheikh Hasina at the Petrapole-Benapole border",
+      "published_at_utc": "2026-12-29T07:45:59+00:00",
+      "published_at_ist": "2026-12-29T13:15:59+05:30",
+      "summary": "The Chandigarh mayoral election is now heading towards a fascinating political showdown.",
       "category": "Politics & Governance",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "3fa567e6b90b94fb",
-      "title": "PM Modi in 2026: Tested by GenZ, sealed by Delimitation",
-      "url": "https://www.thehindu.com/news/national/pm-modi-in-2026-tested-by-genz-sealed-by-delimitation/article71851474.ece",
+      "id": "fbfddd730501730d",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -158,104 +75,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-in-2026-tested-by-genz-sealed-by-delimitation/article71851474.ece"
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
         }
       ],
-      "published_at_utc": "2026-12-28T05:44:16+00:00",
-      "published_at_ist": "2026-12-28T11:14:16+05:30",
-      "summary": "From facing youth protests to laying foundation for an expanded legislature, Prime Minister Narendra Modi emerges stronger in 2026",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "781efa3d7ff2a228",
-      "title": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; highlights Modi's outreach to Scheduled Tribes communities",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:33:37+00:00",
-      "published_at_ist": "2026-12-28T14:03:37+05:30",
-      "summary": "Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+      "published_at_utc": "2026-12-29T08:40:09+00:00",
+      "published_at_ist": "2026-12-29T14:10:09+05:30",
+      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "db026b4c90edd7e8",
-      "title": "Keralam CM orders police probe into controversial social media post ‘celebrating’ TDB president Jayakumar’s passing",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-orders-police-probe-into-controversial-social-media-post-celebrating-tdb-president-jayakumars-passing/article71864446.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-orders-police-probe-into-controversial-social-media-post-celebrating-tdb-president-jayakumars-passing/article71864446.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:32:20+00:00",
-      "published_at_ist": "2026-12-28T14:02:20+05:30",
-      "summary": "Satheesan’s order comes against backdrop of Facebook post showing a video of BJP leader Sooraj Elanthoor purportedly bursting crackers after news broke that K. Jayakumar was fighting for his life at a hospital after suffering a massive heart attack at Sabarimala",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "54f515ab7ff9080e",
-      "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-      "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:28:19+00:00",
-      "published_at_ist": "2026-12-28T12:58:19+05:30",
-      "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "a6247eb1ec6f791a",
-      "title": "CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’",
-      "url": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:28:19+00:00",
-      "published_at_ist": "2026-12-28T12:58:19+05:30",
-      "summary": "CPI(M) leaders Kadakampally Surendran and V.N. Vasavan, both former Devaswom Ministers, allege that K. Jayakumar was under a lot of pressure from State govt which blamed him for the problems during Sabarimala pilgrimage. KPCC chief hits back at Left party",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "731edb8187a14814",
-      "title": "Paid but money stuck? RBI's new rules bring relief for digital payment users",
-      "url": "https://www.indiatoday.in/business/story/paid-but-money-stuck-rbis-new-rules-bring-relief-for-digital-payment-users-3069910-2026-12-28?utm_source=rss",
+      "id": "2b5b1ed953b404b4",
+      "title": "Isro completes environmental tests of Gaganyaan's crew module, preps for launch",
+      "url": "https://www.indiatoday.in/science/story/isro-completes-environmental-tests-of-gaganyaans-crew-module-preps-for-launch-3070701-2026-12-29?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -263,20 +96,66 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/paid-but-money-stuck-rbis-new-rules-bring-relief-for-digital-payment-users-3069910-2026-12-28?utm_source=rss"
+          "url": "https://www.indiatoday.in/science/story/isro-completes-environmental-tests-of-gaganyaans-crew-module-preps-for-launch-3070701-2026-12-29?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/science/story/isro-completes-environmental-tests-of-gaganyaans-crew-module-preps-for-launch-3070701-2026-12-29?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T07:25:56+00:00",
-      "published_at_ist": "2026-12-28T12:55:56+05:30",
-      "summary": "Paid but money stuck RBIs new rules bring relief for digital payment users",
+      "published_at_utc": "2026-12-29T08:17:08+00:00",
+      "published_at_ist": "2026-12-29T13:47:08+05:30",
+      "summary": "Isro completes environmental tests of Gaganyaans crew module preps for launch",
+      "category": "Technology & Science",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "2f964525d6831561",
+      "title": "Ministry cold to AIFF proposal for grant of sports passport to OCI and PIO card-holders",
+      "url": "https://www.thehindu.com/news/national/ministry-cold-to-aiff-proposal-for-grant-of-sports-passport-to-oci-and-pio-card-holders/article71867899.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/ministry-cold-to-aiff-proposal-for-grant-of-sports-passport-to-oci-and-pio-card-holders/article71867899.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:58:52+00:00",
+      "published_at_ist": "2026-12-29T13:28:52+05:30",
+      "summary": "The issue of OCIs and PIOs being granted a special Sports Passport has been floated several times with AIFF President and NCP leader Praful Patel stating that the government is ‘actively thinking’ about the idea",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "349f2cc6cb87de40",
+      "title": "Budget 2027: Will crypto investors get relief on 30% tax and 1% TDS?",
+      "url": "https://www.indiatoday.in/business/budget/story/budget-2027-will-crypto-investors-get-relief-on-30-tax-and-1-tds-3070665-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/business/budget/story/budget-2027-will-crypto-investors-get-relief-on-30-tax-and-1-tds-3070665-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:42:15+00:00",
+      "published_at_ist": "2026-12-29T13:12:15+05:30",
+      "summary": "Budget Will crypto investors get relief on tax and TDS",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "2dd798d311f04844",
-      "title": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen by Sri Lankan courts",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+      "id": "483936a823b84329",
+      "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -284,20 +163,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece"
         }
       ],
-      "published_at_utc": "2026-12-28T07:14:33+00:00",
-      "published_at_ist": "2026-12-28T12:44:33+05:30",
-      "summary": "The Standing Committee on External Affairs urged the MEA to negotiate with Sri Lanka to keep sentences to a minimum and avoid confiscating fishing vessels, calling it a humanitarian and livelihood issue",
+      "published_at_utc": "2026-12-29T07:24:16+00:00",
+      "published_at_ist": "2026-12-29T12:54:16+05:30",
+      "summary": "A large number of people from different walks of life, Ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public, gathered at Jayakumar’s residence and at crematorium to pay their last respects",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "a880ba58d0ed188e",
-      "title": "Parliament Winter Session 2026 LIVE Updates: Lok Sabha To Debate Tribal Rights Today Amid Government-Opposition Face-Off",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand",
+      "id": "9daed293f09541a0",
+      "title": "Parliament Winter Session 2026 LIVE: \"House Runs By Rules\": Lok Sabha Speaker On Opposition's Mic-Off Allegations",
+      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -305,203 +184,14 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-resume-today-lok-sabha-to-debate-tribal-rights-today-amid-government-opposition-12519941#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T05:43:52+00:00",
-      "published_at_ist": "2026-12-28T11:13:52+05:30",
-      "summary": "The House is scheduled to convene at 11:00 am, with a short-duration discussion on \"Ensuring Dignity, Opportunities and Inclusive Development of Tribals - Journey Towards Viksit Bharat\" listed as the main business.",
+      "published_at_utc": "2026-12-29T07:20:00+00:00",
+      "published_at_ist": "2026-12-29T12:50:00+05:30",
+      "summary": "Parliament Winter Session 2026 LIVE Updates: The Lok Sabha is also scheduled to take up three Bills for consideration and passage on Tuesday: the National Anti-Doping (Amendment) Bill, 2026, the Railways (Amendment) Bill, 2026, and the Tobacco Board (Amendment) Bill, 2026.",
       "category": "Politics & Governance",
       "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "5a6437bce5e49ba3",
-      "title": "Veteran Malayalam film producer Siyad Koker dies",
-      "url": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T05:30:34+00:00",
-      "published_at_ist": "2026-12-28T11:00:34+05:30",
-      "summary": "Koker produced several popular family entertainers and blockbusters and also served as president of Kerala Film Chamber of Commerce and Kerala Film Producers Association",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "871f02c6d60e11a2",
-      "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-28T03:45:43+00:00",
-      "published_at_ist": "2026-12-28T09:15:43+05:30",
-      "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "819d579019a8315e",
-      "title": "Punjab and Haryana HC cancels parole order allowing Amritpal to attend Parliament",
-      "url": "https://www.indiatoday.in/india/law-news/story/amritpal-singh-parole-cancelled-punjab-and-haryana-high-court-sets-aside-order-allowing-jailed-mp-to-attend-parliament-winter-session-3069747-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/india/law-news/story/amritpal-singh-parole-cancelled-punjab-and-haryana-high-court-sets-aside-order-allowing-jailed-mp-to-attend-parliament-winter-session-3069747-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-27T22:21:13+00:00",
-      "published_at_ist": "2026-12-28T03:51:13+05:30",
-      "summary": "Punjab and Haryana HC cancels parole order allowing Amritpal to attend Parliament",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "b931f70213a93a9f",
-      "title": "US Airstrike on Cuba: क्यूबा पर F-35 से हमला- कितना खतरनाक है अमेरिका का स्टेल्थ फाइटर, कौन-कौन से हथियार ले जा सकता है?",
-      "url": "https://www.aajtak.in/defence-news/story/us-f35-fighter-jet-cuba-havana-strike-weapons-specifications-dskc-2733083-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/defence-news/story/us-f35-fighter-jet-cuba-havana-strike-weapons-specifications-dskc-2733083-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "US Airstrike on Cuba F",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "9419763cfb40c39f",
-      "title": "मुंबई में मरीन ड्राइव से 'गायब' हुआ समुद्र का पानी? वायरल VIDEO ने डराया",
-      "url": "https://www.aajtak.in/trending/story/mumbai-marine-drive-sea-water-low-tide-viral-video-tstf-dskc-2733082-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/trending/story/mumbai-marine-drive-sea-water-low-tide-viral-video-tstf-dskc-2733082-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "VIDEO",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "19113773430131ba",
-      "title": "6 दिन बाद भी अखिलेश के जवाब का कांग्रेस को इंतजार, प्रियंका गांधी बोलीं- बात बनी या बढ़ी, उनसे पूछिए",
-      "url": "https://www.aajtak.in/elections/assembly-chunav/story/priyanka-gandhi-sp-congress-alliance-akhilesh-yadav-seat-sharing-up-2027-ntcpkb-rpti-2733081-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/elections/assembly-chunav/story/priyanka-gandhi-sp-congress-alliance-akhilesh-yadav-seat-sharing-up-2027-ntcpkb-rpti-2733081-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "2c164fd33b95b0b6",
-      "title": "Tina Ambani Emotional: अंबानी परिवार की नींव थे धीरूभाई अंबानी! 'पप्पा' को यादकर भावुक हुईं बहू टीना, बोलीं- काश, आज होते...",
-      "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/tina-ambani-got-emotional-recalls-father-in-law-dhirubhai-ambani-shared-family-unseen-photos-tmova-2733080-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/tina-ambani-got-emotional-recalls-father-in-law-dhirubhai-ambani-shared-family-unseen-photos-tmova-2733080-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "Tina Ambani Emotional",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "6bd1dda480d0813e",
-      "title": "फ्लोरिडा से 170 KM दूर है हवाना पोर्ट, क्यों है क्यूबा की सबसे अहम सैन्य ताकत?",
-      "url": "https://www.aajtak.in/world/story/cuba-attacked-by-america-missile-military-facility-and-naval-shipyard-port-of-havana-ntcppl-dskc-2733071-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/world/story/cuba-attacked-by-america-missile-military-facility-and-naval-shipyard-port-of-havana-ntcppl-dskc-2733071-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "KM",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "348ada65a71b2668",
-      "title": "काटने वाला सांप जहरीला है या नहीं, एक टेस्ट से चल जाएगा पता, भारत के वैज्ञानिक बना रहे रैपिड टेस्ट किट",
-      "url": "https://www.aajtak.in/health/story/gujarat-scientists-develop-rapid-snake-bite-detection-kit-for-accurate-treatment-tvisa-dskc-2733064-2026-12-28?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/health/story/gujarat-scientists-develop-rapid-snake-bite-detection-kit-for-accurate-treatment-tvisa-dskc-2733064-2026-12-28?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-28T08:39:02+00:00",
-      "published_at_ist": "2026-12-28T14:09:02+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
       "is_major": false
     },
     {
@@ -518,8 +208,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T08:35:04+00:00",
-      "published_at_ist": "2026-12-28T14:05:04+05:30",
+      "published_at_utc": "2026-12-29T08:40:07+00:00",
+      "published_at_ist": "2026-12-29T14:10:07+05:30",
       "summary": "iPhone Air gets Rs discount Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -539,8 +229,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T08:35:04+00:00",
-      "published_at_ist": "2026-12-28T14:05:04+05:30",
+      "published_at_utc": "2026-12-29T08:40:07+00:00",
+      "published_at_ist": "2026-12-29T14:10:07+05:30",
       "summary": "Google Pixel gets a big price cut Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -560,8 +250,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T08:35:04+00:00",
-      "published_at_ist": "2026-12-28T14:05:04+05:30",
+      "published_at_utc": "2026-12-29T08:40:07+00:00",
+      "published_at_ist": "2026-12-29T14:10:07+05:30",
       "summary": "Samsung Galaxy S Plus gets Rs discount Details here",
       "category": "India & General",
       "importance_score": 1,
@@ -581,80 +271,168 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T08:35:04+00:00",
-      "published_at_ist": "2026-12-28T14:05:04+05:30",
+      "published_at_utc": "2026-12-29T08:40:07+00:00",
+      "published_at_ist": "2026-12-29T14:10:07+05:30",
       "summary": "Samsung Galaxy S Ultra gets a massive Rs discount check deal",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "055207ed7c5e90f7",
-      "title": "Sheikh Hasina Return Live Updates: \"Will Again Try To Go Back To My Country\": Sheikh Hasina To Stay In India",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand",
-      "source": "NDTV",
+      "id": "c18bb1f8b74deda3",
+      "title": "iPhone 16 is available below Rs 48,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T07:14:20+00:00",
-      "published_at_ist": "2026-12-28T12:44:20+05:30",
-      "summary": "Sheikh Hasina Return Live: Hasina told her supporters to gather near the Petrapole-Benapole border",
-      "category": "Security & Defence",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "8c19a251071fbebd",
-      "title": "Trump Called Iran War Success, But Secret US Report Reveals Military Failures",
-      "url": "https://www.ndtv.com/world-news/us-iran-war-us-president-donald-trump-called-iran-war-success-but-secret-us-report-reveals-military-failures-12520269#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/us-iran-war-us-president-donald-trump-called-iran-war-success-but-secret-us-report-reveals-military-failures-12520269#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:07:34+00:00",
-      "published_at_ist": "2026-12-28T12:37:34+05:30",
-      "summary": "The US and Israel launched the war against Iran on February 28.",
-      "category": "Security & Defence",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "295f32bbca34e841",
-      "title": "OpenAI Planning Retail Stores To Sell Its Mystery AI Device? What We Know",
-      "url": "https://www.ndtv.com/world-news/sam-altmans-openai-planning-retail-stores-to-sell-its-mystery-ai-device-what-we-know-12520293#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sam-altmans-openai-planning-retail-stores-to-sell-its-mystery-ai-device-what-we-know-12520293#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-28T07:06:42+00:00",
-      "published_at_ist": "2026-12-28T12:36:42+05:30",
-      "summary": "The AI giant is looking for a \"visual merchant\" position in San Francisco",
+      "published_at_utc": "2026-12-29T08:40:07+00:00",
+      "published_at_ist": "2026-12-29T14:10:07+05:30",
+      "summary": "iPhone is available below Rs check deal",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "736f813b5cefdcda",
-      "title": "Banks Hit By Cyberattacks: Why Countries Want People To Stock Cash, Food",
-      "url": "https://www.ndtv.com/business-news/bank-cyberattacks-countries-warm-people-cash-at-home-digital-payments-safety-12520339#publisher=newsstand",
+      "id": "d3f2700cef1e4726",
+      "title": "'मैंने तो पांच बच्चे पैदा किए, तुमको अब याद आ रहा है...', राज्यसभा में खड़गे का तंज",
+      "url": "https://www.aajtak.in/india/news/story/mallikarjun-kharge-criticizes-central-government-on-tribal-rights-and-development-in-rajya-sabha-ntc-pvp-dskc-2733861-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/india/news/story/mallikarjun-kharge-criticizes-central-government-on-tribal-rights-and-development-in-rajya-sabha-ntc-pvp-dskc-2733861-2026-12-29?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/india/news/story/bangladesh-indian-envoy-summons-breakfast-meeting-confusion-sheikh-hasina-return-ntc-mnrd-smsr-2733815-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:39:03+00:00",
+      "published_at_ist": "2026-12-29T14:09:03+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "d44aec141ed3173c",
+      "title": "बॉयफ्रेंड ने शादी से मना किया तो टावर पर चढ़ी GF, फेंके वॉट्सऐप चैट्स के प्रिंट आउट! Video",
+      "url": "https://www.aajtak.in/trending/story/up-kushinagar-girl-climbs-mobile-tower-after-boyfriend-refuses-marriage-viral-video-tstsd-dskc-2733858-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/trending/story/up-kushinagar-girl-climbs-mobile-tower-after-boyfriend-refuses-marriage-viral-video-tstsd-dskc-2733858-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:39:03+00:00",
+      "published_at_ist": "2026-12-29T14:09:03+05:30",
+      "summary": "GF Video",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "d645e7871c75a12f",
+      "title": "AI की पढ़ाई में कौन है देश का 'बॉस'? IIRF की रैंकिंग में टॉप पर हैं भारत के ये 10 संस्थान, दे रहे हैं बेस्ट नॉलेज",
+      "url": "https://www.aajtak.in/education/news/story/iirf-ai-institutions-ranking-2026-iit-kharagpur-top-ten-india-edmm-dskc-2733856-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/education/news/story/iirf-ai-institutions-ranking-2026-iit-kharagpur-top-ten-india-edmm-dskc-2733856-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:39:03+00:00",
+      "published_at_ist": "2026-12-29T14:09:03+05:30",
+      "summary": "AI IIRF",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "71b2e47d03a51559",
+      "title": "पहाड़ी से फिसली Scorpio-N, अचानक खाई में गिरी... ऐसे बर्फ बन जाती है जानलेवा",
+      "url": "https://www.aajtak.in/auto/news/story/mahindra-scorpio-falls-off-cliff-himachal-pradesh-hill-driving-safety-tips-auam-dskc-2733852-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/auto/news/story/mahindra-scorpio-falls-off-cliff-himachal-pradesh-hill-driving-safety-tips-auam-dskc-2733852-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:39:03+00:00",
+      "published_at_ist": "2026-12-29T14:09:03+05:30",
+      "summary": "ScorpioN",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "c3c4b4ab5e25ad3b",
+      "title": "लगातार हार से टूटा PAK फैन्स का दिल! अब भारत के खिलाफ मैच नहीं देखते पाकिस्तानी? वसीम अकरम का कबूलनामा",
+      "url": "https://www.aajtak.in/sports/cricket/story/pakistan-fans-avoid-watching-india-matches-as-defeats-ruin-their-mood-said-wasim-akram-aksp-dskc-2733846-2026-12-29?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.aajtak.in/sports/cricket/story/pakistan-fans-avoid-watching-india-matches-as-defeats-ruin-their-mood-said-wasim-akram-aksp-dskc-2733846-2026-12-29?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:39:03+00:00",
+      "published_at_ist": "2026-12-29T14:09:03+05:30",
+      "summary": "PAK",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "8efed00dd6183257",
+      "title": "Telangana makes it through 14 days without any Nipah cases",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:38:51+00:00",
+      "published_at_ist": "2026-12-29T14:08:51+05:30",
+      "summary": "The seventh & last positive test result was reported on December 12. Contacts will be allowed to step out only after 21-day quarantine as the incubation period in a few cases can be up to 21 days, said Telangana Health Department",
+      "category": "Health",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "275496f032ef2fc3",
+      "title": "Fidel Castro's Lover Brought Poison Pills To Kill Him. He Handed Her His Gun",
+      "url": "https://www.ndtv.com/world-news/poison-pills-and-cold-cream-when-us-tried-to-kill-fidel-castro-using-his-ex-12525254#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -662,20 +440,83 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/bank-cyberattacks-countries-warm-people-cash-at-home-digital-payments-safety-12520339#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/poison-pills-and-cold-cream-when-us-tried-to-kill-fidel-castro-using-his-ex-12525254#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T07:05:16+00:00",
-      "published_at_ist": "2026-12-28T12:35:16+05:30",
-      "summary": "Cyberattacks have prompted several banks to temporarily restrict digital services as a precaution.",
+      "published_at_utc": "2026-12-29T08:28:26+00:00",
+      "published_at_ist": "2026-12-29T13:58:26+05:30",
+      "summary": "But according to Lorenz, Castro's unsympathetic reaction turned her against him.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "a5e93bd8df45a7fd",
+      "title": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage",
+      "url": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:15:06+00:00",
+      "published_at_ist": "2026-12-29T13:45:06+05:30",
+      "summary": "",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "41cc830f6553e5f5",
+      "title": "Telangana 2026 | State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:14:12+00:00",
+      "published_at_ist": "2026-12-29T13:44:12+05:30",
+      "summary": "Murders decline by 8.1%, but rape, kidnapping, crimes against women and NDPS cases increase; cyber fraud losses fall as Telangana Police report higher recoveries and refunds",
+      "category": "Technology & Science",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "5971849094c675ed",
+      "title": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody",
+      "url": "https://www.ndtv.com/india-news/burger-sanitiser-tissues-maharashtra-bank-fraud-accuseds-demands-in-police-custody-12525286#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/burger-sanitiser-tissues-maharashtra-bank-fraud-accuseds-demands-in-police-custody-12525286#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:12:18+00:00",
+      "published_at_ist": "2026-12-29T13:42:18+05:30",
+      "summary": "Pune couple is in police custoday until December 30.",
       "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "0805bf8df6bbc754",
-      "title": "Opinion: Opinion | AI, El Nino, China: 4 Risks That Could Rattle Indian Stocks In 2027",
-      "url": "https://www.ndtv.com/opinion/artificial-intelligence-el-nino-china-4-risks-that-could-rattle-indian-stocks-in-2027-12520435#publisher=newsstand",
+      "id": "ca86632f758739eb",
+      "title": "'India, Use Your Powers': Sheikh Hasina's Son To NDTV On \"Bangladesh Turning Pak\"",
+      "url": "https://www.ndtv.com/world-news/india-use-your-powers-sheikh-hasinas-son-sajeeb-wazed-on-bangladesh-turning-into-pakistan-12525060#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -683,20 +524,209 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/opinion/artificial-intelligence-el-nino-china-4-risks-that-could-rattle-indian-stocks-in-2027-12520435#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/india-use-your-powers-sheikh-hasinas-son-sajeeb-wazed-on-bangladesh-turning-into-pakistan-12525060#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T07:02:34+00:00",
-      "published_at_ist": "2026-12-28T12:32:34+05:30",
-      "summary": "Stocks have witnessed foreign inflows in the past few weeks.",
+      "published_at_utc": "2026-12-29T08:06:28+00:00",
+      "published_at_ist": "2026-12-29T13:36:28+05:30",
+      "summary": "Sheikh Hasina and her son, Sajeeb Wazed",
+      "category": "Education",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f9f2cebbe650b88e",
+      "title": "Quality sports medicine is key to meet challenges of injuries: PV Sindhu",
+      "url": "https://www.thehindu.com/news/national/telangana/quality-sports-medicine-is-key-to-meet-challenges-of-injuries-pv-sindhu/article71835232.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/quality-sports-medicine-is-key-to-meet-challenges-of-injuries-pv-sindhu/article71835232.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:06:17+00:00",
+      "published_at_ist": "2026-12-29T13:36:17+05:30",
+      "summary": "",
+      "category": "Health",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "83af9f7f35b3168a",
+      "title": "Coimbatore Murder Accused's Parents, Both Cops, Transferred Amid Probe",
+      "url": "https://www.ndtv.com/tamil-nadu-news/coimbatore-24-year-old-it-professional-murder-accuseds-parents-both-cops-transferred-amid-probe-12525039#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/tamil-nadu-news/coimbatore-24-year-old-it-professional-murder-accuseds-parents-both-cops-transferred-amid-probe-12525039#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:05:42+00:00",
+      "published_at_ist": "2026-12-29T13:35:42+05:30",
+      "summary": "Swathi's severed head, wrapped in a polythene cover, was recovered on Saturday",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "c3bcf61f35fe81e5",
+      "title": "Man gets life term for sexually assaulting two minor girls in Villupuram",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/man-gets-life-term-for-sexually-assaulting-minors-in-villupuram/article71867811.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/man-gets-life-term-for-sexually-assaulting-minors-in-villupuram/article71867811.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:02:11+00:00",
+      "published_at_ist": "2026-12-29T13:32:11+05:30",
+      "summary": "According to the prosecution, the accused assaulted an eight-year-old girl and her six-year-old sister on December 22, 2018",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "0f219dffa3291f02",
+      "title": "Meghalaya Confirms 8 Assam Workers' Deaths in Illegal Coal Mine Blast",
+      "url": "https://www.ndtv.com/india-news/meghalaya-confirms-8-assam-workers-deaths-in-illegal-coal-mine-blast-12525256#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/meghalaya-confirms-8-assam-workers-deaths-in-illegal-coal-mine-blast-12525256#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-29T08:01:01+00:00",
+      "published_at_ist": "2026-12-29T13:31:01+05:30",
+      "summary": "Despite two days of intensive efforts, no bodies have been recovered from inside the mine so far.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "7f2c2c1b4c929b54",
+      "title": "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:54:21+00:00",
+      "published_at_ist": "2026-12-29T13:24:21+05:30",
+      "summary": "The pillars, found to be two to three inches off the designated alignment, were being demolished and rebuilt behind barricades erected around the construction sites, a metro official said",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "6d3fe331c8832e7a",
+      "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+      "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:53:42+00:00",
+      "published_at_ist": "2026-12-29T13:23:42+05:30",
+      "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "da85cf0da19ea481",
+      "title": "Chandrababu Naidu's Rs 1,500-Crore Plan To Build 5,000 Temples In Andhra Pradesh",
+      "url": "https://www.ndtv.com/india-news/n-chandrababu-naidus-rs-1-500-crore-plan-to-build-5-000-temples-in-andhra-pradesh-12525151#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/n-chandrababu-naidus-rs-1-500-crore-plan-to-build-5-000-temples-in-andhra-pradesh-12525151#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:50:06+00:00",
+      "published_at_ist": "2026-12-29T13:20:06+05:30",
+      "summary": "The government plans to clear proposals for the remaining 2,546 temples within six months.",
+      "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "936fa1355b2ceb1b",
+      "title": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:47:26+00:00",
+      "published_at_ist": "2026-12-29T13:17:26+05:30",
+      "summary": "He may be the first CM of the State to take part in the WEF conclave",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "7fe4c942731cf102",
+      "title": "Anthropic Reacts After Engineer's \"Claude Should Be Allowed To Kill\" Shocker",
+      "url": "https://www.ndtv.com/artificial-intelligence/claude-makers-engineer-said-ai-should-be-allowed-to-kill-anthropic-reacts-12524779#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/artificial-intelligence/claude-makers-engineer-said-ai-should-be-allowed-to-kill-anthropic-reacts-12524779#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-29T07:16:23+00:00",
+      "published_at_ist": "2026-12-29T12:46:23+05:30",
+      "summary": "An Anthropic engineer compared giving its AI the power to kill with giving guns to the police, then deleted the post. The company's communications chief says he is glad it is gone. The question behind it is still there.",
       "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "c64823e6d58aa9b3",
-      "title": "Sheikh Hasina Goes Home, Finally. But Why?",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-goes-home-finally-but-why-12520369#publisher=newsstand",
+      "id": "59d1e9baf5ebc9dd",
+      "title": "Opinion: Bangladesh's $2.3 Billion China Gamble, And Why It's So Confused About Its 'Enemies'",
+      "url": "https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -704,20 +734,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasina-goes-home-finally-but-why-12520369#publisher=newsstand"
+          "url": "https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T06:59:59+00:00",
-      "published_at_ist": "2026-12-28T12:29:59+05:30",
-      "summary": "Sheikh Hasina at the Petrapole-Benapole border in North 24 Parganas",
-      "category": "Security & Defence",
+      "published_at_utc": "2026-12-29T07:07:56+00:00",
+      "published_at_ist": "2026-12-29T12:37:56+05:30",
+      "summary": "Dhaka has reportedly signed a $2.3 billion deal to acquire 20 Chinese J-10CE multirole fighters, a sophisticated 4.5-generation platform and a potential rival to the Indian Rafale. It is among the country's most consequential military acquisitions.",
+      "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "74ffed0c95623f33",
-      "title": "\"I Will Return\": Hasina Flags Bangladesh Violence, Blames Tarique Rahman",
-      "url": "https://www.ndtv.com/world-news/sheikh-hasina-live-updates-bangladesh-petrapol-border-i-want-to-return-to-my-country-shiekh-hasina-at-india-bangladesh-border-12520150#publisher=newsstand",
+      "id": "908e157be0a5363f",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 450 Points Lower, Asian Markets Advance",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-29-december-us-cuba-oil-price-12524159#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -725,34 +755,13 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasina-live-updates-bangladesh-petrapol-border-i-want-to-return-to-my-country-shiekh-hasina-at-india-bangladesh-border-12520150#publisher=newsstand"
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-29-december-us-cuba-oil-price-12524159#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-28T06:42:08+00:00",
-      "published_at_ist": "2026-12-28T12:12:08+05:30",
-      "summary": "She remains firm in returning to her homeland despite a death sentence.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "75b16346ec1dbfae",
-      "title": "India Has Advisory For Its Citizens In Bangladesh As Hasina Vows To Return Today",
-      "url": "https://www.ndtv.com/world-news/india-has-advisory-for-its-citizens-in-bangladesh-as-sheikh-hasina-vows-to-return-today-12520300#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/india-has-advisory-for-its-citizens-in-bangladesh-as-sheikh-hasina-vows-to-return-today-12520300#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-28T06:40:01+00:00",
-      "published_at_ist": "2026-12-28T12:10:01+05:30",
-      "summary": "Sheikh Hasina has vowed to return to Bangladesh today.",
-      "category": "India & General",
+      "published_at_utc": "2026-12-29T07:06:43+00:00",
+      "published_at_ist": "2026-12-29T12:36:43+05:30",
+      "summary": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+      "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     }
