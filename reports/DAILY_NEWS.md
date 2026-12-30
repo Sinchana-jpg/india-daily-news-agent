@@ -1,86 +1,119 @@
 # India Daily News Brief
 
-> Published: 29 December 2026, 02:13 PM IST  
+> Published: 30 December 2026, 01:52 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **2**
+- Major stories highlighted: **6**
 - Sources checked successfully: **4**
 
 ### Stories by category
 
-- **India & General:** 18
-- **Politics & Governance:** 8
-- **Business & Economy:** 4
+- **Politics & Governance:** 15
+- **India & General:** 11
+- **Business & Economy:** 3
+- **Climate & Environment:** 2
 - **Health:** 2
-- **Technology & Science:** 2
-- **Education:** 1
+- **Security & Defence:** 1
+- **Technology & Science:** 1
 
 ## Major stories
 
-### 1. [Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai](https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece)
+### 1. [Tamil Nadu moves Supreme Court against Madras HC order scrapping BC quota for Christian communities, converts](https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 29 Dec 2026, 12:53 PM IST
-- **Summary:** Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 30 Dec 2026, 01:36 PM IST
+- **Summary:** The Madurai Bench of the Madras High Court had struck down 10 entries covering Christian communities in Schedule-I to the Tamil Nadu Government Servants (Conditions of Service) Act of 2016 and converts to Christianity
 
-### 2. [BJP's Mayor Bid Faces Congress, 2 Rebels, AAP's Challenge In Chandigarh](https://www.ndtv.com/india-news/chandigarh-civic-polls-bjps-mayor-bid-faces-congress-2-rebels-aaps-challenge-in-chandigarh-12525195#publisher=newsstand)
+### 2. [ECI calls for seamless coordination to ensure violence-free Punjab polls](https://www.thehindu.com/news/national/punjab/eci-calls-for-seamless-coordination-to-ensure-violence-free-punjab-polls/article71871800.ece)
 
 - **Category:** Politics & Governance
-- **Source(s):** NDTV
+- **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 29 Dec 2026, 01:15 PM IST
-- **Summary:** The Chandigarh mayoral election is now heading towards a fascinating political showdown.
+- **Published:** 30 Dec 2026, 12:59 PM IST
+- **Summary:** The poll body met with Divisional Commissioners, Inspectors General of police, Deputy Inspectors General of police, district election officers, Commissioners of police and Senior Superintendents of police
+
+### 3. [PM Modi describes 2026 as ‘year India delivered’, sets tone for new year](https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 30 Dec 2026, 12:49 PM IST
+- **Summary:** Prime Minister Narendra Modi on Instagram describes 2026 as “the year India delivered” and calls for an even more ambitious push in the coming year
+
+### 4. [Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026](https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece)
+
+- **Category:** Climate & Environment
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 30 Dec 2026, 11:32 AM IST
+- **Summary:** From weather calamities that shook Assam and Andhra Pradesh, building collapses and fires in Delhi, hooch that claimed hundreds of lives, transport and industrial accidents that killed scores to two fatal coal mine accidents towards the late end of the year, India witnessed a deadly year marked by several tragic disast
+
+### 5. [Assembly elections in 2026 witnessed some real action](https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 30 Dec 2026, 10:04 AM IST
+- **Summary:** The 2026 Assembly elections showcased a tough fight between political alliances and the culmination of anti-incumbency
+
+### 6. [SEC orders civic polls in ballot papers in Bengaluru](https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece)
+
+- **Category:** Politics & Governance
+- **Source(s):** The Hindu
+- **Importance score:** 4/10 (heuristic)
+- **Published:** 30 Dec 2026, 09:35 AM IST
+- **Summary:** The Supreme Court has set a deadline to finish the polls, which have been delayed for over six years, by the end of February 2027
 
 ## All collected stories
 
-- [Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai](https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece) — **Politics & Governance** · The Hindu
-- [BJP's Mayor Bid Faces Congress, 2 Rebels, AAP's Challenge In Chandigarh](https://www.ndtv.com/india-news/chandigarh-civic-polls-bjps-mayor-bid-faces-congress-2-rebels-aaps-challenge-in-chandigarh-12525195#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge](https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece) — **Politics & Governance** · The Hindu
-- [Isro completes environmental tests of Gaganyaan's crew module, preps for launch](https://www.indiatoday.in/science/story/isro-completes-environmental-tests-of-gaganyaans-crew-module-preps-for-launch-3070701-2026-12-29?utm_source=rss) — **Technology & Science** · India Today
-- [Ministry cold to AIFF proposal for grant of sports passport to OCI and PIO card-holders](https://www.thehindu.com/news/national/ministry-cold-to-aiff-proposal-for-grant-of-sports-passport-to-oci-and-pio-card-holders/article71867899.ece) — **Politics & Governance** · The Hindu
-- [Budget 2027: Will crypto investors get relief on 30% tax and 1% TDS?](https://www.indiatoday.in/business/budget/story/budget-2027-will-crypto-investors-get-relief-on-30-tax-and-1-tds-3070665-2026-12-29?utm_source=rss) — **Business & Economy** · India Today
-- [K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours](https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece) — **Politics & Governance** · The Hindu
-- [Parliament Winter Session 2026 LIVE: "House Runs By Rules": Lok Sabha Speaker On Opposition's Mic-Off Allegations](https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317#publisher=newsstand) — **Politics & Governance** · NDTV
-- [iPhone Air gets Rs 59,910 discount: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss) — **India & General** · India Today
-- [Google Pixel 11 gets a big price cut: Check the deal](https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss) — **India & General** · India Today
-- [Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss) — **India & General** · India Today
-- [Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss) — **India & General** · India Today
-- [iPhone 16 is available below Rs 48,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss) — **India & General** · India Today
-- ['मैंने तो पांच बच्चे पैदा किए, तुमको अब याद आ रहा है...', राज्यसभा में खड़गे का तंज](https://www.aajtak.in/india/news/story/mallikarjun-kharge-criticizes-central-government-on-tribal-rights-and-development-in-rajya-sabha-ntc-pvp-dskc-2733861-2026-12-29?utm_source=rss) — **India & General** · India Today
-- [बॉयफ्रेंड ने शादी से मना किया तो टावर पर चढ़ी GF, फेंके वॉट्सऐप चैट्स के प्रिंट आउट! Video](https://www.aajtak.in/trending/story/up-kushinagar-girl-climbs-mobile-tower-after-boyfriend-refuses-marriage-viral-video-tstsd-dskc-2733858-2026-12-29?utm_source=rss) — **India & General** · India Today
-- [AI की पढ़ाई में कौन है देश का 'बॉस'? IIRF की रैंकिंग में टॉप पर हैं भारत के ये 10 संस्थान, दे रहे हैं बेस्ट नॉलेज](https://www.aajtak.in/education/news/story/iirf-ai-institutions-ranking-2026-iit-kharagpur-top-ten-india-edmm-dskc-2733856-2026-12-29?utm_source=rss) — **India & General** · India Today
-- [पहाड़ी से फिसली Scorpio-N, अचानक खाई में गिरी... ऐसे बर्फ बन जाती है जानलेवा](https://www.aajtak.in/auto/news/story/mahindra-scorpio-falls-off-cliff-himachal-pradesh-hill-driving-safety-tips-auam-dskc-2733852-2026-12-29?utm_source=rss) — **India & General** · India Today
-- [लगातार हार से टूटा PAK फैन्स का दिल! अब भारत के खिलाफ मैच नहीं देखते पाकिस्तानी? वसीम अकरम का कबूलनामा](https://www.aajtak.in/sports/cricket/story/pakistan-fans-avoid-watching-india-matches-as-defeats-ruin-their-mood-said-wasim-akram-aksp-dskc-2733846-2026-12-29?utm_source=rss) — **India & General** · India Today
-- [Telangana makes it through 14 days without any Nipah cases](https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece) — **Health** · The Hindu
-- [Fidel Castro's Lover Brought Poison Pills To Kill Him. He Handed Her His Gun](https://www.ndtv.com/world-news/poison-pills-and-cold-cream-when-us-tried-to-kill-fidel-castro-using-his-ex-12525254#publisher=newsstand) — **India & General** · NDTV
-- [Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage](https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece) — **India & General** · The Hindu
-- [Telangana 2026 \| State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high](https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece) — **Technology & Science** · The Hindu
-- [Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody](https://www.ndtv.com/india-news/burger-sanitiser-tissues-maharashtra-bank-fraud-accuseds-demands-in-police-custody-12525286#publisher=newsstand) — **Business & Economy** · NDTV
-- ['India, Use Your Powers': Sheikh Hasina's Son To NDTV On "Bangladesh Turning Pak"](https://www.ndtv.com/world-news/india-use-your-powers-sheikh-hasinas-son-sajeeb-wazed-on-bangladesh-turning-into-pakistan-12525060#publisher=newsstand) — **Education** · NDTV
-- [Quality sports medicine is key to meet challenges of injuries: PV Sindhu](https://www.thehindu.com/news/national/telangana/quality-sports-medicine-is-key-to-meet-challenges-of-injuries-pv-sindhu/article71835232.ece) — **Health** · The Hindu
-- [Coimbatore Murder Accused's Parents, Both Cops, Transferred Amid Probe](https://www.ndtv.com/tamil-nadu-news/coimbatore-24-year-old-it-professional-murder-accuseds-parents-both-cops-transferred-amid-probe-12525039#publisher=newsstand) — **India & General** · NDTV
-- [Man gets life term for sexually assaulting two minor girls in Villupuram](https://www.thehindu.com/news/national/tamil-nadu/man-gets-life-term-for-sexually-assaulting-minors-in-villupuram/article71867811.ece) — **India & General** · The Hindu
-- [Meghalaya Confirms 8 Assam Workers' Deaths in Illegal Coal Mine Blast](https://www.ndtv.com/india-news/meghalaya-confirms-8-assam-workers-deaths-in-illegal-coal-mine-blast-12525256#publisher=newsstand) — **India & General** · NDTV
-- [10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe](https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece) — **India & General** · The Hindu
-- [Meera Velayudhan, historian and women’s rights activist, passes away at 78](https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece) — **India & General** · The Hindu
-- [Chandrababu Naidu's Rs 1,500-Crore Plan To Build 5,000 Temples In Andhra Pradesh](https://www.ndtv.com/india-news/n-chandrababu-naidus-rs-1-500-crore-plan-to-build-5-000-temples-in-andhra-pradesh-12525151#publisher=newsstand) — **Politics & Governance** · NDTV
-- [T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.](https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece) — **India & General** · The Hindu
-- [Anthropic Reacts After Engineer's "Claude Should Be Allowed To Kill" Shocker](https://www.ndtv.com/artificial-intelligence/claude-makers-engineer-said-ai-should-be-allowed-to-kill-anthropic-reacts-12524779#publisher=newsstand) — **Business & Economy** · NDTV
-- [Opinion: Bangladesh's $2.3 Billion China Gamble, And Why It's So Confused About Its 'Enemies'](https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Stock Market LIVE Updates, Sensex Today: Sensex Drops 450 Points Lower, Asian Markets Advance](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-29-december-us-cuba-oil-price-12524159#publisher=newsstand) — **Business & Economy** · NDTV
+- [Tamil Nadu moves Supreme Court against Madras HC order scrapping BC quota for Christian communities, converts](https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece) — **Politics & Governance** · The Hindu
+- [ECI calls for seamless coordination to ensure violence-free Punjab polls](https://www.thehindu.com/news/national/punjab/eci-calls-for-seamless-coordination-to-ensure-violence-free-punjab-polls/article71871800.ece) — **Politics & Governance** · The Hindu
+- [PM Modi describes 2026 as ‘year India delivered’, sets tone for new year](https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece) — **Politics & Governance** · The Hindu
+- [Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026](https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece) — **Climate & Environment** · The Hindu
+- [Assembly elections in 2026 witnessed some real action](https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece) — **Politics & Governance** · The Hindu
+- [SEC orders civic polls in ballot papers in Bengaluru](https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece) — **Politics & Governance** · The Hindu
+- [Pavan Kapoor assumes charge as new Foreign Secretary](https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece) — **Security & Defence** · The Hindu, NDTV
+- [Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session](https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece) — **Politics & Governance** · The Hindu
+- [8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News](https://www.ndtv.com/business-news/8th-pay-commission-union-budget-2027-salary-pension-hike-implementation-update-february-1-12529538#publisher=newsstand) — **Business & Economy** · NDTV
+- [Parliament Winter Session: Lok Sabha adjourned sine die, records over 141% productivity](https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece) — **Politics & Governance** · The Hindu
+- ["Lies Exposed": PM Slams Opposition Over Parliament Debate On Tribal Issues](https://www.ndtv.com/india-news/lies-exposed-pm-slams-opposition-over-parliament-debate-on-tribal-issues-12529185#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Parliament Winter Session 2026 LIVE: Lok Sabha Adjourned Sine Die, Functioned At 141% Productivity In Winter Session](https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours](https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece) — **Politics & Governance** · The Hindu
+- [‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate](https://indianexpress.com/article/india/tribal-debate-modi-parliament-discussion-exposed-lies-opposition-rahul-gandhi-11026506/) — **Politics & Governance** · The Indian Express
+- [Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern](https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/) — **Politics & Governance** · The Indian Express
+- [Orbital Module of Gaganyaan-1 clears environmental tests](https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/) — **Business & Economy** · The Indian Express
+- [Keralam to launch ‘Operation Weed Out’ to curb ganja cultivation in forest areas](https://www.thehindu.com/news/national/kerala/keralam-to-launch-operation-weed-out-to-curb-ganja-cultivation-in-forest-areas/article71871862.ece) — **Politics & Governance** · The Hindu
+- [Telangana 2026, a year in review](https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece) — **India & General** · The Hindu
+- [As Mohammed Shami Enters Politics, His Estranged Wife Meets Congress Leaders](https://www.ndtv.com/india-news/as-mohammed-shami-enters-politics-his-estranged-wife-meets-congress-leaders-12529441#publisher=newsstand) — **India & General** · NDTV
+- ["Fair To Keep Insulting PV Narasimha Rao?" Daughter Chokes Up In Council Over Statue Relocation](https://www.ndtv.com/india-news/fair-to-keep-insulting-pv-narasimha-rao-daughter-breaks-down-in-council-over-statue-relocation-12527442#publisher=newsstand) — **Technology & Science** · NDTV
+- [Drunk Greater Noida Man Kills Wife Over Crying Infant, Then Goes To Sleep](https://www.ndtv.com/noida-news/greater-noida-murder-infants-cries-anger-drunk-father-he-beats-32-year-old-wife-to-death-12529447#publisher=newsstand) — **India & General** · NDTV
+- [Blackouts, Avalanches, Frozen Lives: Dark Reality Of Kashmir's Bright Snow](https://www.ndtv.com/india-news/kashmir-snowfall-chillai-i-kalan-in-kashmir-kashmir-winter-blackouts-avalanches-frozen-lives-dark-reality-of-kashmirs-bright-snow-12529646#publisher=newsstand) — **India & General** · NDTV
+- [Stock Market LIVE Updates, Sensex Today: Sensex Drops 400 Points Amid Mixed Global Cues](https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-december-us-cuba-oil-price-12528644#publisher=newsstand) — **Business & Economy** · NDTV
+- [Indian-Origin Nurse Stabbed To Death At Canada Mental Health Centre](https://www.ndtv.com/world-news/indian-origin-nurse-neeraj-datta-stabbed-to-death-at-canada-ottawa-mental-health-centre-12529610#publisher=newsstand) — **Health** · NDTV
+- [UK Man Tried To Kill Son's Ex-Fiancee, Seen Spending Time With Her Year Later](https://www.ndtv.com/world-news/uk-man-tried-to-kill-sons-ex-fiancee-seen-spending-time-with-her-year-later-12529255#publisher=newsstand) — **India & General** · NDTV
+- [Rs 330 Crore Subsidy, 90-Year Lease: PhysicsWallah Shares Surge Over UP Bet](https://www.ndtv.com/business-news/rs-330-crore-subsidy-90-year-lease-physicswallah-shares-surge-over-up-bet-12529544#publisher=newsstand) — **India & General** · NDTV
+- [UAE Doctor Remembers Gaza Teen Who Lost 26 Family Members, Saw Mother Die](https://www.ndtv.com/world-news/uae-doctor-dr-vaishali-adiga-remembers-gaza-teen-who-lost-26-family-members-saw-mother-die-12528856#publisher=newsstand) — **Health** · NDTV
+- [Lok Sabha’s shortest Winter Session logs 141% productivity, 7 Bills passed](https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/) — **Politics & Governance** · The Indian Express
+- [Jind-Sonipat hydrogen train to extend to Delhi after CRS approval](https://indianexpress.com/article/india/indias-first-hydrogen-train-delhi-jind-extension-crs-approval-11026547/) — **Climate & Environment** · The Indian Express
+- [Railways deploys light engines, snow cutters to clear tracks amid snowfall in Kashmir Valley](https://indianexpress.com/article/india/railways-snow-cutters-light-engines-track-clearance-kashmir-11026483/) — **India & General** · The Indian Express
+- [Railways upgrades Renigunta Junction in Andhra Pradesh to ease congestion on Chennai-Mumbai, Kerala-Delhi routes](https://indianexpress.com/article/india/renigunta-junction-yard-remodelling-andhra-pradesh-11026458/) — **India & General** · The Indian Express
+- [India news Live Updates, 30 December 2026: Congress boycotts Lok Sabha Speaker’s customary post-session tea gathering](https://indianexpress.com/article/india/india-breaking-news-today-live-updates-30-december-2026-himachal-avalanche-alert-meghalaya-coal-mine-blast-cyberattack-sheikh-hasina-parliament-narendra-modi-rahul-gandhi-11026449/) — **Politics & Governance** · The Indian Express
+- [Catan to Kantara, how board games are becoming Bengaluru’s new hangout hobby](https://indianexpress.com/article/india/catan-to-kantara-how-board-games-are-becoming-bengalurus-new-hangout-hobby-11026388/) — **India & General** · The Indian Express
+- [New Foreign Secretary may bring back predictability in MEA’s global bureaucracy](https://indianexpress.com/article/india/new-foreign-secretary-may-bring-back-predictability-in-meas-global-bureaucracy-11026293/) — **India & General** · The Indian Express
+- [India's biggest corporate feuds that went public in 2026](https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss) — **India & General** · BBC News India
 
 ## Source health
 
 - The Hindu: checked
+- The Indian Express: checked
 - NDTV: checked
-- India Today: checked
 - BBC News India: checked
-- ⚠️ The Indian Express: HTTPError: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/
+- ⚠️ India Today: HTTPError: 403 Client Error: Forbidden for url: https://www.indiatoday.in/rss/home
 
 ---
 _Read original reporting via source links. Headlines and short RSS excerpts are used for discovery; importance scores are heuristic, not an objective measure of truth or significance._
