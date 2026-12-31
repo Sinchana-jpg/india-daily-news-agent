@@ -1,32 +1,29 @@
 {
-  "generated_at_utc": "2026-12-30T08:22:27.231700+00:00",
-  "generated_at_ist": "2026-12-30T13:52:27.231700+05:30",
+  "generated_at_utc": "2026-12-31T08:25:43.624417+00:00",
+  "generated_at_ist": "2026-12-31T13:55:43.624417+05:30",
   "title": "India Daily News Brief",
-  "summary": "35 stories collected from 4 sources; 6 highlighted as major.",
+  "summary": "35 stories collected from 5 sources; 9 highlighted as major.",
   "sources_checked": [
     "The Hindu",
     "The Indian Express",
     "NDTV",
+    "India Today",
     "BBC News India"
   ],
-  "source_errors": [
-    "India Today: HTTPError: 403 Client Error: Forbidden for url: https://www.indiatoday.in/rss/home"
-  ],
+  "source_errors": [],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 15,
-    "Climate & Environment": 2,
-    "Security & Defence": 1,
-    "Business & Economy": 3,
-    "India & General": 11,
-    "Technology & Science": 1,
-    "Health": 2
+    "Politics & Governance": 18,
+    "Business & Economy": 6,
+    "Technology & Science": 2,
+    "India & General": 8,
+    "Climate & Environment": 1
   },
   "stories": [
     {
-      "id": "6eef40823a37bee3",
-      "title": "Tamil Nadu moves Supreme Court against Madras HC order scrapping BC quota for Christian communities, converts",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece",
+      "id": "e89f325d19a77835",
+      "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+      "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -34,20 +31,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"
+          "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T08:06:52+00:00",
-      "published_at_ist": "2026-12-30T13:36:52+05:30",
-      "summary": "The Madurai Bench of the Madras High Court had struck down 10 entries covering Christian communities in Schedule-I to the Tamil Nadu Government Servants (Conditions of Service) Act of 2016 and converts to Christianity",
+      "published_at_utc": "2026-12-31T08:12:31+00:00",
+      "published_at_ist": "2026-12-31T13:42:31+05:30",
+      "summary": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
       "category": "Politics & Governance",
-      "importance_score": 4,
+      "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "d8d3bfebfe2a7845",
-      "title": "ECI calls for seamless coordination to ensure violence-free Punjab polls",
-      "url": "https://www.thehindu.com/news/national/punjab/eci-calls-for-seamless-coordination-to-ensure-violence-free-punjab-polls/article71871800.ece",
+      "id": "bd29f9e607434673",
+      "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
+      "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -55,151 +52,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/punjab/eci-calls-for-seamless-coordination-to-ensure-violence-free-punjab-polls/article71871800.ece"
+          "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T07:29:23+00:00",
-      "published_at_ist": "2026-12-30T12:59:23+05:30",
-      "summary": "The poll body met with Divisional Commissioners, Inspectors General of police, Deputy Inspectors General of police, district election officers, Commissioners of police and Senior Superintendents of police",
+      "published_at_utc": "2026-12-31T05:28:48+00:00",
+      "published_at_ist": "2026-12-31T10:58:48+05:30",
+      "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
       "category": "Politics & Governance",
-      "importance_score": 4,
+      "importance_score": 5,
       "is_major": true
     },
     {
-      "id": "6526c521d057077a",
-      "title": "PM Modi describes 2026 as ‘year India delivered’, sets tone for new year",
-      "url": "https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-describes-2026-as-year-india-delivered-sets-tone-for-new-year/article71871564.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:19:15+00:00",
-      "published_at_ist": "2026-12-30T12:49:15+05:30",
-      "summary": "Prime Minister Narendra Modi on Instagram describes 2026 as “the year India delivered” and calls for an even more ambitious push in the coming year",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "2f3b7d42eac2c006",
-      "title": "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026",
-      "url": "https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/floods-fires-building-collapses-industrial-accidents-deadly-disasters-of-india-in-2026/article71871250.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-30T06:02:28+00:00",
-      "published_at_ist": "2026-12-30T11:32:28+05:30",
-      "summary": "From weather calamities that shook Assam and Andhra Pradesh, building collapses and fires in Delhi, hooch that claimed hundreds of lives, transport and industrial accidents that killed scores to two fatal coal mine accidents towards the late end of the year, India witnessed a deadly year marked by several tragic disasters",
-      "category": "Climate & Environment",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "028d1914e48118e2",
-      "title": "Assembly elections in 2026 witnessed some real action",
-      "url": "https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-30T04:34:08+00:00",
-      "published_at_ist": "2026-12-30T10:04:08+05:30",
-      "summary": "The 2026 Assembly elections showcased a tough fight between political alliances and the culmination of anti-incumbency",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "96ff23d49929fff9",
-      "title": "SEC orders civic polls in ballot papers in Bengaluru",
-      "url": "https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-30T04:05:50+00:00",
-      "published_at_ist": "2026-12-30T09:35:50+05:30",
-      "summary": "The Supreme Court has set a deadline to finish the polls, which have been delayed for over six years, by the end of February 2027",
-      "category": "Politics & Governance",
-      "importance_score": 4,
-      "is_major": true
-    },
-    {
-      "id": "d582390f0245cc29",
-      "title": "Pavan Kapoor assumes charge as new Foreign Secretary",
-      "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu",
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece"
-        },
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/pavan-kapoor-assumes-charge-as-new-foreign-secretary-12527848#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:42:14+00:00",
-      "published_at_ist": "2026-12-30T13:12:14+05:30",
-      "summary": "Mr. Kapoor, who succeeds Vikram Misri, was serving as deputy national security adviser in his previous assignment",
-      "category": "Security & Defence",
-      "importance_score": 3,
-      "is_major": false
-    },
-    {
-      "id": "905d3e2102b0f9c0",
-      "title": "Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:52:56+00:00",
-      "published_at_ist": "2026-12-30T13:22:56+05:30",
-      "summary": "Trinamool Congress (TMC) MPs staged a walkout from the Rajya Sabha after Chairman C.P. Radhakrishnan declined to consider their notice under Rule 267 of the House proceedings",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "d904d80756475f06",
-      "title": "8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News",
-      "url": "https://www.ndtv.com/business-news/8th-pay-commission-union-budget-2027-salary-pension-hike-implementation-update-february-1-12529538#publisher=newsstand",
+      "id": "484f3f0e9c85230f",
+      "title": "High Court Stay On AAP's Flagship Cash Scheme Triggers Poster War In Punjab",
+      "url": "https://www.ndtv.com/india-news/mawan-dhiyan-satkar-yojana-high-court-stay-on-aaps-flagship-cash-scheme-triggers-poster-war-in-punjab-ahead-of-2027-elections-12534016#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -207,20 +73,188 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/8th-pay-commission-union-budget-2027-salary-pension-hike-implementation-update-february-1-12529538#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/mawan-dhiyan-satkar-yojana-high-court-stay-on-aaps-flagship-cash-scheme-triggers-poster-war-in-punjab-ahead-of-2027-elections-12534016#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-30T07:40:35+00:00",
-      "published_at_ist": "2026-12-30T13:10:35+05:30",
-      "summary": "The 8th Pay Commission will have its next stakeholder consultation in Port Blair on February 2, 2027.",
+      "published_at_utc": "2026-12-31T07:59:37+00:00",
+      "published_at_ist": "2026-12-31T13:29:37+05:30",
+      "summary": "The scheme has become a major political issue ahead of the 2027 Assembly elections",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "4ebbdbea7241c823",
+      "title": "Trinamool’s Saugata Roy defeats BJP MP in National Jute Board election; Kirti-Mahua row continues",
+      "url": "https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-31T07:07:37+00:00",
+      "published_at_ist": "2026-12-31T12:37:37+05:30",
+      "summary": "Elections to three statutory bodies turn into a political slugfest, while TMC MP Kirti Azad seeks an investigation into allegations against party colleague Mahua Moitra",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "1387b48da59c710e",
+      "title": "Top 10 most-read articles of The Hindu in 2026",
+      "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-31T06:56:39+00:00",
+      "published_at_ist": "2026-12-31T12:26:39+05:30",
+      "summary": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "0c2b46e94fa9532c",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-31T06:53:23+00:00",
+      "published_at_ist": "2026-12-31T12:23:23+05:30",
+      "summary": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "7c7927bcf3f24844",
+      "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+      "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T23:50:07+00:00",
+      "published_at_ist": "2026-12-31T05:20:07+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "1d235856baf625ac",
+      "title": "BJP received Rs 2,400 crore in donations in 2025-26: Election Commission report",
+      "url": "https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T21:27:47+00:00",
+      "published_at_ist": "2026-12-31T02:57:47+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "fd5970ba8804e88a",
+      "title": "How the nativist pitch is getting stronger in Goa election campaign",
+      "url": "https://www.indiatoday.in/india-today-insight/story/how-the-nativist-pitch-is-getting-stronger-in-goa-election-campaign-3071748-2026-12-30?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india-today-insight/story/how-the-nativist-pitch-is-getting-stronger-in-goa-election-campaign-3071748-2026-12-30?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-30T14:33:06+00:00",
+      "published_at_ist": "2026-12-30T20:03:06+05:30",
+      "summary": "How the nativist pitch is getting stronger in Goa election campaign",
+      "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "c49112a656dbbe48",
+      "title": "RBI flags India's rising household debt. What are families borrowing for?",
+      "url": "https://www.indiatoday.in/business/story/india-household-debt-rise-why-rbi-spark-conern-45-9-percent-gdp-consumption-loans-trap-3072443-2026-12-31?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/business/story/india-household-debt-rise-why-rbi-spark-conern-45-9-percent-gdp-consumption-loans-trap-3072443-2026-12-31?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T07:55:57+00:00",
+      "published_at_ist": "2026-12-31T13:25:57+05:30",
+      "summary": "RBI flags Indias rising household debt What are families borrowing for",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "211e853c0eb20c60",
-      "title": "Parliament Winter Session: Lok Sabha adjourned sine die, records over 141% productivity",
-      "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
+      "id": "dd05aadd3ff285dc",
+      "title": "Isro to conduct 14 launches in 2027, including Gaganyaan after slow 2026",
+      "url": "https://www.indiatoday.in/science/gaganyaan-mission/story/isro-2027-launch-schedule-gaganyaan-chandrayaan-shashi-tharoor-moon-3072468-2026-12-31?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/science/gaganyaan-mission/story/isro-2027-launch-schedule-gaganyaan-chandrayaan-shashi-tharoor-moon-3072468-2026-12-31?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T07:33:43+00:00",
+      "published_at_ist": "2026-12-31T13:03:43+05:30",
+      "summary": "Isro to conduct launches in including Gaganyaan after slow",
+      "category": "Technology & Science",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "03de102e5319cc6c",
+      "title": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
+      "url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -228,20 +262,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece"
+          "url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T07:16:31+00:00",
-      "published_at_ist": "2026-12-30T12:46:31+05:30",
-      "summary": "Among the key legislations passed by the House were the Railways (Amendment) Bill, 2026, the National Anti-Doping (Amendment) Bill, 2026, and three bills seeking to amend the Goods and Services Tax (GST) laws",
+      "published_at_utc": "2026-12-31T07:10:41+00:00",
+      "published_at_ist": "2026-12-31T12:40:41+05:30",
+      "summary": "Former Maldivian President Mohamed Nasheed said that the statement was “deeply concerning” and that the MHRC was not “created to serve as an instrument of geopolitical strategy”",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "0bcb864434d74e8d",
-      "title": "\"Lies Exposed\": PM Slams Opposition Over Parliament Debate On Tribal Issues",
-      "url": "https://www.ndtv.com/india-news/lies-exposed-pm-slams-opposition-over-parliament-debate-on-tribal-issues-12529185#publisher=newsstand",
+      "id": "ade70977f67bdc84",
+      "title": "Maldives President's Aide Gave \"False Account\" Of India Entry Row: Report",
+      "url": "https://www.ndtv.com/world-news/maldives-presidents-aide-gave-false-account-of-india-entry-row-report-12533727#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -249,41 +283,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/lies-exposed-pm-slams-opposition-over-parliament-debate-on-tribal-issues-12529185#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/maldives-presidents-aide-gave-false-account-of-india-entry-row-report-12533727#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-30T07:14:04+00:00",
-      "published_at_ist": "2026-12-30T12:44:04+05:30",
-      "summary": "PM Modi praised the speeches delivered by other BJP MPs on tribal issues in Parliament.",
+      "published_at_utc": "2026-12-31T06:53:28+00:00",
+      "published_at_ist": "2026-12-31T12:23:28+05:30",
+      "summary": "Mohamed Ikram Abdul Latheef (left) is Under Secretary at President Muizzu's Office",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "1d5c60864be2cbbd",
-      "title": "Parliament Winter Session 2026 LIVE: Lok Sabha Adjourned Sine Die, Functioned At 141% Productivity In Winter Session",
-      "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
-      "source": "NDTV",
+      "id": "cbb33d40f4c9b1a4",
+      "title": "Shashi Tharoor questions Isro over staff exits, fewer launches in 2026",
+      "url": "https://www.indiatoday.in/science/story/shashi-tharoor-isro-launches-scientist-exits-vacancies-3072425-2026-12-31?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "NDTV"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/science/story/shashi-tharoor-isro-launches-scientist-exits-vacancies-3072425-2026-12-31?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-30T07:08:09+00:00",
-      "published_at_ist": "2026-12-30T12:38:09+05:30",
-      "summary": "Parliament Winter Session 2026 LIVE Updates: A big flashpoint in the session was the debate on the rights, identity and representation of tribal communities. This debate led to sharp exchanges in both the Lok Sabha and the Rajya Sabha.",
-      "category": "Politics & Governance",
+      "published_at_utc": "2026-12-31T06:51:06+00:00",
+      "published_at_ist": "2026-12-31T12:21:06+05:30",
+      "summary": "Shashi Tharoor questions Isro over staff exits fewer launches in",
+      "category": "Technology & Science",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "ed95b3cfd49b7e7c",
-      "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
-      "url": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece",
+      "id": "acd999618d2c42c4",
+      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+      "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -291,13 +325,181 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece"
+          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T05:20:30+00:00",
-      "published_at_ist": "2026-12-30T10:50:30+05:30",
-      "summary": "An Indian government source indicated that Mohamed Ikram Abdul Latheef, the Under Secretary for Strategic Communications at the Maldivian President's Office, was likely trying to enter the country on the wrong visa",
+      "published_at_utc": "2026-12-31T06:47:55+00:00",
+      "published_at_ist": "2026-12-31T12:17:55+05:30",
+      "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
       "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "46f138a568d711a1",
+      "title": "Are Banks Open On New Year's Day 2027? Check State-Wise Holiday List",
+      "url": "https://www.ndtv.com/business-news/are-banks-open-on-new-years-day-2027-check-state-wise-holiday-list-12533663#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/are-banks-open-on-new-years-day-2027-check-state-wise-holiday-list-12533663#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2026-12-31T06:35:44+00:00",
+      "published_at_ist": "2026-12-31T12:05:44+05:30",
+      "summary": "Banks will remain closed in eight RBI regions on Friday.",
+      "category": "Business & Economy",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "c221b767cf485b7f",
+      "title": "Students of Yalagudige village school in Chikkamagaluru experience flight journey as part of study trip",
+      "url": "https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece"
+        }
+      ],
+      "published_at_utc": "2026-12-31T05:07:43+00:00",
+      "published_at_ist": "2026-12-31T10:37:43+05:30",
+      "summary": "The trip was supported by the Rotary and Round Table organisations of Chikkamagaluru, Ashakirana School for Blind Children, J.P. Krishnegowda, Sundara Bharatha Trust, Bengaluru, and Koushik, former vice-president of Aldur Gram Panchayat",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "2fb09c6beaf5bc13",
+      "title": "Was Indian-origin Bodhana robbed of a World Blitz title after arbiters' mistake?",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/bodhana-sivanandan-world-blitz-chess-final-controversy-chief-arbiter-admits-error-3072340-2026-12-31?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/sports/other-sports/story/bodhana-sivanandan-world-blitz-chess-final-controversy-chief-arbiter-admits-error-3072340-2026-12-31?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T02:55:51+00:00",
+      "published_at_ist": "2026-12-31T08:25:51+05:30",
+      "summary": "Was Indianorigin Bodhana robbed of a World Blitz title after arbiters mistake",
+      "category": "Business & Economy",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "65c86a1544325e3a",
+      "title": "Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%",
+      "url": "https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T23:13:07+00:00",
+      "published_at_ist": "2026-12-31T04:43:07+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "736d8475d958a267",
+      "title": "Shashi Tharoor asks if staff exits behind fewer ISRO launches, minister counters",
+      "url": "https://indianexpress.com/article/india/shashi-tharoor-asks-if-staff-exits-behind-fewer-isro-launches-minister-counters-11027480/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/shashi-tharoor-asks-if-staff-exits-behind-fewer-isro-launches-minister-counters-11027480/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T18:44:13+00:00",
+      "published_at_ist": "2026-12-31T00:14:13+05:30",
+      "summary": "",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "4a6453e8530cf247",
+      "title": "Priest shot at in Goa, Archbishop demands probe: ‘Deeply disturbing… creates fear among citizens’",
+      "url": "https://indianexpress.com/article/india/goa-priest-pradeep-correa-shot-at-deaddiction-centre-11027426/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/goa-priest-pradeep-correa-shot-at-deaddiction-centre-11027426/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T16:02:41+00:00",
+      "published_at_ist": "2026-12-30T21:32:41+05:30",
+      "summary": "",
+      "category": "Business & Economy",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "807905e214c09b7a",
+      "title": "Parliament core: Not a single weak character",
+      "url": "https://www.indiatoday.in/newsmo/short-videos/parliament-core-not-a-single-weak-character-3071945-2026-12-30?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/newsmo/short-videos/parliament-core-not-a-single-weak-character-3071945-2026-12-30?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-30T13:51:22+00:00",
+      "published_at_ist": "2026-12-30T19:21:22+05:30",
+      "summary": "Parliament core Not a single weak character",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "ca682115f5a65199",
+      "title": "Animal genetics to ‘data nerd’: J&K officer uses AI to build Budget archive",
+      "url": "https://indianexpress.com/article/india/animal-genetics-to-data-nerd-jk-officer-uses-ai-to-build-budget-archive-11026985/",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "source_links": [
+        {
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/animal-genetics-to-data-nerd-jk-officer-uses-ai-to-build-budget-archive-11026985/"
+        }
+      ],
+      "published_at_utc": "2026-12-30T10:37:36+00:00",
+      "published_at_ist": "2026-12-30T16:07:36+05:30",
+      "summary": "",
+      "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
@@ -344,30 +546,135 @@
       "is_major": false
     },
     {
-      "id": "ba380607c1b17413",
-      "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
-      "url": "https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/",
-      "source": "The Indian Express",
+      "id": "79c20ceefcbf6951",
+      "title": "iPhone Air gets Rs 59,910 discount: Check the deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Indian Express"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2026-12-28T23:50:47+00:00",
-      "published_at_ist": "2026-12-29T05:20:47+05:30",
-      "summary": "",
-      "category": "Business & Economy",
-      "importance_score": 2,
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "iPhone Air gets Rs discount Check the deal",
+      "category": "India & General",
+      "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "bf186e2c48f85b98",
-      "title": "Keralam to launch ‘Operation Weed Out’ to curb ganja cultivation in forest areas",
-      "url": "https://www.thehindu.com/news/national/kerala/keralam-to-launch-operation-weed-out-to-curb-ganja-cultivation-in-forest-areas/article71871862.ece",
+      "id": "0dd4139045aa4436",
+      "title": "Google Pixel 11 gets a big price cut: Check the deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "Google Pixel gets a big price cut Check the deal",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "05c163fbeab579ba",
+      "title": "Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here",
+      "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "Samsung Galaxy S Plus gets Rs discount Details here",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "bd78b0447128cf58",
+      "title": "Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "Samsung Galaxy S Ultra gets a massive Rs discount check deal",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "c18bb1f8b74deda3",
+      "title": "iPhone 16 is available below Rs 48,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "iPhone is available below Rs check deal",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "bd34c718cf0da0c3",
+      "title": "iPhone 17 pro max is now available under Rs 86,000, check deal",
+      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2026-12-31T08:25:02+00:00",
+      "published_at_ist": "2026-12-31T13:55:02+05:30",
+      "summary": "iPhone pro max is now available under Rs check deal",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9df241070dd03d86",
+      "title": "Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -375,20 +682,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/keralam-to-launch-operation-weed-out-to-curb-ganja-cultivation-in-forest-areas/article71871862.ece"
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T08:11:02+00:00",
-      "published_at_ist": "2026-12-30T13:41:02+05:30",
-      "summary": "The initiative will be implemented under the government’s anti-drug drive, Operation Toofan, with Forest Department joining the campaign to strengthen surveillance and enforcement",
-      "category": "Politics & Governance",
+      "published_at_utc": "2026-12-31T08:19:39+00:00",
+      "published_at_ist": "2026-12-31T13:49:39+05:30",
+      "summary": "The avalanche struck G.G. Sheikh village, burying several houses under the debris, officials said, adding that a rescue operation has been launched",
+      "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "4a2cf57510330bc0",
-      "title": "Telangana 2026, a year in review",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece",
+      "id": "6a2595f805b20653",
+      "title": "6,000 women to get free training in tailoring in Ballari",
+      "url": "https://www.thehindu.com/news/national/karnataka/6000-women-to-get-free-training-in-tailoring-in-ballari/article71873081.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -396,369 +703,54 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-a-year-in-review/article71871890.ece"
+          "url": "https://www.thehindu.com/news/national/karnataka/6000-women-to-get-free-training-in-tailoring-in-ballari/article71873081.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T08:07:07+00:00",
-      "published_at_ist": "2026-12-30T13:37:07+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "6902dce7fd705a73",
-      "title": "As Mohammed Shami Enters Politics, His Estranged Wife Meets Congress Leaders",
-      "url": "https://www.ndtv.com/india-news/as-mohammed-shami-enters-politics-his-estranged-wife-meets-congress-leaders-12529441#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/as-mohammed-shami-enters-politics-his-estranged-wife-meets-congress-leaders-12529441#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T08:03:08+00:00",
-      "published_at_ist": "2026-12-30T13:33:08+05:30",
-      "summary": "Hasin Jahan, estranged wife of Mohammed Shami, meets Congress leaders in UP",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d08e547647ba47c3",
-      "title": "\"Fair To Keep Insulting PV Narasimha Rao?\" Daughter Chokes Up In Council Over Statue Relocation",
-      "url": "https://www.ndtv.com/india-news/fair-to-keep-insulting-pv-narasimha-rao-daughter-breaks-down-in-council-over-statue-relocation-12527442#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/fair-to-keep-insulting-pv-narasimha-rao-daughter-breaks-down-in-council-over-statue-relocation-12527442#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:53:58+00:00",
-      "published_at_ist": "2026-12-30T13:23:58+05:30",
-      "summary": "PV Narasimha Rao's statue was shifted to a small space called Japanese Park.",
-      "category": "Technology & Science",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "66c422131c2761b5",
-      "title": "Drunk Greater Noida Man Kills Wife Over Crying Infant, Then Goes To Sleep",
-      "url": "https://www.ndtv.com/noida-news/greater-noida-murder-infants-cries-anger-drunk-father-he-beats-32-year-old-wife-to-death-12529447#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/noida-news/greater-noida-murder-infants-cries-anger-drunk-father-he-beats-32-year-old-wife-to-death-12529447#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:51:17+00:00",
-      "published_at_ist": "2026-12-30T13:21:17+05:30",
-      "summary": "Shahrukh returned home from work on Tuesday night in an intoxicated state",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "a02ab4fabdcc67e6",
-      "title": "Blackouts, Avalanches, Frozen Lives: Dark Reality Of Kashmir's Bright Snow",
-      "url": "https://www.ndtv.com/india-news/kashmir-snowfall-chillai-i-kalan-in-kashmir-kashmir-winter-blackouts-avalanches-frozen-lives-dark-reality-of-kashmirs-bright-snow-12529646#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/kashmir-snowfall-chillai-i-kalan-in-kashmir-kashmir-winter-blackouts-avalanches-frozen-lives-dark-reality-of-kashmirs-bright-snow-12529646#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:48:57+00:00",
-      "published_at_ist": "2026-12-30T13:18:57+05:30",
-      "summary": "The beauty of Kashmir's snow-covered mountains concealed a tragedy unfolding in its remote villages.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "7c0ea6c2b052a458",
-      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 400 Points Amid Mixed Global Cues",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-december-us-cuba-oil-price-12528644#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-december-us-cuba-oil-price-12528644#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:44:27+00:00",
-      "published_at_ist": "2026-12-30T13:14:27+05:30",
-      "summary": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
-      "category": "Business & Economy",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "7e05b7eb1c1d9be8",
-      "title": "Indian-Origin Nurse Stabbed To Death At Canada Mental Health Centre",
-      "url": "https://www.ndtv.com/world-news/indian-origin-nurse-neeraj-datta-stabbed-to-death-at-canada-ottawa-mental-health-centre-12529610#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/indian-origin-nurse-neeraj-datta-stabbed-to-death-at-canada-ottawa-mental-health-centre-12529610#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:40:57+00:00",
-      "published_at_ist": "2026-12-30T13:10:57+05:30",
-      "summary": "The details about the suspect have not been released yet.",
-      "category": "Health",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "f68a6e8a030f68ee",
-      "title": "UK Man Tried To Kill Son's Ex-Fiancee, Seen Spending Time With Her Year Later",
-      "url": "https://www.ndtv.com/world-news/uk-man-tried-to-kill-sons-ex-fiancee-seen-spending-time-with-her-year-later-12529255#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/uk-man-tried-to-kill-sons-ex-fiancee-seen-spending-time-with-her-year-later-12529255#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:29:56+00:00",
-      "published_at_ist": "2026-12-30T12:59:56+05:30",
-      "summary": "Mark Gibbon was arrested in Florida in August 2025.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "9018a57e1fdcb586",
-      "title": "Rs 330 Crore Subsidy, 90-Year Lease: PhysicsWallah Shares Surge Over UP Bet",
-      "url": "https://www.ndtv.com/business-news/rs-330-crore-subsidy-90-year-lease-physicswallah-shares-surge-over-up-bet-12529544#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/rs-330-crore-subsidy-90-year-lease-physicswallah-shares-surge-over-up-bet-12529544#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:29:22+00:00",
-      "published_at_ist": "2026-12-30T12:59:22+05:30",
-      "summary": "Physicswallah shares have gained around 7.5 per cent in 2026.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "ee4f669a321437fd",
-      "title": "UAE Doctor Remembers Gaza Teen Who Lost 26 Family Members, Saw Mother Die",
-      "url": "https://www.ndtv.com/world-news/uae-doctor-dr-vaishali-adiga-remembers-gaza-teen-who-lost-26-family-members-saw-mother-die-12528856#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/uae-doctor-dr-vaishali-adiga-remembers-gaza-teen-who-lost-26-family-members-saw-mother-die-12528856#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:17:10+00:00",
-      "published_at_ist": "2026-12-30T12:47:10+05:30",
-      "summary": "Dr Vaishali Adiga, a consultant paediatric anesthesiologist.",
-      "category": "Health",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "cc219a86273ee994",
-      "title": "Lok Sabha’s shortest Winter Session logs 141% productivity, 7 Bills passed",
-      "url": "https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "source_links": [
-        {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:11:27+00:00",
-      "published_at_ist": "2026-12-30T12:41:27+05:30",
-      "summary": "",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d5819aef40532e95",
-      "title": "Jind-Sonipat hydrogen train to extend to Delhi after CRS approval",
-      "url": "https://indianexpress.com/article/india/indias-first-hydrogen-train-delhi-jind-extension-crs-approval-11026547/",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "source_links": [
-        {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/indias-first-hydrogen-train-delhi-jind-extension-crs-approval-11026547/"
-        }
-      ],
-      "published_at_utc": "2026-12-30T07:03:46+00:00",
-      "published_at_ist": "2026-12-30T12:33:46+05:30",
-      "summary": "",
+      "published_at_utc": "2026-12-31T08:18:07+00:00",
+      "published_at_ist": "2026-12-31T13:48:07+05:30",
+      "summary": "The programme was jointly announced by Ballari city MLA Nara Bharath Reddy and Touch for Life Foundation Director Nara Vyjayanti Reddy",
       "category": "Climate & Environment",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "ec0d73c280840799",
-      "title": "Railways deploys light engines, snow cutters to clear tracks amid snowfall in Kashmir Valley",
-      "url": "https://indianexpress.com/article/india/railways-snow-cutters-light-engines-track-clearance-kashmir-11026483/",
-      "source": "The Indian Express",
+      "id": "309b06e283a570cc",
+      "title": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece",
+      "source": "The Hindu",
       "sources": [
-        "The Indian Express"
+        "The Hindu"
       ],
       "source_links": [
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/railways-snow-cutters-light-engines-track-clearance-kashmir-11026483/"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece"
         }
       ],
-      "published_at_utc": "2026-12-30T05:07:05+00:00",
-      "published_at_ist": "2026-12-30T10:37:05+05:30",
-      "summary": "",
-      "category": "India & General",
+      "published_at_utc": "2026-12-31T08:16:24+00:00",
+      "published_at_ist": "2026-12-31T13:46:24+05:30",
+      "summary": "The FDA conducted 115 inspections across Maharashtra, cancelled three licences or registrations, and seized food stock worth ₹16.59 lakh; 24 people were arrested in a crackdown on prohibited food products",
+      "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "bed09ccac4d125d3",
-      "title": "Railways upgrades Renigunta Junction in Andhra Pradesh to ease congestion on Chennai-Mumbai, Kerala-Delhi routes",
-      "url": "https://indianexpress.com/article/india/renigunta-junction-yard-remodelling-andhra-pradesh-11026458/",
-      "source": "The Indian Express",
+      "id": "3430e6dc8f497e63",
+      "title": "Indian, 28, Convicted Of Child Cruelty, Sexual Battery Faces Detention In US",
+      "url": "https://www.ndtv.com/world-news/indian-28-convicted-of-child-cruelty-sexual-battery-faces-detention-in-us-12534065#publisher=newsstand",
+      "source": "NDTV",
       "sources": [
-        "The Indian Express"
+        "NDTV"
       ],
       "source_links": [
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/renigunta-junction-yard-remodelling-andhra-pradesh-11026458/"
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/indian-28-convicted-of-child-cruelty-sexual-battery-faces-detention-in-us-12534065#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2026-12-30T04:25:36+00:00",
-      "published_at_ist": "2026-12-30T09:55:36+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "c1cc1d144c50ce48",
-      "title": "India news Live Updates, 30 December 2026: Congress boycotts Lok Sabha Speaker’s customary post-session tea gathering",
-      "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-30-december-2026-himachal-avalanche-alert-meghalaya-coal-mine-blast-cyberattack-sheikh-hasina-parliament-narendra-modi-rahul-gandhi-11026449/",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "source_links": [
-        {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-30-december-2026-himachal-avalanche-alert-meghalaya-coal-mine-blast-cyberattack-sheikh-hasina-parliament-narendra-modi-rahul-gandhi-11026449/"
-        }
-      ],
-      "published_at_utc": "2026-12-30T04:15:13+00:00",
-      "published_at_ist": "2026-12-30T09:45:13+05:30",
-      "summary": "",
-      "category": "Politics & Governance",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "d87c7ce513f3914d",
-      "title": "Catan to Kantara, how board games are becoming Bengaluru’s new hangout hobby",
-      "url": "https://indianexpress.com/article/india/catan-to-kantara-how-board-games-are-becoming-bengalurus-new-hangout-hobby-11026388/",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "source_links": [
-        {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/catan-to-kantara-how-board-games-are-becoming-bengalurus-new-hangout-hobby-11026388/"
-        }
-      ],
-      "published_at_utc": "2026-12-30T02:49:56+00:00",
-      "published_at_ist": "2026-12-30T08:19:56+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "2b9ba109b0c08af8",
-      "title": "New Foreign Secretary may bring back predictability in MEA’s global bureaucracy",
-      "url": "https://indianexpress.com/article/india/new-foreign-secretary-may-bring-back-predictability-in-meas-global-bureaucracy-11026293/",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "source_links": [
-        {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/new-foreign-secretary-may-bring-back-predictability-in-meas-global-bureaucracy-11026293/"
-        }
-      ],
-      "published_at_utc": "2026-12-30T02:45:30+00:00",
-      "published_at_ist": "2026-12-30T08:15:30+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "f54da0681f70863b",
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News India",
-      "sources": [
-        "BBC News India"
-      ],
-      "source_links": [
-        {
-          "source": "BBC News India",
-          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "published_at_utc": "2026-12-30T01:40:10+00:00",
-      "published_at_ist": "2026-12-30T07:10:10+05:30",
-      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "published_at_utc": "2026-12-31T08:15:19+00:00",
+      "published_at_ist": "2026-12-31T13:45:19+05:30",
+      "summary": "ICE said that \"Criminal illegal aliens are not welcome in the United States\".",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
