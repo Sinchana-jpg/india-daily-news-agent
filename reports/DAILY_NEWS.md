@@ -1,139 +1,86 @@
 # India Daily News Brief
 
-> Published: 31 December 2026, 01:55 PM IST  
+> Published: 01 January 2027, 02:17 PM IST  
 > Coverage: approximately the last 36 hours
 
 ## At a glance
 
 - Stories after deduplication: **35**
-- Major stories highlighted: **9**
-- Sources checked successfully: **5**
+- Major stories highlighted: **2**
+- Sources checked successfully: **4**
 
 ### Stories by category
 
-- **Politics & Governance:** 18
-- **India & General:** 8
-- **Business & Economy:** 6
-- **Technology & Science:** 2
+- **India & General:** 18
+- **Politics & Governance:** 10
+- **Business & Economy:** 4
 - **Climate & Environment:** 1
+- **Culture & Society:** 1
+- **Health:** 1
 
 ## Major stories
 
-### 1. [Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission](https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece)
+### 1. [Indian Presidential election to Assembly polls: Major upcoming events in 2027](https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece)
 
 - **Category:** Politics & Governance
 - **Source(s):** The Hindu
 - **Importance score:** 5/10 (heuristic)
-- **Published:** 31 Dec 2026, 01:42 PM IST
-- **Summary:** Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel
-
-### 2. [Indian Presidential election to Assembly polls: Major upcoming events in 2027](https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 5/10 (heuristic)
-- **Published:** 31 Dec 2026, 10:58 AM IST
+- **Published:** 01 Jan 2027, 12:02 PM IST
 - **Summary:** Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year
 
-### 3. [High Court Stay On AAP's Flagship Cash Scheme Triggers Poster War In Punjab](https://www.ndtv.com/india-news/mawan-dhiyan-satkar-yojana-high-court-stay-on-aaps-flagship-cash-scheme-triggers-poster-war-in-punjab-ahead-of-2027-elections-12534016#publisher=newsstand)
+### 2. [How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh](https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece)
 
-- **Category:** Politics & Governance
-- **Source(s):** NDTV
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 01:29 PM IST
-- **Summary:** The scheme has become a major political issue ahead of the 2027 Assembly elections
-
-### 4. [Trinamool’s Saugata Roy defeats BJP MP in National Jute Board election; Kirti-Mahua row continues](https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece)
-
-- **Category:** Politics & Governance
+- **Category:** Climate & Environment
 - **Source(s):** The Hindu
 - **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 12:37 PM IST
-- **Summary:** Elections to three statutory bodies turn into a political slugfest, while TMC MP Kirti Azad seeks an investigation into allegations against party colleague Mahua Moitra
-
-### 5. [Top 10 most-read articles of The Hindu in 2026](https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 12:26 PM IST
-- **Summary:** A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests
-
-### 6. [Serving CEC on delimitation panel has been norm since Independence, say government sources](https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Hindu
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 12:23 PM IST
-- **Summary:** According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member
-
-### 7. [Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member](https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Indian Express
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 05:20 AM IST
-
-### 8. [BJP received Rs 2,400 crore in donations in 2025-26: Election Commission report](https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/)
-
-- **Category:** Politics & Governance
-- **Source(s):** The Indian Express
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 31 Dec 2026, 02:57 AM IST
-
-### 9. [How the nativist pitch is getting stronger in Goa election campaign](https://www.indiatoday.in/india-today-insight/story/how-the-nativist-pitch-is-getting-stronger-in-goa-election-campaign-3071748-2026-12-30?utm_source=rss)
-
-- **Category:** Politics & Governance
-- **Source(s):** India Today
-- **Importance score:** 4/10 (heuristic)
-- **Published:** 30 Dec 2026, 08:03 PM IST
-- **Summary:** How the nativist pitch is getting stronger in Goa election campaign
+- **Published:** 01 Jan 2027, 01:38 PM IST
+- **Summary:** Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam
 
 ## All collected stories
 
-- [Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission](https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece) — **Politics & Governance** · The Hindu
 - [Indian Presidential election to Assembly polls: Major upcoming events in 2027](https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece) — **Politics & Governance** · The Hindu
-- [High Court Stay On AAP's Flagship Cash Scheme Triggers Poster War In Punjab](https://www.ndtv.com/india-news/mawan-dhiyan-satkar-yojana-high-court-stay-on-aaps-flagship-cash-scheme-triggers-poster-war-in-punjab-ahead-of-2027-elections-12534016#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Trinamool’s Saugata Roy defeats BJP MP in National Jute Board election; Kirti-Mahua row continues](https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece) — **Politics & Governance** · The Hindu
-- [Top 10 most-read articles of The Hindu in 2026](https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece) — **Politics & Governance** · The Hindu
-- [Serving CEC on delimitation panel has been norm since Independence, say government sources](https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece) — **Politics & Governance** · The Hindu
-- [Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member](https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/) — **Politics & Governance** · The Indian Express
-- [BJP received Rs 2,400 crore in donations in 2025-26: Election Commission report](https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/) — **Politics & Governance** · The Indian Express
-- [How the nativist pitch is getting stronger in Goa election campaign](https://www.indiatoday.in/india-today-insight/story/how-the-nativist-pitch-is-getting-stronger-in-goa-election-campaign-3071748-2026-12-30?utm_source=rss) — **Politics & Governance** · India Today
-- [RBI flags India's rising household debt. What are families borrowing for?](https://www.indiatoday.in/business/story/india-household-debt-rise-why-rbi-spark-conern-45-9-percent-gdp-consumption-loans-trap-3072443-2026-12-31?utm_source=rss) — **Business & Economy** · India Today
-- [Isro to conduct 14 launches in 2027, including Gaganyaan after slow 2026](https://www.indiatoday.in/science/gaganyaan-mission/story/isro-2027-launch-schedule-gaganyaan-chandrayaan-shashi-tharoor-moon-3072468-2026-12-31?utm_source=rss) — **Technology & Science** · India Today
-- [Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India](https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece) — **Politics & Governance** · The Hindu
-- [Maldives President's Aide Gave "False Account" Of India Entry Row: Report](https://www.ndtv.com/world-news/maldives-presidents-aide-gave-false-account-of-india-entry-row-report-12533727#publisher=newsstand) — **Politics & Governance** · NDTV
-- [Shashi Tharoor questions Isro over staff exits, fewer launches in 2026](https://www.indiatoday.in/science/story/shashi-tharoor-isro-launches-scientist-exits-vacancies-3072425-2026-12-31?utm_source=rss) — **Technology & Science** · India Today
-- [Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress](https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece) — **Politics & Governance** · The Hindu
-- [Are Banks Open On New Year's Day 2027? Check State-Wise Holiday List](https://www.ndtv.com/business-news/are-banks-open-on-new-years-day-2027-check-state-wise-holiday-list-12533663#publisher=newsstand) — **Business & Economy** · NDTV
-- [Students of Yalagudige village school in Chikkamagaluru experience flight journey as part of study trip](https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece) — **Politics & Governance** · The Hindu
-- [Was Indian-origin Bodhana robbed of a World Blitz title after arbiters' mistake?](https://www.indiatoday.in/sports/other-sports/story/bodhana-sivanandan-world-blitz-chess-final-controversy-chief-arbiter-admits-error-3072340-2026-12-31?utm_source=rss) — **Business & Economy** · India Today
-- [Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%](https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/) — **Politics & Governance** · The Indian Express
-- [Shashi Tharoor asks if staff exits behind fewer ISRO launches, minister counters](https://indianexpress.com/article/india/shashi-tharoor-asks-if-staff-exits-behind-fewer-isro-launches-minister-counters-11027480/) — **Politics & Governance** · The Indian Express
-- [Priest shot at in Goa, Archbishop demands probe: ‘Deeply disturbing… creates fear among citizens’](https://indianexpress.com/article/india/goa-priest-pradeep-correa-shot-at-deaddiction-centre-11027426/) — **Business & Economy** · The Indian Express
-- [Parliament core: Not a single weak character](https://www.indiatoday.in/newsmo/short-videos/parliament-core-not-a-single-weak-character-3071945-2026-12-30?utm_source=rss) — **Politics & Governance** · India Today
-- [Animal genetics to ‘data nerd’: J&K officer uses AI to build Budget archive](https://indianexpress.com/article/india/animal-genetics-to-data-nerd-jk-officer-uses-ai-to-build-budget-archive-11026985/) — **Business & Economy** · The Indian Express
-- [‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate](https://indianexpress.com/article/india/tribal-debate-modi-parliament-discussion-exposed-lies-opposition-rahul-gandhi-11026506/) — **Politics & Governance** · The Indian Express
-- [Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern](https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/) — **Politics & Governance** · The Indian Express
+- [How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh](https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece) — **Climate & Environment** · The Hindu
+- [RBI's new notes explained: Will your old Rs 10, Rs 20 and Rs 100 notes work?](https://www.indiatoday.in/business/story/rbi-new-note-upgrades-rs-10-rs-20-rs-100-old-notes-remain-valid-security-features-enhanced-3073057-2027-01-01?utm_source=rss) — **Business & Economy** · India Today
+- [At 21, she secured UPSC AIR 14. Now, she serves as Private Secretary to President](https://www.indiatoday.in/education-today/news/story/ias-debasweta-banik-upsc-air-14-at-21-president-murmu-private-secretary-director-level-3073045-2027-01-01?utm_source=rss) — **Politics & Governance** · India Today
+- [Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta](https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece) — **Politics & Governance** · The Hindu
+- [Vigilance summons CPI(M) leader P.P. Divya in corruption case](https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece) — **Politics & Governance** · The Hindu
+- [2028 Bid, Iran Decision: Why JD Vance Hasn't Said A Word On Cuba Attacks](https://www.ndtv.com/world-news/2028-bid-iran-decision-why-jd-vance-hasnt-said-a-word-on-cuba-attacks-12537521#publisher=newsstand) — **Politics & Governance** · NDTV
+- [GST legislation gets Presidential assent, scraps arrest powers of tax officers](https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece) — **Politics & Governance** · The Hindu
+- [AAP's Chamkaur Sahib candidate quits party, calls it 'anti-Dalit'](https://www.thehindu.com/news/national/punjab/aaps-chamkaur-sahib-candidate-quits-party-calls-it-anti-dalit/article71879062.ece) — **Politics & Governance** · The Hindu
+- [RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project](https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece) — **Business & Economy** · The Hindu
+- [Railways (Amendment) Act gets presidential assent](https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece) — **Politics & Governance** · The Hindu
 - [iPhone Air gets Rs 59,910 discount: Check the deal](https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss) — **India & General** · India Today
 - [Google Pixel 11 gets a big price cut: Check the deal](https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss) — **India & General** · India Today
 - [Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal](https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 16 is available below Rs 48,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss) — **India & General** · India Today
 - [iPhone 17 pro max is now available under Rs 86,000, check deal](https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss) — **India & General** · India Today
-- [Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area](https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece) — **India & General** · The Hindu
-- [6,000 women to get free training in tailoring in Ballari](https://www.thehindu.com/news/national/karnataka/6000-women-to-get-free-training-in-tailoring-in-ballari/article71873081.ece) — **Climate & Environment** · The Hindu
-- [Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai](https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece) — **Business & Economy** · The Hindu
-- [Indian, 28, Convicted Of Child Cruelty, Sexual Battery Faces Detention In US](https://www.ndtv.com/world-news/indian-28-convicted-of-child-cruelty-sexual-battery-faces-detention-in-us-12534065#publisher=newsstand) — **India & General** · NDTV
+- [Bihar to introduce Vande Mataram textbooks for Classes 3 to 12](https://www.indiatoday.in/education-today/news/story/vande-mataram-textbooks-bihar-schools-2027-28-classes-3-12-ptag-3073052-2027-01-01?utm_source=rss) — **India & General** · India Today
+- [Video: Truck loses control, crashes head on with three vehicles in Gujarat](https://www.indiatoday.in/cities/other-cities/video/video-truck-loses-control-it-crashes-head-on-with-three-other-vehicles-in-gujarat-valsad-3073071-2027-01-01?utm_source=rss) — **India & General** · India Today
+- ['भगवान, बेटे किसी को ना दें, बेटियां होती हैं अच्छी...' 54 साल तक शहर को खिलाई पकौड़ियां, अब नहीं मिल रही दो वक्त की रोटी](https://www.aajtak.in/uttar-pradesh/story/meerut-pakodi-wale-baba-live-terahvi-sons-neglect-daughters-support-story-lclg-strc-2736167-2027-01-01?utm_source=rss) — **India & General** · India Today
+- ['मोहम्मद शमी क्रिकेटर एक्सीलेंट, लेकिन पति खराब...', हसीन जहां ने जमकर निकाली भड़ास, VIDEO](https://www.aajtak.in/sports/cricket/story/hasin-jahan-new-serious-allegations-against-cricketer-mohammed-shami-amroha-rld-tspok-dskc-2736152-2027-01-01?utm_source=rss) — **India & General** · India Today
+- [Three IT corridor routes to get additional Telangana RTC buses](https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece) — **India & General** · The Hindu
+- [‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next](https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece) — **Culture & Society** · The Hindu
+- [Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital](https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece) — **Health** · The Hindu
+- [The India-Bangladesh dispute over Sheikh Hasina’s extradition \| Explained](https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece) — **India & General** · The Hindu
+- [Real-Life '3 Idiots' Moment: Nurse Helps Deliver Baby In Jungle Over Call](https://www.ndtv.com/india-news/real-life-3-idiots-moment-kolkata-nurse-helps-deliver-baby-in-jungle-over-call-12537797#publisher=newsstand) — **India & General** · NDTV
+- [Daman MP Gives Shelter To Over 300 On New Year's Eve, Sleeps Alongside Them](https://www.ndtv.com/india-news/daman-mp-gives-shelter-to-over-300-on-new-years-eve-sleeps-alongside-them-12537769#publisher=newsstand) — **India & General** · NDTV
+- ["Unfortunate": Row Over J&K Governor's Tirupati Visit Amid Gurez Tragedy](https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-avalanche-unfortunate-row-over-jammu-and-kashmir-governor-manoj-sinhas-tirupati-visit-amid-gurez-tragedy-12537736#publisher=newsstand) — **India & General** · NDTV
+- [More than 30 dead and dozens missing in Kashmir avalanche that buried village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss) — **India & General** · BBC News India
+- [Opinion: Opinion \| Six AI Models, 20 Stocks Each: Can Chatbots Pick Stocks That Will Make You Rich In 2027?](https://www.ndtv.com/opinion/six-ai-models-20-stocks-each-can-chatbots-pick-stocks-that-will-make-you-rich-in-2027-12537687#publisher=newsstand) — **Business & Economy** · NDTV
+- ['Rename Delhi As Indraprastha': BJP MP Writes To Chief Minister Rekha Gupta](https://www.ndtv.com/india-news/rename-delhi-as-indraprastha-bjp-mp-writes-to-chief-minister-rekha-gupta-12537598#publisher=newsstand) — **Politics & Governance** · NDTV
+- [Is It Safe To Keep Over Rs 5 Lakh In 1 Bank Account Amid Cyberattack Storm?](https://www.ndtv.com/business-news/bank-cyberattacks-savings-account-safety-rs-5-lakh-dicgc-deposit-insurance-rbi-rules-split-money-across-banks-12537587#publisher=newsstand) — **Business & Economy** · NDTV
+- [Planning To Switch Jobs In 2027? These Sectors Could Pay You More](https://www.ndtv.com/business-news/planning-to-switch-jobs-in-2027-these-sectors-could-pay-you-more-12537631#publisher=newsstand) — **India & General** · NDTV
+- ["Impossible To Predict Exact Location": Omar Abdullah On Avalanche Rescue Op Delay](https://www.ndtv.com/india-news/gurez-valley-avalanche-omar-abdullah-on-avalanche-op-delay-even-army-did-not-know-exact-situation-12537536#publisher=newsstand) — **India & General** · NDTV
+- [Setback For AAP, Another Declared Nominee Quits Party Ahead Of Punjab Polls](https://www.ndtv.com/india-news/setback-for-aap-another-declared-nominee-jasvir-singh-garhi-quits-party-ahead-of-punjab-polls-12537444#publisher=newsstand) — **Politics & Governance** · NDTV
 
 ## Source health
 
 - The Hindu: checked
-- The Indian Express: checked
 - NDTV: checked
 - India Today: checked
 - BBC News India: checked
+- ⚠️ The Indian Express: HTTPError: 403 Client Error: Forbidden for url: https://indianexpress.com/section/india/feed/
 
 ---
 _Read original reporting via source links. Headlines and short RSS excerpts are used for discovery; importance scores are heuristic, not an objective measure of truth or significance._
