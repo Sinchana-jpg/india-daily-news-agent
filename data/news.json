@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T08:47:36.527355+00:00",
-  "generated_at_ist": "2027-01-01T14:17:36.527355+05:30",
+  "generated_at_utc": "2027-01-02T08:12:41.873853+00:00",
+  "generated_at_ist": "2027-01-02T13:42:41.873853+05:30",
   "title": "India Daily News Brief",
   "summary": "35 stories collected from 4 sources; 2 highlighted as major.",
   "sources_checked": [
@@ -14,18 +14,19 @@
   ],
   "total_stories": 35,
   "categories": {
-    "Politics & Governance": 10,
     "Climate & Environment": 1,
-    "Business & Economy": 4,
-    "India & General": 18,
-    "Culture & Society": 1,
-    "Health": 1
+    "Politics & Governance": 8,
+    "Security & Defence": 3,
+    "Business & Economy": 3,
+    "India & General": 17,
+    "Technology & Science": 1,
+    "Health": 2
   },
   "stories": [
     {
-      "id": "bd29f9e607434673",
-      "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
-      "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
+      "id": "2181a3ee7ed547e5",
+      "title": "₹6,500-crore push to turn Warangal into ‘Sponge City’",
+      "url": "https://www.thehindu.com/news/national/telangana/6500-crore-push-to-turn-warangal-into-sponge-city/article71880216.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -33,83 +34,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece"
+          "url": "https://www.thehindu.com/news/national/telangana/6500-crore-push-to-turn-warangal-into-sponge-city/article71880216.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T06:32:25+00:00",
-      "published_at_ist": "2027-01-01T12:02:25+05:30",
-      "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
-      "category": "Politics & Governance",
-      "importance_score": 5,
-      "is_major": true
-    },
-    {
-      "id": "97cae5a178c48145",
-      "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-      "url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
-      "source": "The Hindu",
-      "sources": [
-        "The Hindu"
-      ],
-      "source_links": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:08:51+00:00",
-      "published_at_ist": "2027-01-01T13:38:51+05:30",
-      "summary": "Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
+      "published_at_utc": "2027-01-02T07:40:17+00:00",
+      "published_at_ist": "2027-01-02T13:10:17+05:30",
+      "summary": "Drawing on the Kakatiyas’ centuries-old water conservation practices, Warangal is set for a makeover that seeks to make the city absorb rain, prevent flooding and recycle wastewater. Four major projects are being planned to rejuvenate tanks, restore the historic moat surrounding Warangal Fort, strengthen drainage and expand sewerage infrastructure, with the larger ambition of building a climate-resilient urban centre",
       "category": "Climate & Environment",
       "importance_score": 4,
       "is_major": true
     },
     {
-      "id": "a8d61e48ac1671f7",
-      "title": "RBI's new notes explained: Will your old Rs 10, Rs 20 and Rs 100 notes work?",
-      "url": "https://www.indiatoday.in/business/story/rbi-new-note-upgrades-rs-10-rs-20-rs-100-old-notes-remain-valid-security-features-enhanced-3073057-2027-01-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/business/story/rbi-new-note-upgrades-rs-10-rs-20-rs-100-old-notes-remain-valid-security-features-enhanced-3073057-2027-01-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:08:05+00:00",
-      "published_at_ist": "2027-01-01T13:38:05+05:30",
-      "summary": "RBIs new notes explained Will your old Rs Rs and Rs notes work",
-      "category": "Business & Economy",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "0e9424187c246843",
-      "title": "At 21, she secured UPSC AIR 14. Now, she serves as Private Secretary to President",
-      "url": "https://www.indiatoday.in/education-today/news/story/ias-debasweta-banik-upsc-air-14-at-21-president-murmu-private-secretary-director-level-3073045-2027-01-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/ias-debasweta-banik-upsc-air-14-at-21-president-murmu-private-secretary-director-level-3073045-2027-01-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T07:57:23+00:00",
-      "published_at_ist": "2027-01-01T13:27:23+05:30",
-      "summary": "At she secured UPSC AIR Now she serves as Private Secretary to President",
-      "category": "Politics & Governance",
-      "importance_score": 2,
-      "is_major": false
-    },
-    {
-      "id": "e274348a6c349c87",
-      "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
-      "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+      "id": "3d6c829cef27f924",
+      "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+      "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -117,20 +55,49 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece"
+          "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T07:40:07+00:00",
-      "published_at_ist": "2027-01-01T13:10:07+05:30",
-      "summary": "Assam will be the third State in the country to implement the Uniform Civil Code",
+      "published_at_utc": "2027-01-02T06:52:57+00:00",
+      "published_at_ist": "2027-01-02T12:22:57+05:30",
+      "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
       "category": "Politics & Governance",
+      "importance_score": 4,
+      "is_major": true
+    },
+    {
+      "id": "83d8fe8eb82171cb",
+      "title": "Iran's 'father of all missiles' warning after US's 'mother of all bombs' attack",
+      "url": "https://www.indiatoday.in/world/story/iran-father-of-missiles-warning-after-us-mother-of-all-bombs-attack-irgc-israel-united-states-america-donald-trump-masoud-pezeshkian-3073759-2027-01-02?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/world/story/iran-father-of-missiles-warning-after-us-mother-of-all-bombs-attack-irgc-israel-united-states-america-donald-trump-masoud-pezeshkian-3073759-2027-01-02?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/world/story/iran-father-of-missiles-warning-after-us-mother-of-all-bombs-attack-irgc-israel-united-states-america-donald-trump-masoud-pezeshkian-3073759-2027-01-02?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/world/story/iran-father-of-missiles-warning-after-us-mother-of-all-bombs-attack-irgc-israel-united-states-america-donald-trump-masoud-pezeshkian-3073759-2027-01-02?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:40:15+00:00",
+      "published_at_ist": "2027-01-02T13:10:15+05:30",
+      "summary": "Irans father of all missiles warning after USs mother of all bombs attack",
+      "category": "Security & Defence",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "0d3d4c2656c75a69",
-      "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
-      "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+      "id": "d676bf6db3881da8",
+      "title": "PM expresses concern over renewed West Asia attacks, to chair Cabinet committee meeting",
+      "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -138,20 +105,41 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece"
+          "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T06:48:10+00:00",
-      "published_at_ist": "2027-01-01T12:18:10+05:30",
-      "summary": "Notice issued to appear on January 4. In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
+      "published_at_utc": "2027-01-02T07:39:42+00:00",
+      "published_at_ist": "2027-01-02T13:09:42+05:30",
+      "summary": "In a post on X, Narendra Modi said the safety and security of Indian citizens across the region, including seafarers, remained the government's highest priority",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "9fab2660f0c79733",
-      "title": "2028 Bid, Iran Decision: Why JD Vance Hasn't Said A Word On Cuba Attacks",
-      "url": "https://www.ndtv.com/world-news/2028-bid-iran-decision-why-jd-vance-hasnt-said-a-word-on-cuba-attacks-12537521#publisher=newsstand",
+      "id": "f3256da22ba1584d",
+      "title": "PM Modi to chair key cabinet meet on Iran war today, India's security in focus",
+      "url": "https://www.indiatoday.in/india/story/pm-to-chair-urgent-cabinet-meeting-today-to-review-mideast-situation-its-impact-on-india-and-its-nationals-3073666-2027-01-02?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india/story/pm-to-chair-urgent-cabinet-meeting-today-to-review-mideast-situation-its-impact-on-india-and-its-nationals-3073666-2027-01-02?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2027-01-02T06:34:22+00:00",
+      "published_at_ist": "2027-01-02T12:04:22+05:30",
+      "summary": "PM Modi to chair key cabinet meet on Iran war today Indias security in focus",
+      "category": "Politics & Governance",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "d5da9f5e2582ad89",
+      "title": "Indian Killed In Dubai As Debris From Intercepted Iran Missile Falls On Him",
+      "url": "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -159,20 +147,41 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/2028-bid-iran-decision-why-jd-vance-hasnt-said-a-word-on-cuba-attacks-12537521#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2027-01-01T06:35:43+00:00",
-      "published_at_ist": "2027-01-01T12:05:43+05:30",
-      "summary": "Rubio was alongside Trump when the president gave the order to bomb Cuba.",
-      "category": "Politics & Governance",
+      "published_at_utc": "2027-01-02T05:55:36+00:00",
+      "published_at_ist": "2027-01-02T11:25:36+05:30",
+      "summary": "Residents received an alert on their phones warning of a \"missile threat\" (File Photo)",
+      "category": "Security & Defence",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "e5b69d498e2b6db4",
-      "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
-      "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+      "id": "bb3d30a30da5b020",
+      "title": "Indian killed after debris from intercepted Iranian missile hits Dubai building",
+      "url": "https://www.indiatoday.in/india/story/indian-national-killed-after-debris-from-air-defence-interception-falls-on-dubai-building-amid-irans-strikes-3073637-2027-01-02?utm_source=rss",
+      "source": "India Today",
+      "sources": [
+        "India Today"
+      ],
+      "source_links": [
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/india/story/indian-national-killed-after-debris-from-air-defence-interception-falls-on-dubai-building-amid-irans-strikes-3073637-2027-01-02?utm_source=rss"
+        }
+      ],
+      "published_at_utc": "2027-01-02T04:59:28+00:00",
+      "published_at_ist": "2027-01-02T10:29:28+05:30",
+      "summary": "Indian killed after debris from intercepted Iranian missile hits Dubai building",
+      "category": "Security & Defence",
+      "importance_score": 2,
+      "is_major": false
+    },
+    {
+      "id": "09bd949ba071ce82",
+      "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+      "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -180,20 +189,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"
+          "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T06:11:55+00:00",
-      "published_at_ist": "2027-01-01T11:41:55+05:30",
-      "summary": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "published_at_utc": "2027-01-01T20:48:17+00:00",
+      "published_at_ist": "2027-01-02T02:18:17+05:30",
+      "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "24f58790d98f1382",
-      "title": "AAP's Chamkaur Sahib candidate quits party, calls it 'anti-Dalit'",
-      "url": "https://www.thehindu.com/news/national/punjab/aaps-chamkaur-sahib-candidate-quits-party-calls-it-anti-dalit/article71879062.ece",
+      "id": "cb40854ba8d2daf2",
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+      "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -201,55 +210,59 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/punjab/aaps-chamkaur-sahib-candidate-quits-party-calls-it-anti-dalit/article71879062.ece"
+          "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T05:08:15+00:00",
-      "published_at_ist": "2027-01-01T10:38:15+05:30",
-      "summary": "The former Punjab Bahujan Samaj Party president had replaced AAP's sitting MLA Charanjit Singh, who afterwards joined the Shiromani Akali Dal",
+      "published_at_utc": "2027-01-01T20:23:28+00:00",
+      "published_at_ist": "2027-01-02T01:53:28+05:30",
+      "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
       "category": "Politics & Governance",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "69804321c271aa93",
-      "title": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
-      "url": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece",
-      "source": "The Hindu",
+      "id": "ce95b0b9140b0880",
+      "title": "Chinese link in Bank of Maharashtra cyber fraud; RBI announces banknote upgrades",
+      "url": "https://www.indiatoday.in/programme/newstrack/video/chinese-link-in-bank-of-maharashtra-cyber-fraud-rbi-announces-banknote-upgrades-3073569-2027-01-01?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/programme/newstrack/video/chinese-link-in-bank-of-maharashtra-cyber-fraud-rbi-announces-banknote-upgrades-3073569-2027-01-01?utm_source=rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/programme/newstrack/video/chinese-link-in-bank-of-maharashtra-cyber-fraud-rbi-announces-banknote-upgrades-3073569-2027-01-01?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T04:57:40+00:00",
-      "published_at_ist": "2027-01-01T10:27:40+05:30",
-      "summary": "The penalty underscores the regulator’s continuing scrutiny of co-operative banks’ compliance with statutory lending norms, particularly those relating to loans to directors and exposure to the commercial real estate sector",
+      "published_at_utc": "2027-01-01T18:15:52+00:00",
+      "published_at_ist": "2027-01-01T23:45:52+05:30",
+      "summary": "Chinese link in Bank of Maharashtra cyber fraud RBI announces banknote upgrades",
       "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
     {
-      "id": "0ab01224a1e2e431",
-      "title": "Railways (Amendment) Act gets presidential assent",
-      "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
-      "source": "The Hindu",
+      "id": "198c0fdddc637b1f",
+      "title": "RBI to issue Rs 10, 20 notes with new security features, Rs 100 with varnish coating",
+      "url": "https://www.indiatoday.in/business/story/rbi-banknotes-rs-10-and-rs-20-get-security-upgrades-rs-100-protective-coating-3073345-2027-01-01?utm_source=rss",
+      "source": "India Today",
       "sources": [
-        "The Hindu"
+        "India Today"
       ],
       "source_links": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/business/story/rbi-banknotes-rs-10-and-rs-20-get-security-upgrades-rs-100-protective-coating-3073345-2027-01-01?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T04:45:49+00:00",
-      "published_at_ist": "2027-01-01T10:15:49+05:30",
-      "summary": "The law provides a legal framework for construction, operation, maintenance, financing, safety and dispute resolution of high-speed railway systems and punishment for damaging railway property",
-      "category": "Politics & Governance",
+      "published_at_utc": "2027-01-01T13:54:13+00:00",
+      "published_at_ist": "2027-01-01T19:24:13+05:30",
+      "summary": "RBI to issue Rs notes with new security features Rs with varnish coating",
+      "category": "Business & Economy",
       "importance_score": 2,
       "is_major": false
     },
@@ -267,8 +280,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
+      "published_at_utc": "2027-01-02T08:10:11+00:00",
+      "published_at_ist": "2027-01-02T13:40:11+05:30",
       "summary": "iPhone Air gets Rs discount Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -288,8 +301,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
+      "published_at_utc": "2027-01-02T08:10:11+00:00",
+      "published_at_ist": "2027-01-02T13:40:11+05:30",
       "summary": "Google Pixel gets a big price cut Check the deal",
       "category": "India & General",
       "importance_score": 1,
@@ -309,8 +322,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
+      "published_at_utc": "2027-01-02T08:10:11+00:00",
+      "published_at_ist": "2027-01-02T13:40:11+05:30",
       "summary": "Samsung Galaxy S Plus gets Rs discount Details here",
       "category": "India & General",
       "importance_score": 1,
@@ -330,8 +343,8 @@
           "url": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
+      "published_at_utc": "2027-01-02T08:10:11+00:00",
+      "published_at_ist": "2027-01-02T13:40:11+05:30",
       "summary": "Samsung Galaxy S Ultra gets a massive Rs discount check deal",
       "category": "India & General",
       "importance_score": 1,
@@ -351,17 +364,17 @@
           "url": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
+      "published_at_utc": "2027-01-02T08:10:11+00:00",
+      "published_at_ist": "2027-01-02T13:40:11+05:30",
       "summary": "iPhone is available below Rs check deal",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "bd34c718cf0da0c3",
-      "title": "iPhone 17 pro max is now available under Rs 86,000, check deal",
-      "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
+      "id": "31bc5b857d92dc2e",
+      "title": "US bombs Iran's bombed nuclear facilities a third time",
+      "url": "https://www.indiatoday.in/opinion/story/donald-trump-iran-war-strikes-obliteration-us-military-strikes-operation-epic-fury-itspc-3073757-2027-01-02?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -369,20 +382,20 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss"
+          "url": "https://www.indiatoday.in/opinion/story/donald-trump-iran-war-strikes-obliteration-us-military-strikes-operation-epic-fury-itspc-3073757-2027-01-02?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:45:06+00:00",
-      "published_at_ist": "2027-01-01T14:15:06+05:30",
-      "summary": "iPhone pro max is now available under Rs check deal",
+      "published_at_utc": "2027-01-02T08:09:12+00:00",
+      "published_at_ist": "2027-01-02T13:39:12+05:30",
+      "summary": "US bombs Irans bombed nuclear facilities a third time",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "72fbce718db7dc5f",
-      "title": "Bihar to introduce Vande Mataram textbooks for Classes 3 to 12",
-      "url": "https://www.indiatoday.in/education-today/news/story/vande-mataram-textbooks-bihar-schools-2027-28-classes-3-12-ptag-3073052-2027-01-01?utm_source=rss",
+      "id": "68a7628b7d073be3",
+      "title": "Matar Ki Namkeen: बाजार की नमकीन छोड़िए, हींग-जीरा डालकर ताजी हरी मटर से बनाएं कुरकुरी नमकीन, लंबे समय तक रहेगी फ्रेश",
+      "url": "https://www.aajtak.in/lifestyle/news/story/how-to-make-crispy-green-peas-namkeen-recipe-at-home-matar-ki-namkeen-kaise-banayen-tvisp-dskc-2736837-2027-01-02?utm_source=rss",
       "source": "India Today",
       "sources": [
         "India Today"
@@ -390,87 +403,20 @@
       "source_links": [
         {
           "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/vande-mataram-textbooks-bihar-schools-2027-28-classes-3-12-ptag-3073052-2027-01-01?utm_source=rss"
-        },
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/education-today/news/story/vande-mataram-textbooks-bihar-schools-2027-28-classes-3-12-ptag-3073052-2027-01-01?utm_source=rss"
+          "url": "https://www.aajtak.in/lifestyle/news/story/how-to-make-crispy-green-peas-namkeen-recipe-at-home-matar-ki-namkeen-kaise-banayen-tvisp-dskc-2736837-2027-01-02?utm_source=rss"
         }
       ],
-      "published_at_utc": "2027-01-01T08:44:54+00:00",
-      "published_at_ist": "2027-01-01T14:14:54+05:30",
-      "summary": "Bihar to introduce Vande Mataram textbooks for Classes to",
+      "published_at_utc": "2027-01-02T08:06:05+00:00",
+      "published_at_ist": "2027-01-02T13:36:05+05:30",
+      "summary": "Matar Ki Namkeen",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "d144d3f6447cbc62",
-      "title": "Video: Truck loses control, crashes head on with three vehicles in Gujarat",
-      "url": "https://www.indiatoday.in/cities/other-cities/video/video-truck-loses-control-it-crashes-head-on-with-three-other-vehicles-in-gujarat-valsad-3073071-2027-01-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/cities/other-cities/video/video-truck-loses-control-it-crashes-head-on-with-three-other-vehicles-in-gujarat-valsad-3073071-2027-01-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:44:03+00:00",
-      "published_at_ist": "2027-01-01T14:14:03+05:30",
-      "summary": "Video Truck loses control crashes head on with three vehicles in Gujarat",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "a46cb4e24f2f0185",
-      "title": "'भगवान, बेटे किसी को ना दें, बेटियां होती हैं अच्छी...' 54 साल तक शहर को खिलाई पकौड़ियां, अब नहीं मिल रही दो वक्त की रोटी",
-      "url": "https://www.aajtak.in/uttar-pradesh/story/meerut-pakodi-wale-baba-live-terahvi-sons-neglect-daughters-support-story-lclg-strc-2736167-2027-01-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/uttar-pradesh/story/meerut-pakodi-wale-baba-live-terahvi-sons-neglect-daughters-support-story-lclg-strc-2736167-2027-01-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:39:03+00:00",
-      "published_at_ist": "2027-01-01T14:09:03+05:30",
-      "summary": "",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "f74b243eeaecc40c",
-      "title": "'मोहम्मद शमी क्रिकेटर एक्सीलेंट, लेकिन पति खराब...', हसीन जहां ने जमकर निकाली भड़ास, VIDEO",
-      "url": "https://www.aajtak.in/sports/cricket/story/hasin-jahan-new-serious-allegations-against-cricketer-mohammed-shami-amroha-rld-tspok-dskc-2736152-2027-01-01?utm_source=rss",
-      "source": "India Today",
-      "sources": [
-        "India Today"
-      ],
-      "source_links": [
-        {
-          "source": "India Today",
-          "url": "https://www.aajtak.in/sports/cricket/story/hasin-jahan-new-serious-allegations-against-cricketer-mohammed-shami-amroha-rld-tspok-dskc-2736152-2027-01-01?utm_source=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:39:03+00:00",
-      "published_at_ist": "2027-01-01T14:09:03+05:30",
-      "summary": "VIDEO",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "eb56c34e80e7a19a",
-      "title": "Three IT corridor routes to get additional Telangana RTC buses",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
+      "id": "afc06b052690cad8",
+      "title": "West Asia strife: Several flights between Kochi and UAE cancelled",
+      "url": "https://www.thehindu.com/news/national/kerala/west-asia-strife-several-flights-between-kochi-and-uae-cancelled/article71882921.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -478,20 +424,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/west-asia-strife-several-flights-between-kochi-and-uae-cancelled/article71882921.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T08:29:34+00:00",
-      "published_at_ist": "2027-01-01T13:59:34+05:30",
-      "summary": "Telangana RTC to add 31 buses on Patancheru-Airport, Miyapur-IT corridor and Bachupally-Waverock routes",
-      "category": "India & General",
+      "published_at_utc": "2027-01-02T07:55:31+00:00",
+      "published_at_ist": "2027-01-02T13:25:31+05:30",
+      "summary": "Thousands of travellers flying into and out of the UAE have faced widespread flight disruptions on Saturday following airspace restrictions in the wake of fresh attacks by the U.S. and Israel on Iran as well as retaliatory strikes",
+      "category": "Technology & Science",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "5604d8f318eb1881",
-      "title": "‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next",
-      "url": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece",
+      "id": "d925dd08359dd531",
+      "title": "What are the mitigation plans for drought-hit States? | Explained",
+      "url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -499,20 +445,20 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece"
+          "url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T08:28:47+00:00",
-      "published_at_ist": "2027-01-01T13:58:47+05:30",
-      "summary": "Said to be a film based on a true story, the film also stars Remya Nambeesan, Dravid Selvam, and Akshara Kishor",
-      "category": "Culture & Society",
+      "published_at_utc": "2027-01-02T07:53:00+00:00",
+      "published_at_ist": "2027-01-02T13:23:00+05:30",
+      "summary": "According to the National Crisis Management Plan for Drought, prepared by the Ministry in 2026, the primary responsibility of managing drought is that of the State Governments",
+      "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "d5313f8bc901b30d",
-      "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
-      "url": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
+      "id": "9c0637af3d42d170",
+      "title": "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
+      "url": "https://www.thehindu.com/news/international/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -520,20 +466,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece"
+          "url": "https://www.thehindu.com/news/international/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T08:28:19+00:00",
-      "published_at_ist": "2027-01-01T13:58:19+05:30",
-      "summary": "",
+      "published_at_utc": "2027-01-02T07:48:47+00:00",
+      "published_at_ist": "2027-01-02T13:18:47+05:30",
+      "summary": "The suspect, identified as 45-year-old Michael Lavergne of Ottawa, has been charged with second-degree murder, robbery and uttering threats in connection with Datta’s death",
       "category": "Health",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "7809d51f5e99afcf",
-      "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
-      "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
+      "id": "460816391a2da35e",
+      "title": "How US-Iran-Israel Conflict Unfolded: A Timeline Of Key Developments",
+      "url": "https://www.ndtv.com/world-news/how-us-iran-israel-war-unfolded-a-timeline-of-key-developments-12541063#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/how-us-iran-israel-war-unfolded-a-timeline-of-key-developments-12541063#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:47:25+00:00",
+      "published_at_ist": "2027-01-02T13:17:25+05:30",
+      "summary": "The US and Israel attacked Iran on Saturday",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f224ef25dec4564b",
+      "title": "India Could Get Domestic Alternative To WhatsApp, Telegram This Year: Ashwini Vaishnaw",
+      "url": "https://www.ndtv.com/india-news/india-could-get-domestic-alternative-to-whatsapp-telegram-in-2027-ashwini-vaishnaw-12541271#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/india-could-get-domestic-alternative-to-whatsapp-telegram-in-2027-ashwini-vaishnaw-12541271#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:46:38+00:00",
+      "published_at_ist": "2027-01-02T13:16:38+05:30",
+      "summary": "Ashwini Vaishnaw acknowledged that the Indian IT sector built a strong foundation",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "1388f03d850cc498",
+      "title": "Satheesan urges NSS to fulfil Mannathu Padmanabhan’s ‘last wish’ for a university",
+      "url": "https://www.thehindu.com/news/national/kerala/satheesan-urges-nss-to-fulfil-mannathu-padmanabhans-last-wish-for-a-university/article71882911.ece",
       "source": "The Hindu",
       "sources": [
         "The Hindu"
@@ -541,150 +529,62 @@
       "source_links": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece"
+          "url": "https://www.thehindu.com/news/national/kerala/satheesan-urges-nss-to-fulfil-mannathu-padmanabhans-last-wish-for-a-university/article71882911.ece"
         }
       ],
-      "published_at_utc": "2027-01-01T08:26:27+00:00",
-      "published_at_ist": "2027-01-01T13:56:27+05:30",
-      "summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "08990fc3ce182cb0",
-      "title": "Real-Life '3 Idiots' Moment: Nurse Helps Deliver Baby In Jungle Over Call",
-      "url": "https://www.ndtv.com/india-news/real-life-3-idiots-moment-kolkata-nurse-helps-deliver-baby-in-jungle-over-call-12537797#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/real-life-3-idiots-moment-kolkata-nurse-helps-deliver-baby-in-jungle-over-call-12537797#publisher=newsstand"
-        },
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/real-life-3-idiots-moment-kolkata-nurse-helps-deliver-baby-in-jungle-over-call-12537797#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:06:24+00:00",
-      "published_at_ist": "2027-01-01T13:36:24+05:30",
-      "summary": "A nurse remotely guides a 19-year-old to deliver a baby in a Manipur jungle.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "1363cc7febf9c917",
-      "title": "Daman MP Gives Shelter To Over 300 On New Year's Eve, Sleeps Alongside Them",
-      "url": "https://www.ndtv.com/india-news/daman-mp-gives-shelter-to-over-300-on-new-years-eve-sleeps-alongside-them-12537769#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/daman-mp-gives-shelter-to-over-300-on-new-years-eve-sleeps-alongside-them-12537769#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2027-01-01T08:02:42+00:00",
-      "published_at_ist": "2027-01-01T13:32:42+05:30",
-      "summary": "The makeshift camp became one of the defining talking points in Daman.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "5df6370fc6242f0e",
-      "title": "\"Unfortunate\": Row Over J&K Governor's Tirupati Visit Amid Gurez Tragedy",
-      "url": "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-avalanche-unfortunate-row-over-jammu-and-kashmir-governor-manoj-sinhas-tirupati-visit-amid-gurez-tragedy-12537736#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-avalanche-unfortunate-row-over-jammu-and-kashmir-governor-manoj-sinhas-tirupati-visit-amid-gurez-tragedy-12537736#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2027-01-01T07:53:11+00:00",
-      "published_at_ist": "2027-01-01T13:23:11+05:30",
-      "summary": "Manoj Sinha offered prayers to Lord Venkateswara last evening",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "c2126840108537e7",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News India",
-      "sources": [
-        "BBC News India"
-      ],
-      "source_links": [
-        {
-          "source": "BBC News India",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "published_at_utc": "2027-01-01T07:50:49+00:00",
-      "published_at_ist": "2027-01-01T13:20:49+05:30",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "category": "India & General",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "1adb469dcbb5a665",
-      "title": "Opinion: Opinion | Six AI Models, 20 Stocks Each: Can Chatbots Pick Stocks That Will Make You Rich In 2027?",
-      "url": "https://www.ndtv.com/opinion/six-ai-models-20-stocks-each-can-chatbots-pick-stocks-that-will-make-you-rich-in-2027-12537687#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/opinion/six-ai-models-20-stocks-each-can-chatbots-pick-stocks-that-will-make-you-rich-in-2027-12537687#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2027-01-01T07:39:20+00:00",
-      "published_at_ist": "2027-01-01T13:09:20+05:30",
-      "summary": "Where will the Nifty 50 and the Nifty 500 close on December 31, 2027? Which 20 stocks would you hold until then: five large, ten mid-sized, five small-caps? AI has some clues.",
-      "category": "Business & Economy",
-      "importance_score": 1,
-      "is_major": false
-    },
-    {
-      "id": "e2a8f659944ff0c1",
-      "title": "'Rename Delhi As Indraprastha': BJP MP Writes To Chief Minister Rekha Gupta",
-      "url": "https://www.ndtv.com/india-news/rename-delhi-as-indraprastha-bjp-mp-writes-to-chief-minister-rekha-gupta-12537598#publisher=newsstand",
-      "source": "NDTV",
-      "sources": [
-        "NDTV"
-      ],
-      "source_links": [
-        {
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/rename-delhi-as-indraprastha-bjp-mp-writes-to-chief-minister-rekha-gupta-12537598#publisher=newsstand"
-        }
-      ],
-      "published_at_utc": "2027-01-01T07:37:12+00:00",
-      "published_at_ist": "2027-01-01T13:07:12+05:30",
-      "summary": "The MP claimed that Indraprastha was deeply associated with India's ancient civilisation.",
+      "published_at_utc": "2027-01-02T07:44:47+00:00",
+      "published_at_ist": "2027-01-02T13:14:47+05:30",
+      "summary": "Inaugurating 150th birth anniversary celebrations of Mannathu Padmanabhan, organised by the NSS at Perunna, Chief Minister said he had come across Padmanabhan’s last wish in a 1970 newspaper report, in which he had expressed the desire to carve out a university from the educational institutions run by NSS",
       "category": "Politics & Governance",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "5ce748a64344bc65",
-      "title": "Is It Safe To Keep Over Rs 5 Lakh In 1 Bank Account Amid Cyberattack Storm?",
-      "url": "https://www.ndtv.com/business-news/bank-cyberattacks-savings-account-safety-rs-5-lakh-dicgc-deposit-insurance-rbi-rules-split-money-across-banks-12537587#publisher=newsstand",
+      "id": "77ecc8f02f0a603e",
+      "title": "Telangana CM signs first file related to ‘Praja Balam’ aimed at mitigating drought impact; drive across all villages from January 17 to June 12",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-govts-praja-balam-aimed-to-mitigate-drought-impact-drive-across-all-villages-from-january-17-to-june-12/article71879907.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-govts-praja-balam-aimed-to-mitigate-drought-impact-drive-across-all-villages-from-january-17-to-june-12/article71879907.ece"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:44:39+00:00",
+      "published_at_ist": "2027-01-02T13:14:39+05:30",
+      "summary": "Ensuring water security and agriculture, health and veterinary camps, housing assistance and livelihood support are some of the activities planned under two-phase Praja Balam programme",
+      "category": "Health",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "9d9e8573cbadc2a8",
+      "title": "Telangana’s urban transformation gathers pace with CURE Act",
+      "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:42:30+00:00",
+      "published_at_ist": "2027-01-02T13:12:30+05:30",
+      "summary": "A sweeping civic overhaul, an expanded infrastructure pipeline and ambitious plans for Bharat Future City defined Telangana’s urban development story in 2026. The CURE Act restructured Hyderabad’s governance, while the Metro takeover, new flyovers, lake restoration, underground power lines and drinking water projects marked significant progress",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "48eab45387f465e5",
+      "title": "'Ready To Contribute Towards Peace': PM Modi As US, Iran Trade Strikes",
+      "url": "https://www.ndtv.com/india-news/pm-modi-on-new-us-iran-attacks-middle-east-tensions-ready-to-contribute-towards-peace-12541103#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -692,20 +592,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/bank-cyberattacks-savings-account-safety-rs-5-lakh-dicgc-deposit-insurance-rbi-rules-split-money-across-banks-12537587#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/pm-modi-on-new-us-iran-attacks-middle-east-tensions-ready-to-contribute-towards-peace-12541103#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2027-01-01T07:20:34+00:00",
-      "published_at_ist": "2027-01-01T12:50:34+05:30",
-      "summary": "A cyberattack on a bank does not automatically wipe out a customer's savings.",
+      "published_at_utc": "2027-01-02T07:42:15+00:00",
+      "published_at_ist": "2027-01-02T13:12:15+05:30",
+      "summary": "PM Modi said the safety and security of Indian remain New Delhi's highest priority.",
       "category": "Business & Economy",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "3f8259da8d7e7658",
-      "title": "Planning To Switch Jobs In 2027? These Sectors Could Pay You More",
-      "url": "https://www.ndtv.com/business-news/planning-to-switch-jobs-in-2027-these-sectors-could-pay-you-more-12537631#publisher=newsstand",
+      "id": "6eb31b96aa5d3e9c",
+      "title": "Trump Declassifies Iran's 'Assassination Plot' Intel To Justify Fresh Strikes",
+      "url": "https://www.ndtv.com/world-news/trump-declassifies-irans-assassination-plot-intel-to-justify-fresh-strikes-12541081#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -713,20 +613,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/business-news/planning-to-switch-jobs-in-2027-these-sectors-could-pay-you-more-12537631#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/trump-declassifies-irans-assassination-plot-intel-to-justify-fresh-strikes-12541081#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2027-01-01T07:18:11+00:00",
-      "published_at_ist": "2027-01-01T12:48:11+05:30",
-      "summary": "The employment outlook could also improve for fresh graduates entering the workforce .",
+      "published_at_utc": "2027-01-02T07:40:52+00:00",
+      "published_at_ist": "2027-01-02T13:10:52+05:30",
+      "summary": "The NCTC acknowledged limitations in the intelligence underlying its findings.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "0dc32dadf9249977",
-      "title": "\"Impossible To Predict Exact Location\": Omar Abdullah On Avalanche Rescue Op Delay",
-      "url": "https://www.ndtv.com/india-news/gurez-valley-avalanche-omar-abdullah-on-avalanche-op-delay-even-army-did-not-know-exact-situation-12537536#publisher=newsstand",
+      "id": "e9c9fafd8e7fe4c2",
+      "title": "18 Injured As Bus Rams Parked Ambulance With Patient Inside In Assam",
+      "url": "https://www.ndtv.com/india-news/18-injured-as-bus-rams-parked-ambulance-with-patient-inside-in-assam-12541245#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -734,20 +634,20 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/gurez-valley-avalanche-omar-abdullah-on-avalanche-op-delay-even-army-did-not-know-exact-situation-12537536#publisher=newsstand"
+          "url": "https://www.ndtv.com/india-news/18-injured-as-bus-rams-parked-ambulance-with-patient-inside-in-assam-12541245#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2027-01-01T07:02:07+00:00",
-      "published_at_ist": "2027-01-01T12:32:07+05:30",
-      "summary": "Rescue ops are currently underway after an avalanche struck the Gurez Valley",
+      "published_at_utc": "2027-01-02T07:37:23+00:00",
+      "published_at_ist": "2027-01-02T13:07:23+05:30",
+      "summary": "The ambulance driver had reportedly stopped the vehicle to relieve himself.",
       "category": "India & General",
       "importance_score": 1,
       "is_major": false
     },
     {
-      "id": "8f6471220ecdba39",
-      "title": "Setback For AAP, Another Declared Nominee Quits Party Ahead Of Punjab Polls",
-      "url": "https://www.ndtv.com/india-news/setback-for-aap-another-declared-nominee-jasvir-singh-garhi-quits-party-ahead-of-punjab-polls-12537444#publisher=newsstand",
+      "id": "ea3bf5ddbbf36045",
+      "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+      "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746#publisher=newsstand",
       "source": "NDTV",
       "sources": [
         "NDTV"
@@ -755,13 +655,118 @@
       "source_links": [
         {
           "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/setback-for-aap-another-declared-nominee-jasvir-singh-garhi-quits-party-ahead-of-punjab-polls-12537444#publisher=newsstand"
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746#publisher=newsstand"
         }
       ],
-      "published_at_utc": "2027-01-01T06:57:43+00:00",
-      "published_at_ist": "2027-01-01T12:27:43+05:30",
-      "summary": "Garhi's announcement came hours after he met Chief Minister Bhagwant Mann's media adviser",
+      "published_at_utc": "2027-01-02T07:37:05+00:00",
+      "published_at_ist": "2027-01-02T13:07:05+05:30",
+      "summary": "Flightradar24 data showed no civilian air traffic over Iran, Iraq and Syria",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "6305a2676ef90f64",
+      "title": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
+      "url": "https://www.ndtv.com/india-news/trade-deals-will-open-markets-abroad-create-jobs-at-home-pm-narendra-modi-at-rozgar-mela-12541221#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/trade-deals-will-open-markets-abroad-create-jobs-at-home-pm-narendra-modi-at-rozgar-mela-12541221#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:26:02+00:00",
+      "published_at_ist": "2027-01-02T12:56:02+05:30",
+      "summary": "PM Modi said the government had taken several steps to simplify recruitment procedures",
       "category": "Politics & Governance",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "fce48bd77175f897",
+      "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece",
+      "source": "The Hindu",
+      "sources": [
+        "The Hindu"
+      ],
+      "source_links": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:19:31+00:00",
+      "published_at_ist": "2027-01-02T12:49:31+05:30",
+      "summary": "The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "b95cb548119052b3",
+      "title": "Flights Cancelled Amid US-Iran War: What Happens To Your Booked Tickets?",
+      "url": "https://www.ndtv.com/business-news/flights-cancelled-amid-war-refund-rebooking-or-money-lost-12541195#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/business-news/flights-cancelled-amid-war-refund-rebooking-or-money-lost-12541195#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:18:51+00:00",
+      "published_at_ist": "2027-01-02T12:48:51+05:30",
+      "summary": "Passengers who no longer wish to travel can seek a refund for the unused ticket",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "564a5d64bd8ad967",
+      "title": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor'",
+      "url": "https://www.ndtv.com/delhi-news/delhi-winter-season-delhi-air-pollution-delhis-minimum-temperature-rises-to-7-3-degrees-celsius-aqi-still-poor-12541136#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/delhi-news/delhi-winter-season-delhi-air-pollution-delhis-minimum-temperature-rises-to-7-3-degrees-celsius-aqi-still-poor-12541136#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T07:00:57+00:00",
+      "published_at_ist": "2027-01-02T12:30:57+05:30",
+      "summary": "Parts of the city experienced shallow fog in the early hours of the day",
+      "category": "India & General",
+      "importance_score": 1,
+      "is_major": false
+    },
+    {
+      "id": "f964d6572d85861e",
+      "title": "Mojtaba Khamenei: A Secretive Figure Until US War, Then Iran's 'Ayatollah'",
+      "url": "https://www.ndtv.com/world-news/mojtaba-khamenei-a-secretive-figure-until-us-israel-war-then-irans-ayatollah-12540460#publisher=newsstand",
+      "source": "NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "source_links": [
+        {
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/mojtaba-khamenei-a-secretive-figure-until-us-israel-war-then-irans-ayatollah-12540460#publisher=newsstand"
+        }
+      ],
+      "published_at_utc": "2027-01-02T06:53:41+00:00",
+      "published_at_ist": "2027-01-02T12:23:41+05:30",
+      "summary": "Khamenei's power rose alongside his father's, working within his offices in Tehran.",
+      "category": "India & General",
       "importance_score": 1,
       "is_major": false
     }
